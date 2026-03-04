@@ -5,65 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Radio Button Variants</title>
-    <link rel="stylesheet" href="../assets/css/colors.css">
-    <link rel="stylesheet" href="../assets/css/typography.css">
-    <link rel="stylesheet" href="radio.css">
-    <style>
-        body {
-            padding: 60px;
-            background-color: rgb(var(--bg-muted));
-            font-family: var(--font-sans);
-        }
-
-        .wrapper {
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        h1 {
-            margin-bottom: 40px;
-        }
-
-        .grid-container {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 40px 24px;
-            align-items: center;
-        }
-
-        .grid-header {
-            font-size: 14px;
-            font-weight: 600;
-            color: rgb(var(--text-secondary));
-            text-align: left;
-            padding-bottom: 8px;
-            border-bottom: 1px solid rgb(var(--border-light));
-        }
-
-        .row-label {
-            grid-column: 1 / -1;
-            margin-top: 20px;
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: rgb(var(--text-tertiary));
-            font-weight: 600;
-        }
-
-        /* Demo helper for group behavior */
-        .demo-group {
-            display: flex;
-            gap: 24px;
-            margin-top: 16px;
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="../assets/css/tokens/typography.css">
+    <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
+    <link rel="stylesheet" href="../assets/css/components/radio.css">
 </head>
 
 <body>
     <div class="wrapper">
         <h1 class="heading-1">Radio Button Components</h1>
 
-        <div class="grid-container">
+        <div class="grid-container grid-container--4col">
             <!-- Column Headers -->
             <div class="grid-header">Unchecked</div>
             <div class="grid-header">Checked</div>
@@ -71,7 +23,7 @@
             <div class="grid-header">Disabled Checked</div>
 
             <!-- ROW: Default -->
-            <div class="row-label">States</div>
+            <div class="row-label row-label--span">States</div>
 
             <!-- Unchecked -->
             <label class="radio">
@@ -102,10 +54,10 @@
             </label>
 
             <!-- ROW: Interactive Group Demo -->
-            <div class="row-label">Interactive Group Demo</div>
+            <div class="row-label row-label--span">Interactive Group Demo</div>
 
-            <div style="grid-column: 1 / -1;">
-                <p class="paragraph-base" style="margin-bottom: 12px;">Select an option:</p>
+            <div class="full-span">
+                <p class="paragraph-base">Select an option:</p>
                 <div class="demo-group">
                     <label class="radio">
                         <input type="radio" name="group1" value="option1">

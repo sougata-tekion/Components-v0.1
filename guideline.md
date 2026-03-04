@@ -1,6 +1,67 @@
 # Arcade Design System Guidelines
 
-This document outlines the usage and purpose of the typography and color tokens defined in the Arcade Design System. Use these guidelines to ensure consistency across the application.
+This document outlines the project structure, typography, and color tokens defined in the Arcade Design System. Use these guidelines to ensure consistency across the application.
+
+## 0. Project Structure
+
+```
+Components v0.1/
+├── assets/
+│   ├── css/
+│   │   ├── tokens/              ← Design tokens (color + typography)
+│   │   │   ├── colors.css
+│   │   │   └── typography.css
+│   │   ├── components/          ← Component-specific styles
+│   │   │   ├── button-base.css
+│   │   │   ├── button-standard.css
+│   │   │   ├── button-dropdown.css
+│   │   │   ├── button-split.css
+│   │   │   ├── button-link.css
+│   │   │   ├── button-destructive.css
+│   │   │   ├── button-icon.css
+│   │   │   ├── button-group.css
+│   │   │   ├── checkbox.css
+│   │   │   ├── radio.css
+│   │   │   ├── badge.css
+│   │   │   └── lozenge.css
+│   │   └── scaffolding/         ← Showcase page layout styles
+│   │       └── showcase.css
+│   ├── fonts/                   ← Font files
+│   └── js/                      ← Scripts (future)
+├── components/                  ← HTML showcase pages (no CSS here)
+│   ├── button-standard.html
+│   ├── ...
+│   └── lozenge.html
+├── output.html                  ← Token visual reference page
+├── guideline.md                 ← This file
+└── instructions.md              ← Implementation playbook
+```
+
+### Where things live
+
+| What | Where | Notes |
+|------|-------|-------|
+| Color & typography tokens | `assets/css/tokens/` | CSS custom properties — never hardcode hex values |
+| Component styles | `assets/css/components/` | One file per component, uses tokens only |
+| Showcase scaffolding | `assets/css/scaffolding/showcase.css` | Layout, grids, headers for showcase pages |
+| Showcase HTML pages | `components/` | HTML only — all CSS is external |
+| Fonts | `assets/fonts/` | Font files loaded by typography tokens |
+
+### Adding a new component
+
+1. Create `assets/css/components/<component-name>.css` with the component styles.
+2. Create `components/<component-name>.html` as the showcase page.
+3. In the HTML `<head>`, link these stylesheets (in order):
+    ```html
+    <link rel="stylesheet" href="../assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="../assets/css/tokens/typography.css">
+    <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
+    <link rel="stylesheet" href="../assets/css/components/<component-name>.css">
+    ```
+4. Use scaffolding classes from `showcase.css` for the page layout (`.showcase-container`, `.variant-grid`, `.grid-header`, `.row-label`, etc.).
+5. **Do not** add `<style>` blocks in the HTML — all styles belong in external CSS files.
+
+---
 
 ## 1. Typography
 

@@ -5,50 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Button Group Component</title>
-    <link rel="stylesheet" href="../assets/css/colors.css">
-    <link rel="stylesheet" href="../assets/css/typography.css">
-    <link rel="stylesheet" href="button-group.css">
-    <style>
-        body {
-            padding: 40px;
-            background-color: rgb(var(--bg-muted));
-        }
-
-        section {
-            margin-bottom: 60px;
-        }
-
-        h2 {
-            margin-bottom: 24px;
-            font-size: 24px;
-            font-weight: 600;
-            color: rgb(var(--text-primary));
-        }
-
-        .showcase-row {
-            display: flex;
-            gap: 24px;
-            flex-wrap: wrap;
-            align-items: flex-start;
-            margin-bottom: 32px;
-        }
-
-        .label {
-            display: block;
-            margin-bottom: 8px;
-            font-size: 12px;
-            color: rgb(var(--text-tertiary));
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="../assets/css/tokens/typography.css">
+    <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
+    <link rel="stylesheet" href="../assets/css/components/button-group.css">
 </head>
 
 <body>
 
     <!-- Primary Button Group -->
     <section>
-        <h2>Primary Button Group</h2>
+        <h2 class="page-heading">Primary Button Group</h2>
 
         <div class="showcase-row">
             <div>
@@ -125,7 +92,7 @@
 
     <!-- Secondary Button Group -->
     <section>
-        <h2>Secondary Button Group</h2>
+        <h2 class="page-heading">Secondary Button Group</h2>
         <p class="label">Gray background default, usually used on white surfaces or for lower emphasis.</p>
 
         <div class="showcase-row">

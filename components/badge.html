@@ -5,62 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Badge Variants</title>
-    <link rel="stylesheet" href="../assets/css/colors.css">
-    <link rel="stylesheet" href="../assets/css/typography.css">
-    <link rel="stylesheet" href="badge.css">
-    <style>
-        body {
-            padding: 60px;
-            background-color: rgb(var(--bg-muted));
-            font-family: var(--font-sans);
-        }
-
-        .wrapper {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        h1 {
-            margin-bottom: 40px;
-        }
-
-        .section {
-            margin-bottom: 48px;
-        }
-
-        .section-title {
-            font-size: 14px;
-            font-weight: 600;
-            color: rgb(var(--text-tertiary));
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 24px;
-            border-bottom: 1px solid rgb(var(--border-light));
-            padding-bottom: 8px;
-        }
-
-        .badge-row {
-            display: flex;
-            gap: 16px;
-            align-items: center;
-            margin-bottom: 16px;
-        }
-
-        .label {
-            width: 120px;
-            font-size: 14px;
-            color: rgb(var(--text-secondary));
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="../assets/css/tokens/typography.css">
+    <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
+    <link rel="stylesheet" href="../assets/css/components/badge.css">
 </head>
 
 <body>
-    <div class="wrapper">
+    <div class="wrapper wrapper--narrow">
         <h1 class="heading-1">Badge Components</h1>
 
         <!-- Character Handling -->
-        <div class="section">
-            <h2 class="section-title">Character Length Handling</h2>
+        <div class="section section--compact">
+            <h2 class="section-label">Character Length Handling</h2>
             <div class="badge-row">
                 <span class="label">Single Digit:</span>
                 <span class="badge badge-accent">2</span>
@@ -76,8 +33,8 @@
         </div>
 
         <!-- Color Variants -->
-        <div class="section">
-            <h2 class="section-title">Color Variants</h2>
+        <div class="section section--compact">
+            <h2 class="section-label">Color Variants</h2>
 
             <div class="badge-row">
                 <span class="label">Accent:</span>
@@ -111,8 +68,8 @@
         </div>
 
         <!-- Contextual Examples -->
-        <div class="section">
-            <h2 class="section-title">Contextual Examples</h2>
+        <div class="section section--compact">
+            <h2 class="section-label">Contextual Examples</h2>
             <div class="badge-row">
                 <span class="label">With Text:</span>
                 <p class="paragraph-base">Notifications <span class="badge badge-negative">3</span></p>

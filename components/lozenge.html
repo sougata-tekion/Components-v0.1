@@ -5,62 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lozenge Variants</title>
-    <link rel="stylesheet" href="../assets/css/colors.css">
-    <link rel="stylesheet" href="../assets/css/typography.css">
-    <link rel="stylesheet" href="lozenge.css">
-    <style>
-        body {
-            padding: 40px;
-            background-color: rgb(var(--bg-muted));
-            font-family: var(--font-sans);
-        }
-
-        .wrapper {
-            width: 100%;
-            overflow-x: auto;
-        }
-
-        h1 {
-            margin-bottom: 40px;
-        }
-
-        .lozenge-grid {
-            display: grid;
-            grid-template-columns: 100px repeat(8, auto);
-            /* Label + 8 variants */
-            gap: 20px;
-            align-items: center;
-            margin-bottom: 48px;
-        }
-
-        .grid-header {
-            font-size: 11px;
-            font-weight: 600;
-            color: rgb(var(--text-secondary));
-            text-align: left;
-        }
-
-        .row-label {
-            font-size: 13px;
-            font-weight: 600;
-            color: rgb(var(--text-secondary));
-        }
-
-        .section-header {
-            grid-column: 1 / -1;
-            font-size: 16px;
-            font-weight: 700;
-            margin-top: 24px;
-            margin-bottom: 8px;
-            border-bottom: 2px solid rgb(var(--border-primary));
-            padding-bottom: 8px;
-            color: rgb(var(--text-primary));
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="../assets/css/tokens/typography.css">
+    <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
+    <link rel="stylesheet" href="../assets/css/components/lozenge.css">
 </head>
 
 <body>
-    <div class="wrapper">
+    <div class="wrapper wrapper--full">
         <h1 class="heading-1">Lozenge Components Matrix</h1>
 
         <div class="lozenge-grid">

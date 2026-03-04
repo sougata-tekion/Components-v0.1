@@ -5,70 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Link Button Component</title>
-    <link rel="stylesheet" href="../assets/css/colors.css">
-    <link rel="stylesheet" href="../assets/css/typography.css">
-    <link rel="stylesheet" href="../assets/css/button-base.css">
-    <link rel="stylesheet" href="../assets/css/button-link.css">
-    <style>
-        body {
-            padding: 60px;
-            background-color: rgb(var(--bg-muted));
-            font-family: var(--font-sans);
-        }
-
-        .showcase-container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: white;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
-        }
-
-        h1 {
-            margin-bottom: 32px;
-            color: rgb(var(--text-primary));
-            font-size: 24px;
-            font-weight: 600;
-        }
-
-        .grid-container {
-            display: grid;
-            grid-template-columns: 120px repeat(4, 1fr);
-            gap: 32px;
-            align-items: center;
-        }
-
-        .col-header {
-            font-weight: 600;
-            color: rgb(var(--text-secondary));
-            text-align: center;
-            font-size: var(--text-label-base-size);
-            padding-bottom: 16px;
-            border-bottom: 1px solid rgb(var(--border-light));
-            margin-bottom: 16px;
-        }
-
-        .row-label {
-            font-weight: 600;
-            color: rgb(var(--text-secondary));
-            font-size: var(--text-label-base-size);
-        }
-
-        .cell {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 48px;
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="../assets/css/tokens/typography.css">
+    <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
+    <link rel="stylesheet" href="../assets/css/components/button-base.css">
+    <link rel="stylesheet" href="../assets/css/components/button-link.css">
 </head>
 
 <body>
-    <div class="showcase-container">
+    <div class="showcase-container showcase-container--narrow">
         <h1>Link Button</h1>
 
-        <div class="grid-container">
+        <div class="grid-container grid-container--with-label">
             <div></div> <!-- Empty Corner -->
             <div class="col-header">Default</div>
             <div class="col-header">Hover</div>
@@ -77,22 +25,22 @@
 
             <!-- Text Only -->
             <div class="row-label">Text Only</div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link">Label</button>
             </div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link hover">Label</button>
             </div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link active">Label</button>
             </div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link" disabled>Label</button>
             </div>
 
             <!-- Icon Left -->
             <div class="row-label">Icon Left</div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link icon-left">
                     <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
                         <path
@@ -101,7 +49,7 @@
                     Label
                 </button>
             </div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link icon-left hover">
                     <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
                         <path
@@ -110,7 +58,7 @@
                     Label
                 </button>
             </div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link icon-left active">
                     <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
                         <path
@@ -119,7 +67,7 @@
                     Label
                 </button>
             </div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link icon-left" disabled>
                     <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
                         <path
@@ -131,7 +79,7 @@
 
             <!-- Icon Right -->
             <div class="row-label">Icon Right</div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link icon-right">
                     Label
                     <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
@@ -140,7 +88,7 @@
                     </svg>
                 </button>
             </div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link icon-right hover">
                     Label
                     <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
@@ -149,7 +97,7 @@
                     </svg>
                 </button>
             </div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link icon-right active">
                     Label
                     <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
@@ -158,7 +106,7 @@
                     </svg>
                 </button>
             </div>
-            <div class="cell">
+            <div class="cell cell--center cell--tall">
                 <button class="btn btn-link icon-right" disabled>
                     Label
                     <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">

@@ -5,75 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Design Tokens</title>
-    <link rel="stylesheet" href="assets/css/colors.css">
-    <link rel="stylesheet" href="assets/css/typography.css">
-    <style>
-        body {
-            padding: 40px;
-        }
-
-        h1 {
-            font-weight: 700;
-            margin-bottom: 24px;
-        }
-
-        h2 {
-            font-weight: 600;
-            margin-top: 40px;
-            margin-bottom: 16px;
-            border-bottom: 1px solid rgb(var(--border-primary));
-            padding-bottom: 8px;
-        }
-
-        .typography-grid .swatch {
-            border-bottom: none;
-            justify-content: flex-start;
-            padding: 24px;
-            height: auto;
-            min-height: 80px;
-            background: transparent !important;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-            gap: 24px;
-        }
-
-        .token-card {
-            background: white;
-            border: 1px solid rgb(var(--border-primary));
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
-        }
-
-        .swatch {
-            height: 100px;
-            width: 100%;
-            border-bottom: 1px solid rgb(var(--border-primary));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .info {
-            padding: 12px;
-        }
-
-        .token-name {
-            font-weight: 600;
-            font-size: 14px;
-            color: rgb(var(--text-primary));
-            margin-bottom: 4px;
-        }
-
-        .token-hex {
-            font-family: 'Azeret Mono', monospace;
-            font-size: 12px;
-            color: rgb(var(--text-secondary));
-        }
-    </style>
+    <link rel="stylesheet" href="assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="assets/css/tokens/typography.css">
+    <link rel="stylesheet" href="assets/css/scaffolding/showcase.css">
 </head>
 
 <body>
@@ -81,7 +15,7 @@
     <h1>Design Tokens</h1>
 
     <h2>Backgrounds</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch bg-primary"></div>
             <div class="info">
@@ -155,7 +89,7 @@
     </div>
 
     <h2>Texts</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch text-primary">Aa</div>
             <div class="info">
@@ -208,7 +142,7 @@
     </div>
 
     <h2>Icons</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch icon-light">
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
@@ -284,7 +218,7 @@
     </div>
 
     <h2>Borders</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch border-primary"
                 style="background-color: transparent; border-bottom: 4px solid rgb(var(--border-primary));">Border</div>
@@ -334,7 +268,7 @@
     </div>
 
     <h2>Accent</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch bg-accent"></div>
             <div class="info">
@@ -446,7 +380,7 @@
     </div>
 
     <h2>Negative</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch bg-negative"></div>
             <div class="info">
@@ -559,7 +493,7 @@
     </div>
 
     <h2>Warning</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch bg-warning"></div>
             <div class="info">
@@ -671,7 +605,7 @@
     </div>
 
     <h2>Positive</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch bg-positive"></div>
             <div class="info">
@@ -784,7 +718,7 @@
     </div>
 
     <h2>Analytics</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch bg-analytics-1"></div>
             <div class="info">
@@ -858,7 +792,7 @@
     </div>
 
     <h2>Support</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch bg-support-bg1"></div>
             <div class="info">
@@ -946,7 +880,7 @@
     </div>
 
     <h2>Support Text</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch text-support-fg1">Aa</div>
             <div class="info">
@@ -1034,7 +968,7 @@
     </div>
 
     <h2>Always Dark</h2>
-    <div class="grid">
+    <div class="token-grid">
         <div class="token-card">
             <div class="swatch" style="background-color: rgb(var(--always-dark-bg-primary));"></div>
             <div class="info">
@@ -1087,7 +1021,7 @@
     </div>
 
     <h2>Typography</h2>
-    <div class="grid typography-grid" style="grid-template-columns: repeat(2, 1fr);">
+    <div class="token-grid typography-grid" style="grid-template-columns: repeat(2, 1fr);">
         <!-- Headings -->
         <div style="grid-column: span 2;">
             <h3 style="margin-top: 20px;">Headings</h3>

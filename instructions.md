@@ -4,7 +4,7 @@ These instructions summarize the workflow and best practices established during 
 
 ## 1. Preparation & Analysis
 
-*   **Token Review:** Before writing code, inspect `assets/css/colors.css` and `assets/css/typography.css` to understand the available variables.
+*   **Token Review:** Before writing code, inspect `assets/css/tokens/colors.css` and `assets/css/tokens/typography.css` to understand the available variables.
 *   **Variant Scoping:** Check explicitly which variants exist for *this specific component*. Do not assume parity with other components (e.g., just because "Standard Button" has a Tertiary style doesn't mean "Split Button" does).
 *   **Variant Matrix:** Explicitly calculate the total number of variants required.
     *   *Formula:* `(Styles) x (Sizes) x (Layouts/Icons) x (States)`
@@ -75,4 +75,27 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
 **Learnings:**
 1.  **Check for "Hidden" Sizes:** Always verify if a component has unique size variants (like XS) not present in the main design system.
 2.  **State-Specific Transparency:** Explicitly check if "Disabled" means "Gray Background" or "Transparent Background" for each variant type.
+
+## Use Case: File Structure Refactor (The "Single Source of Truth" Principle)
+
+**What was wrong:**
+*   **Split CSS locations:** Button CSS lived in `assets/css/`, while newer component CSS (checkbox, radio, badge, lozenge, button-group) was co-located alongside HTML in `components/`. No consistent rule for where CSS goes.
+*   **Duplicated scaffolding:** Every HTML showcase page had a `<style>` block with ~30-50 lines of nearly identical layout CSS (body padding, container, grid headers, row labels, etc.). Changes had to be repeated across 12 files.
+*   **Hardcoded hex values in scaffolding:** Some pages used `#f5f5f5`, `#f8fafc`, `#eee`, `#888`, `#666` instead of design tokens for backgrounds, borders, and text. These would drift from the token system over time.
+
+**What was done:**
+1.  Centralised all CSS under `assets/css/` with three clear subdirectories:
+    *   `tokens/` — Color and typography design tokens.
+    *   `components/` — One CSS file per component, referencing tokens only.
+    *   `scaffolding/` — A single `showcase.css` for all showcase page layout styles.
+2.  Extracted all inline `<style>` blocks from 12 HTML files into `showcase.css`, with modifier classes for per-page variations (e.g., `.showcase-container--narrow`, `.variant-grid--wide-label`, `.grid-container--5col`).
+3.  Replaced all hardcoded hex values with token references.
+4.  Added `assets/fonts/` and `assets/js/` directories for future use.
+5.  HTML files in `components/` are now purely HTML — no co-located CSS, no inline styles.
+
+**Learnings:**
+1.  **One source of truth for layout:** When 80%+ of your scaffolding CSS is identical across pages, extract it into a shared file. Use BEM-style modifiers (e.g., `--narrow`, `--wide-label`) for the 20% that varies.
+2.  **Never hardcode hex in scaffolding:** Even "throwaway" layout styles should use tokens. When token values change, scaffolding should update automatically.
+3.  **Co-location vs centralisation:** Co-locating CSS next to HTML feels convenient early on, but breaks down as the system grows. A clear `assets/css/components/` directory scales better and makes the dependency graph explicit via `<link>` tags.
+4.  **Class name conflicts across pages:** When consolidating inline styles, watch for the same class name (e.g., `.section-title`, `.grid`) being styled differently on different pages. Resolve with modifiers or renamed classes rather than letting specificity fights emerge.
 

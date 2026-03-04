@@ -5,58 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Checkbox Variants</title>
-    <link rel="stylesheet" href="../assets/css/colors.css">
-    <link rel="stylesheet" href="../assets/css/typography.css">
-    <link rel="stylesheet" href="checkbox.css">
-    <style>
-        body {
-            padding: 60px;
-            background-color: rgb(var(--bg-muted));
-            font-family: var(--font-sans);
-        }
-
-        .wrapper {
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        h1 {
-            margin-bottom: 40px;
-        }
-
-        .grid-container {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 40px 24px;
-            align-items: center;
-        }
-
-        .grid-header {
-            font-size: 14px;
-            font-weight: 600;
-            color: rgb(var(--text-secondary));
-            text-align: left;
-            padding-bottom: 8px;
-            border-bottom: 1px solid rgb(var(--border-light));
-        }
-
-        .row-label {
-            grid-column: 1 / -1;
-            margin-top: 20px;
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: rgb(var(--text-tertiary));
-            font-weight: 600;
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="../assets/css/tokens/typography.css">
+    <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
+    <link rel="stylesheet" href="../assets/css/components/checkbox.css">
 </head>
 
 <body>
     <div class="wrapper">
         <h1 class="heading-1">Checkbox Components</h1>
 
-        <div class="grid-container">
+        <div class="grid-container grid-container--5col">
             <!-- Column Headers -->
             <div class="grid-header">Boxy Unchecked</div>
             <div class="grid-header">Boxy Indeterminate</div>
@@ -65,7 +24,7 @@
             <div class="grid-header">Circular Checked</div>
 
             <!-- ROW: Default -->
-            <div class="row-label">Default State</div>
+            <div class="row-label row-label--span">Default State</div>
 
             <!-- Boxy Unchecked -->
             <label class="checkbox">
@@ -138,7 +97,7 @@
             </label>
 
             <!-- ROW: Disabled -->
-            <div class="row-label">Disabled State</div>
+            <div class="row-label row-label--span">Disabled State</div>
 
             <!-- Boxy Unchecked Disabled -->
             <label class="checkbox disabled">
