@@ -1,0 +1,150 @@
+/* Checkbox Component */
+
+/* Container */
+.checkbox {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    cursor: pointer;
+    position: relative;
+    user-select: none;
+    vertical-align: top;
+}
+
+.checkbox.disabled {
+    cursor: not-allowed;
+}
+
+/* Hidden Input - we hide it but keep it accessible */
+.checkbox input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+    margin: 0;
+}
+
+/* Custom Checkbox Base */
+.checkbox-box {
+    height: 16px;
+    width: 16px;
+    background-color: rgb(var(--bg-primary));
+    border: 1px solid rgb(var(--border-dark));
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+    color: rgb(var(--text-on-color));
+    margin-top: 0px;
+    /* Align with text line-height if needed, usually 0 or small partial */
+}
+
+/* Circular Variant */
+.checkbox.circular .checkbox-box {
+    border-radius: 50%;
+}
+
+/* Label Text */
+.checkbox-label {
+    font-family: var(--font-sans);
+    font-size: var(--text-paragraph-base-size, 14px);
+    line-height: var(--text-paragraph-base-height, 16px);
+    font-weight: 400;
+    color: rgb(var(--text-primary));
+    padding-top: 1px;
+    /* Optical alignment with 16px box */
+}
+
+/* --- Icons --- */
+.checkbox-icon {
+    width: 10px;
+    height: 10px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    /* 1.5 or 2 depending on visual weight */
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    display: none;
+}
+
+/* --- States --- */
+
+/* Hover (Unchecked) */
+.checkbox:hover input:not(:disabled):not(:checked):not(:indeterminate)~.checkbox-box {
+    border-color: rgb(var(--accent-border));
+    background-color: rgb(var(--bg-primary));
+    /* Ensure it stays white/primary */
+}
+
+/* Checked State */
+.checkbox input:checked~.checkbox-box {
+    background-color: rgb(var(--accent-bg));
+    border-color: rgb(var(--accent-border));
+}
+
+.checkbox input:checked~.checkbox-box .icon-check {
+    display: block;
+}
+
+/* Indeterminate State */
+.checkbox input:indeterminate~.checkbox-box {
+    background-color: rgb(var(--accent-bg));
+    border-color: rgb(var(--accent-border));
+}
+
+.checkbox input:indeterminate~.checkbox-box .icon-minus {
+    display: block;
+}
+
+/* Hover (Checked/Indeterminate) */
+.checkbox:hover input:not(:disabled):checked~.checkbox-box,
+.checkbox:hover input:not(:disabled):indeterminate~.checkbox-box {
+    background-color: rgb(var(--accent-bg-hover));
+    border-color: rgb(var(--accent-border-hover));
+}
+
+/* Active (Pressed) State */
+.checkbox:active input:not(:disabled)~.checkbox-box {
+    border-color: rgb(var(--accent-border-active));
+}
+
+.checkbox:active input:not(:disabled):checked~.checkbox-box,
+.checkbox:active input:not(:disabled):indeterminate~.checkbox-box {
+    background-color: rgb(var(--accent-bg-active));
+    border-color: rgb(var(--accent-border-active));
+}
+
+/* Focus State */
+.checkbox input:focus-visible~.checkbox-box {
+    outline: 2px solid rgb(var(--accent-border));
+    outline-offset: 2px;
+}
+
+/* Disabled State */
+.checkbox input:disabled~.checkbox-box {
+    background-color: rgb(var(--bg-disabled));
+    border-color: rgb(var(--border-disabled));
+    cursor: not-allowed;
+}
+
+.checkbox input:disabled~.checkbox-label {
+    color: rgb(var(--text-disabled));
+    cursor: not-allowed;
+}
+
+.checkbox input:disabled:checked~.checkbox-box,
+.checkbox input:disabled:indeterminate~.checkbox-box {
+    background-color: rgb(var(--bg-disabled));
+    border-color: rgb(var(--border-disabled));
+    color: rgb(var(--text-disabled));
+    /* Icon color greyed out */
+}
+
+/* Fix for circular icon alignment if needed */
+.checkbox.circular .checkbox-box .checkbox-icon {
+    /* Identical */
+}

@@ -1,0 +1,229 @@
+/* Lozenge Component */
+
+.lozenge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    box-sizing: border-box;
+    white-space: nowrap;
+    gap: 4px;
+    /* Space between text and icon */
+
+    /* Typography defaults */
+    font-family: var(--font-sans);
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+/* --- Sizes --- */
+
+/* Small Size */
+.lozenge-small {
+    height: 16px;
+    padding: 0 4px;
+    font-size: 11px;
+    line-height: 16px;
+    gap: 2px;
+}
+
+/* Large Size */
+.lozenge-large {
+    height: 24px;
+    padding: 0 8px;
+    font-size: 12px;
+    line-height: 24px;
+    gap: 6px;
+}
+
+/* --- Type / Shape --- */
+
+/* Rounded / Pill (Default) */
+.lozenge-pill {
+    border-radius: 999px;
+}
+
+/* Square */
+.lozenge-square {
+    border-radius: 4px;
+}
+
+/* --- Styles & Colors --- */
+
+/* 1. Solid Styles */
+
+/* Accent (Blue) */
+.lozenge-solid-accent {
+    background-color: rgb(var(--accent-bg));
+    color: rgb(var(--text-on-color));
+}
+
+/* Negative (Red) */
+.lozenge-solid-negative {
+    background-color: rgb(var(--bg-negative));
+    color: rgb(var(--text-on-color));
+}
+
+/* Warning (Yellow) */
+.lozenge-solid-warning {
+    background-color: rgb(var(--warning-bg));
+    color: rgb(var(--text-on-color-inverse));
+}
+
+/* Positive (Green) */
+.lozenge-solid-positive {
+    background-color: rgb(var(--positive-bg));
+    color: rgb(var(--text-on-color));
+}
+
+/* Dark (Slate/Dark Grey) */
+.lozenge-solid-dark {
+    background-color: rgb(var(--always-dark-bg-primary));
+    color: rgb(var(--text-on-color));
+}
+
+/* Neutral (Light Grey) */
+.lozenge-solid-neutral {
+    background-color: rgb(var(--bg-tertiary));
+    color: rgb(var(--text-primary));
+}
+
+
+/* 2. Outline Styles */
+/* Note: Outline usually uses currentcolor or specified border color with matching text */
+
+/* Accent Outline */
+.lozenge-outline-accent {
+    background-color: transparent;
+    border: 1px solid rgb(var(--accent-border));
+    color: rgb(var(--accent-text));
+}
+
+.lozenge-outline-accent.lozenge-small {
+    line-height: 14px;
+}
+
+.lozenge-outline-accent.lozenge-large {
+    line-height: 22px;
+}
+
+
+/* Negative Outline */
+.lozenge-outline-negative {
+    background-color: transparent;
+    border: 1px solid rgb(var(--negative-border));
+    color: rgb(var(--negative-text));
+}
+
+.lozenge-outline-negative.lozenge-small {
+    line-height: 14px;
+}
+
+.lozenge-outline-negative.lozenge-large {
+    line-height: 22px;
+}
+
+
+/* Warning Outline */
+.lozenge-outline-warning {
+    background-color: transparent;
+    border: 1px solid rgb(var(--warning-border));
+    color: rgb(var(--warning-text));
+}
+
+.lozenge-outline-warning.lozenge-small {
+    line-height: 14px;
+}
+
+.lozenge-outline-warning.lozenge-large {
+    line-height: 22px;
+}
+
+
+/* Positive Outline */
+.lozenge-outline-positive {
+    background-color: transparent;
+    border: 1px solid rgb(var(--positive-border));
+    color: rgb(var(--positive-text));
+}
+
+.lozenge-outline-positive.lozenge-small {
+    line-height: 14px;
+}
+
+.lozenge-outline-positive.lozenge-large {
+    line-height: 22px;
+}
+
+
+/* Dark Outline */
+.lozenge-outline-dark {
+    background-color: transparent;
+    border: 1px solid rgb(var(--always-dark-border));
+    color: rgb(var(--always-dark-bg-primary));
+}
+
+.lozenge-outline-dark.lozenge-small {
+    line-height: 14px;
+}
+
+.lozenge-outline-dark.lozenge-large {
+    line-height: 22px;
+}
+
+
+/* Neutral Outline */
+.lozenge-outline-neutral {
+    background-color: transparent;
+    border: 1px solid rgb(var(--border-dark));
+    color: rgb(var(--text-primary));
+}
+
+.lozenge-outline-neutral.lozenge-small {
+    line-height: 14px;
+}
+
+.lozenge-outline-neutral.lozenge-large {
+    line-height: 22px;
+}
+
+/* --- Close Icon --- */
+.lozenge-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+    border-radius: 50%;
+}
+
+.lozenge-close:hover {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.1);
+    /* Subtle hover bg */
+}
+
+.lozenge-close svg {
+    fill: currentColor;
+    width: 8px;
+    height: 8px;
+}
+
+/* Adjust icon size for large lozenge if needed */
+.lozenge-large .lozenge-close svg {
+    width: 10px;
+    height: 10px;
+}
+
+/* Adjust margins/padding when close icon is present */
+/* For Pill shape, we might want a bit more padding on the right if there's a close icon */
+.lozenge-pill:has(.lozenge-close) {
+    padding-right: 4px;
+    /* Ensure 4px on right */
+}
+
+.lozenge-pill.lozenge-large:has(.lozenge-close) {
+    padding-right: 6px;
+}

@@ -1,0 +1,78 @@
+/* Badge Component */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 16px;
+    min-width: 16px;
+    padding: 0 4px;
+    border-radius: 99px;
+
+    /* Typography: label-small-bold */
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+
+    white-space: nowrap;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Single character optimization - ensure it stays circular if possible */
+.badge:empty::before {
+    content: "\00a0";
+    /* Non-breaking space for empty badges if used as dots */
+}
+
+/* Variants */
+
+/* Default / Accent (Primary Blue) */
+.badge-accent {
+    background-color: rgb(var(--accent-bg));
+    color: rgb(var(--text-on-color));
+}
+
+/* Neutral / Gray */
+.badge-neutral {
+    background-color: rgb(var(--bg-tertiary));
+    color: rgb(var(--text-primary));
+}
+
+/* Negative / Red */
+.badge-negative {
+    background-color: rgb(var(--bg-negative));
+    color: rgb(var(--text-on-color));
+}
+
+/* Positive / Green */
+.badge-positive {
+    background-color: rgb(var(--positive-bg));
+    color: rgb(var(--text-on-color));
+}
+
+/* Warning / Yellow */
+.badge-warning {
+    background-color: rgb(var(--warning-bg));
+    color: rgb(var(--text-on-color-inverse));
+    /* Usually dark text on yellow */
+}
+
+/* Ghost / Outline Variant (Self-initiated common pattern) */
+.badge-outline {
+    background-color: transparent;
+    border: 1px solid rgb(var(--border-primary));
+    color: rgb(var(--text-secondary));
+    line-height: 14px;
+    /* Adjust for border */
+}
+
+/* Sizes (Optional, but good to have) */
+.badge-large {
+    height: 20px;
+    min-width: 20px;
+    padding: 0 6px;
+    font-size: 13px;
+    line-height: 20px;
+}

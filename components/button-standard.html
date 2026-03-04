@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Component Showcase - All Variants</title>
+    <link rel="stylesheet" href="../assets/css/colors.css">
+    <link rel="stylesheet" href="../assets/css/typography.css">
+    <link rel="stylesheet" href="../assets/css/button-base.css">
+    <link rel="stylesheet" href="../assets/css/button-standard.css">
+    <style>
+        body {
+            padding: 60px;
+            background-color: rgb(var(--bg-muted));
+            font-family: var(--font-sans);
+        }
+
+        .showcase-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+        }
+
+        h1 {
+            margin-bottom: 40px;
+            color: rgb(var(--text-primary));
+        }
+
+        .section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 32px;
+            color: rgb(var(--text-primary));
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: rgb(var(--border-primary));
+        }
+
+        .variant-grid {
+            display: grid;
+            grid-template-columns: 200px repeat(4, 1fr);
+            gap: 24px;
+            align-items: center;
+        }
+
+        .grid-header {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: rgb(var(--text-tertiary));
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgb(var(--border-light));
+        }
+
+        .row-label {
+            font-size: 14px;
+            font-weight: 500;
+            color: rgb(var(--text-secondary));
+            padding: 16px 0;
+        }
+
+        .button-cell {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 16px 0;
+        }
+
+        .icon-svg {
+            width: 16px;
+            height: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="showcase-container">
+        <h1>Button Component Variants</h1>
+
+        <!-- PRIMARY BUTTONS SECTION -->
+        <div class="section">
+            <h2 class="section-title">Primary Button</h2>
+
+            <div class="variant-grid">
+                <!-- Headers -->
+                <div class="grid-header">Variant & Size</div>
+                <div class="grid-header">Default</div>
+                <div class="grid-header">Hover</div>
+                <div class="grid-header">Active</div>
+                <div class="grid-header">Disabled</div>
+
+                <!-- Medium Label -->
+                <div class="row-label">Medium</div>
+                <div class="button-cell"><button class="btn btn-md btn-primary">Label</button></div>
+                <div class="button-cell"><button class="btn btn-md btn-primary hover">Label</button></div>
+                <div class="button-cell"><button class="btn btn-md btn-primary active">Label</button></div>
+                <div class="button-cell"><button class="btn btn-md btn-primary" disabled>Label</button></div>
+
+                <!-- Medium Left Icon -->
+                <div class="row-label">Medium Left Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-primary">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-primary hover">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-primary active">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-primary" disabled>
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+
+                <!-- Medium Right Icon -->
+                <div class="row-label">Medium Right Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-primary">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-primary hover">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-primary active">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-primary" disabled>
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Small Label -->
+                <div class="row-label">Small</div>
+                <div class="button-cell"><button class="btn btn-sm btn-primary">Label</button></div>
+                <div class="button-cell"><button class="btn btn-sm btn-primary hover">Label</button></div>
+                <div class="button-cell"><button class="btn btn-sm btn-primary active">Label</button></div>
+                <div class="button-cell"><button class="btn btn-sm btn-primary" disabled>Label</button></div>
+
+                <!-- Small Left Icon -->
+                <div class="row-label">Small Left Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-primary">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-primary hover">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-primary active">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-primary" disabled>
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+
+                <!-- Small Right Icon -->
+                <div class="row-label">Small Right Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-primary">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-primary hover">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-primary active">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-primary" disabled>
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECONDARY BUTTONS SECTION -->
+        <div class="section">
+            <h2 class="section-title">Secondary Button</h2>
+
+            <div class="variant-grid">
+                <!-- Headers -->
+                <div class="grid-header">Variant & Size</div>
+                <div class="grid-header">Default</div>
+                <div class="grid-header">Hover</div>
+                <div class="grid-header">Active</div>
+                <div class="grid-header">Disabled</div>
+
+                <!-- Medium Label -->
+                <div class="row-label">Medium</div>
+                <div class="button-cell"><button class="btn btn-md btn-secondary">Label</button></div>
+                <div class="button-cell"><button class="btn btn-md btn-secondary hover">Label</button></div>
+                <div class="button-cell"><button class="btn btn-md btn-secondary active">Label</button></div>
+                <div class="button-cell"><button class="btn btn-md btn-secondary" disabled>Label</button></div>
+
+                <!-- Medium Left Icon -->
+                <div class="row-label">Medium Left Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-secondary">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-secondary hover">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-secondary active">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-secondary" disabled>
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+
+                <!-- Medium Right Icon -->
+                <div class="row-label">Medium Right Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-secondary">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-secondary hover">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-secondary active">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-secondary" disabled>
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Small Label -->
+                <div class="row-label">Small</div>
+                <div class="button-cell"><button class="btn btn-sm btn-secondary">Label</button></div>
+                <div class="button-cell"><button class="btn btn-sm btn-secondary hover">Label</button></div>
+                <div class="button-cell"><button class="btn btn-sm btn-secondary active">Label</button></div>
+                <div class="button-cell"><button class="btn btn-sm btn-secondary" disabled>Label</button></div>
+
+                <!-- Small Left Icon -->
+                <div class="row-label">Small Left Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-secondary">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-secondary hover">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-secondary active">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-secondary" disabled>
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+
+                <!-- Small Right Icon -->
+                <div class="row-label">Small Right Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-secondary">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-secondary hover">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-secondary active">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-secondary" disabled>
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- TERTIARY BUTTONS SECTION -->
+        <div class="section">
+            <h2 class="section-title">Tertiary Button</h2>
+
+            <div class="variant-grid">
+                <!-- Headers -->
+                <div class="grid-header">Variant & Size</div>
+                <div class="grid-header">Default</div>
+                <div class="grid-header">Hover</div>
+                <div class="grid-header">Active</div>
+                <div class="grid-header">Disabled</div>
+
+                <!-- Medium Label -->
+                <div class="row-label">Medium</div>
+                <div class="button-cell"><button class="btn btn-md btn-tertiary">Label</button></div>
+                <div class="button-cell"><button class="btn btn-md btn-tertiary hover">Label</button></div>
+                <div class="button-cell"><button class="btn btn-md btn-tertiary active">Label</button></div>
+                <div class="button-cell"><button class="btn btn-md btn-tertiary" disabled>Label</button></div>
+
+                <!-- Medium Left Icon -->
+                <div class="row-label">Medium Left Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-tertiary">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-tertiary hover">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-tertiary active">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-tertiary" disabled>
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+
+                <!-- Medium Right Icon -->
+                <div class="row-label">Medium Right Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-tertiary">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-tertiary hover">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-tertiary active">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-md btn-tertiary" disabled>
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Small Label -->
+                <div class="row-label">Small</div>
+                <div class="button-cell"><button class="btn btn-sm btn-tertiary">Label</button></div>
+                <div class="button-cell"><button class="btn btn-sm btn-tertiary hover">Label</button></div>
+                <div class="button-cell"><button class="btn btn-sm btn-tertiary active">Label</button></div>
+                <div class="button-cell"><button class="btn btn-sm btn-tertiary" disabled>Label</button></div>
+
+                <!-- Small Left Icon -->
+                <div class="row-label">Small Left Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-tertiary">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-tertiary hover">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-tertiary active">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-tertiary" disabled>
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                        Label
+                    </button>
+                </div>
+
+                <!-- Small Right Icon -->
+                <div class="row-label">Small Right Icon</div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-tertiary">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-tertiary hover">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-tertiary active">
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="button-cell">
+                    <button class="btn btn-sm btn-tertiary" disabled>
+                        Label
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

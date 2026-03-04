@@ -1,0 +1,47 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 2px;
+    font-family: var(--font-sans);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid transparent;
+    text-decoration: none;
+    white-space: nowrap;
+    outline: none;
+}
+
+/* Sizes */
+.btn-md {
+    height: 32px;
+    padding: 0 16px;
+    font-size: var(--text-label-base-size);
+    line-height: var(--text-label-base-height);
+}
+
+
+.btn-sm {
+    height: 24px;
+    padding: 0 8px;
+    font-size: var(--text-label-small-size);
+    line-height: var(--text-label-small-height);
+}
+
+
+
+.btn-xs {
+    height: 16px;
+    padding: 0 4px;
+    font-size: 10px;
+    line-height: 12px;
+}
+
+/* Base Icon Styles */
+.btn svg {
+    width: 16px;
+    height: 16px;
+    display: block;
+}

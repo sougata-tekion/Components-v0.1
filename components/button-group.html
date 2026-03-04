@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Group Component</title>
+    <link rel="stylesheet" href="../assets/css/colors.css">
+    <link rel="stylesheet" href="../assets/css/typography.css">
+    <link rel="stylesheet" href="button-group.css">
+    <style>
+        body {
+            padding: 40px;
+            background-color: rgb(var(--bg-muted));
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            margin-bottom: 24px;
+            font-size: 24px;
+            font-weight: 600;
+            color: rgb(var(--text-primary));
+        }
+
+        .showcase-row {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            margin-bottom: 32px;
+        }
+
+        .label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 12px;
+            color: rgb(var(--text-tertiary));
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Primary Button Group -->
+    <section>
+        <h2>Primary Button Group</h2>
+
+        <div class="showcase-row">
+            <div>
+                <span class="label">Text Only</span>
+                <div class="button-group">
+                    <button class="button-group-item selected">Label 1</button>
+                    <button class="button-group-item">Label 2</button>
+                    <button class="button-group-item">Label 3</button>
+                </div>
+            </div>
+
+            <div>
+                <span class="label">Icon + Text</span>
+                <div class="button-group">
+                    <button class="button-group-item selected">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-6h2v6zm0-8h-2V7h2v2z" />
+                        </svg>
+                        <span>Info</span>
+                    </button>
+                    <button class="button-group-item">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z" />
+                        </svg>
+                        <span>Settings</span>
+                    </button>
+                </div>
+            </div>
+
+            <div>
+                <span class="label">Icon Only</span>
+                <div class="button-group">
+                    <button class="button-group-item">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+                        </svg>
+                    </button>
+                    <button class="button-group-item selected">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div>
+                <span class="label">With Badge</span>
+                <div class="button-group">
+                    <button class="button-group-item selected">
+                        <span>Messages</span>
+                        <span class="badge">21</span>
+                    </button>
+                    <button class="button-group-item">
+                        <span>Notifications</span>
+                        <span class="badge">5</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="showcase-row">
+            <div>
+                <span class="label">Disabled</span>
+                <div class="button-group">
+                    <button class="button-group-item" disabled>Option 1</button>
+                    <button class="button-group-item" disabled>Option 2</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secondary Button Group -->
+    <section>
+        <h2>Secondary Button Group</h2>
+        <p class="label">Gray background default, usually used on white surfaces or for lower emphasis.</p>
+
+        <div class="showcase-row">
+            <div>
+                <span class="label">Text Only</span>
+                <div class="button-group button-group-secondary">
+                    <button class="button-group-item selected">Daily</button>
+                    <button class="button-group-item">Weekly</button>
+                    <button class="button-group-item">Monthly</button>
+                </div>
+            </div>
+
+            <div>
+                <span class="label">Small Size</span>
+                <div class="button-group button-group-secondary small">
+                    <button class="button-group-item">Small 1</button>
+                    <button class="button-group-item selected">Small 2</button>
+                    <button class="button-group-item">Small 3</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Simple logic to toggle selection
+        document.addEventListener('click', function (e) {
+            const button = e.target.closest('.button-group-item');
+            if (button && !button.disabled) {
+                const group = button.closest('.button-group');
+                if (group) {
+                    // Deselect all in this group
+                    group.querySelectorAll('.button-group-item').forEach(b => b.classList.remove('selected'));
+                    // Select clicked
+                    button.classList.add('selected');
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
