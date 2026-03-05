@@ -69,6 +69,54 @@ Components v0.1/
 
 ---
 
+## ⚠️ Figma-to-CSS Token Naming (Read This First)
+
+The Figma design file uses an **older token naming convention**. The CSS codebase uses **newer semantic names**. When implementing components from Figma, always translate to the modern CSS names.
+
+### The Rule
+
+> **Figma token names are for reading. CSS semantic tokens are for writing.**
+>
+> Read the design intent from Figma, but always write code using the `--color-*` (colors) and `--text-*` (typography) semantic token names defined in the CSS.
+
+### How the Layers Work
+
+```
+Figma (legacy names)          CSS Compat Aliases           CSS Semantic Tokens (USE THESE)
+─────────────────────         ──────────────────           ───────────────────────────────
+bg-primary              →     --bg-primary            →    --color-bg-primary
+border-dark             →     --border-dark           →    --color-border-dark
+bg-negative             →     --bg-negative           →    --color-negative-bg
+support-bg1             →     --support-bg1           →    --color-support-bg-1
+heading/1               →     --heading-1-*           →    --text-heading-1-*
+paragraph/medium        →     --paragraph-medium-*    →    --text-paragraph-base-*
+label/medium            →     --label-medium-*        →    --text-label-base-*
+```
+
+### Where to Find the Mappings
+
+| Token type | File | Mapping section |
+|---|---|---|
+| Colors | `assets/css/tokens/colors.css` | Section 2: "Compat Aliases" — flat names → `--color-*` |
+| Typography | `assets/css/tokens/typography.css` | "Deprecated" section — Figma composite names → `--text-*` |
+
+### Quick Lookup Steps
+
+1. Note the token name from Figma (e.g., `accent-bg-hover`).
+2. Open the relevant CSS file and search the compat/deprecated section.
+3. Read the comment to find the semantic token (e.g., `→ --color-accent-bg-hover`).
+4. Use that semantic token in your CSS: `var(--color-accent-bg-hover)`.
+
+### Key Naming Differences
+
+*   **Color prefix:** All color tokens gain a `--color-` prefix (e.g., `bg-primary` → `--color-bg-primary`).
+*   **Word reorder:** Negative/Warning/Positive background tokens flip the category and role (e.g., Figma `bg-negative` → CSS `--color-negative-bg`).
+*   **Dash before numbers:** Support tokens add a dash (e.g., `support-bg1` → `--color-support-bg-1`).
+*   **Typography prefix:** All typography tokens gain a `--text-` prefix (e.g., `heading-1` → `--text-heading-1`).
+*   **"medium" → "base":** Figma's `paragraph/medium` and `label/medium` are called `paragraph-base` and `label-base` in CSS.
+
+---
+
 ## 1. Typography
 
 **Font Family:** `Proxima Nova`, sans-serif.

@@ -15,6 +15,35 @@ These instructions summarize the workflow and best practices established during 
 
 Do not rely on a cursory glance. You must drill down into specific Figma nodes for *each* variant type, as properties often differ subtly.
 
+*   **⚠️ Figma → CSS Token Translation (CRITICAL):**
+
+    The Figma design file uses an **older naming convention** for tokens. The CSS codebase has since migrated to a **newer semantic naming convention**. When reading token names from Figma, you **must** translate them to their modern CSS equivalents before writing any code.
+
+    **Never use Figma's token names directly in component CSS.** Always look up the mapping first.
+
+    *   **Where to find the mappings:**
+        *   **Colors:** `assets/css/tokens/colors.css` — Section 2 ("Compat Aliases") maps flat Figma names to `--color-*` semantic tokens. Each alias has a comment showing the replacement.
+        *   **Typography:** `assets/css/tokens/typography.css` — The "Deprecated" section maps old Figma composite style names to `--text-*` semantic tokens.
+
+    *   **Translation workflow:**
+        1.  Read the token name from Figma (e.g., `bg-primary`, `border-dark`, `heading/1`, `paragraph/medium`).
+        2.  Search the compat/deprecated section in the relevant CSS file for that name.
+        3.  Use the **semantic token** it points to in your CSS (e.g., `--color-bg-primary`, `--color-border-dark`, `--text-heading-1`, `--text-paragraph-base`).
+
+    *   **Common naming differences to watch for:**
+
+        | Figma name | CSS semantic token | Note |
+        |---|---|---|
+        | `bg-primary` | `--color-bg-primary` | Added `color-` prefix |
+        | `border-dark` | `--color-border-dark` | Added `color-` prefix |
+        | `bg-negative` | `--color-negative-bg` | Prefix moved + `color-` added |
+        | `support-bg1` | `--color-support-bg-1` | Dash before number + `color-` prefix |
+        | `heading/1` | `--text-heading-1` | Slash → dash, `text-` prefix |
+        | `paragraph/medium` | `--text-paragraph-base` | "medium" renamed to "base" |
+        | `label/medium` | `--text-label-base` | "medium" renamed to "base" |
+
+    *   **Rule:** If a Figma token name does not appear in the compat/deprecated mapping, it may be a new token. Check the semantic section (Section 1 of `colors.css` or the main `:root` block in `typography.css`) before inventing a new variable.
+
 *   **Colors & Tokens:**
     *   **Don't Guess:** Never assume a border is just `border-primary`. In the Button task, the Secondary button border was actually `border-dark` (#969aa3), and Tertiary text was `text-secondary` (#444f5c).
     *   **Disabled States:** Check disabled states specifically. They often use specific "on-color-disabled" tokens rather than generic disabled text colors.
@@ -26,7 +55,8 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
 
 ## 3. Implementation Guidelines (CSS)
 
-*   **Variables First:** Always map properties to CSS variables (e.g., `var(--border-dark)`) instead of hex codes. Tokens resolve to hex values, so use `var()` directly — never wrap in `rgb()`.
+*   **Semantic Tokens Only:** Always use the modern `--color-*` and `--text-*` semantic token names in component CSS. Never use the flat/legacy names from Figma (e.g., write `var(--color-border-dark)` not `var(--border-dark)`). The compat aliases exist solely for backward compatibility with older code — new code must not rely on them.
+*   **No Hex Codes:** Tokens resolve to hex values, so use `var()` directly — never hardcode hex values or wrap in `rgb()`.
 *   **Pseudo-classes:** Implement `:hover`, `:active`, and `:disabled` mapped strictly to the Figma prototype's state colors.
 *   **Box Model:** Use `inline-flex` for alignment consistency.
 
