@@ -244,6 +244,7 @@
 
    /* —— Borders ———————————————————————————————————————————— */
 
+   --border: var(--color-border-primary);  /* → --color-border-primary  (Figma: border) */
    --border-primary: var(--color-border-primary);  /* → --color-border-primary            */
    --border-dark: var(--color-border-dark);  /* → --color-border-dark               */
    --border-light: var(--color-border-light);  /* → --color-border-light              */
