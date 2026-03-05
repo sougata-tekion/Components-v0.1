@@ -8,187 +8,125 @@
     box-sizing: border-box;
     white-space: nowrap;
     gap: 4px;
-    /* Space between text and icon */
 
-    /* Typography defaults */
+    /* Typography: label/small-bold */
     font-family: var(--font-family);
-    font-weight: 600;
-    text-transform: none;
+    font-size: var(--text-label-small-size);
+    font-weight: var(--font-weight-semibold);
+    line-height: 16px;
     letter-spacing: 0;
 }
 
-/* --- Sizes --- */
+/* ======================== SIZES ======================== */
 
-/* Small Size */
+/* Default / Small */
 .lozenge-small {
     height: 16px;
-    padding: 0 4px;
-    font-size: 11px;
-    line-height: 16px;
-    gap: 2px;
+    padding: 0 8px;
 }
 
-/* Large Size */
+/* Large */
 .lozenge-large {
     height: 24px;
-    padding: 0 8px;
-    font-size: 12px;
-    line-height: 24px;
-    gap: 6px;
+    padding: 4px 10px;
 }
 
-/* --- Type / Shape --- */
+/* ======================== SHAPES ======================== */
 
-/* Rounded / Pill (Default) */
+/* Pill (rounded) */
 .lozenge-pill {
-    border-radius: 999px;
+    border-radius: 1000px;
 }
 
 /* Square */
 .lozenge-square {
-    border-radius: 4px;
+    border-radius: 2px;
 }
 
-/* --- Styles & Colors --- */
-
-/* 1. Solid Styles */
+/* ======================== SOLID VARIANTS ======================== */
 
 /* Accent (Blue) */
 .lozenge-solid-accent {
-    background-color: var(--accent-bg);
-    color: var(--text-on-color);
+    background-color: var(--color-accent-bg);
+    color: var(--color-text-on-color);
 }
 
 /* Negative (Red) */
 .lozenge-solid-negative {
-    background-color: var(--bg-negative);
-    color: var(--text-on-color);
+    background-color: var(--color-support-fg-1);
+    color: var(--color-text-on-color);
 }
 
-/* Warning (Yellow) */
+/* Warning (Orange) */
 .lozenge-solid-warning {
-    background-color: var(--warning-bg);
-    color: var(--text-on-color-inverse);
+    background-color: var(--color-support-fg-3);
+    color: var(--color-text-on-color-inverse);
 }
 
 /* Positive (Green) */
 .lozenge-solid-positive {
-    background-color: var(--positive-bg);
-    color: var(--text-on-color);
+    background-color: var(--color-support-fg-4);
+    color: var(--color-text-on-color);
 }
 
-/* Dark (Slate/Dark Grey) */
+/* Dark (Slate) */
 .lozenge-solid-dark {
-    background-color: var(--always-dark-bg-primary);
-    color: var(--text-on-color);
+    background-color: var(--color-support-fg-10);
+    color: var(--color-text-on-color);
 }
 
-/* Neutral (Light Grey) */
+/* Neutral (Grey) */
 .lozenge-solid-neutral {
-    background-color: var(--bg-tertiary);
-    color: var(--text-primary);
+    background-color: var(--color-bg-secondary);
+    color: var(--color-text-secondary);
 }
 
-
-/* 2. Outline Styles */
-/* Note: Outline usually uses currentcolor or specified border color with matching text */
+/* ======================== OUTLINE VARIANTS ======================== */
 
 /* Accent Outline */
 .lozenge-outline-accent {
-    background-color: transparent;
-    border: 1px solid var(--accent-border);
-    color: var(--accent-text);
+    background-color: var(--color-support-bg-7);
+    border: 1px solid var(--color-accent-bg);
+    color: var(--color-accent-text);
 }
-
-.lozenge-outline-accent.lozenge-small {
-    line-height: 14px;
-}
-
-.lozenge-outline-accent.lozenge-large {
-    line-height: 22px;
-}
-
 
 /* Negative Outline */
 .lozenge-outline-negative {
-    background-color: transparent;
-    border: 1px solid var(--negative-border);
-    color: var(--negative-text);
+    background-color: var(--color-support-bg-1);
+    border: 1px solid var(--color-support-fg-1);
+    color: var(--color-support-fg-1);
 }
-
-.lozenge-outline-negative.lozenge-small {
-    line-height: 14px;
-}
-
-.lozenge-outline-negative.lozenge-large {
-    line-height: 22px;
-}
-
 
 /* Warning Outline */
 .lozenge-outline-warning {
-    background-color: transparent;
-    border: 1px solid var(--warning-border);
-    color: var(--warning-text);
+    background-color: var(--color-support-bg-3);
+    border: 1px solid var(--color-support-fg-3);
+    color: var(--color-text-secondary);
 }
-
-.lozenge-outline-warning.lozenge-small {
-    line-height: 14px;
-}
-
-.lozenge-outline-warning.lozenge-large {
-    line-height: 22px;
-}
-
 
 /* Positive Outline */
 .lozenge-outline-positive {
-    background-color: transparent;
-    border: 1px solid var(--positive-border);
-    color: var(--positive-text);
+    background-color: var(--color-support-bg-4);
+    border: 1px solid var(--color-support-fg-4);
+    color: var(--color-support-fg-4);
 }
-
-.lozenge-outline-positive.lozenge-small {
-    line-height: 14px;
-}
-
-.lozenge-outline-positive.lozenge-large {
-    line-height: 22px;
-}
-
 
 /* Dark Outline */
 .lozenge-outline-dark {
-    background-color: transparent;
-    border: 1px solid var(--always-dark-border);
-    color: var(--always-dark-bg-primary);
+    background-color: var(--color-support-bg-11);
+    border: 1px solid var(--color-support-fg-10);
+    color: var(--color-support-fg-10);
 }
-
-.lozenge-outline-dark.lozenge-small {
-    line-height: 14px;
-}
-
-.lozenge-outline-dark.lozenge-large {
-    line-height: 22px;
-}
-
 
 /* Neutral Outline */
 .lozenge-outline-neutral {
     background-color: transparent;
-    border: 1px solid var(--border-dark);
-    color: var(--text-primary);
+    border: 1px solid var(--color-bg-secondary);
+    color: var(--color-text-secondary);
 }
 
-.lozenge-outline-neutral.lozenge-small {
-    line-height: 14px;
-}
+/* ======================== CLOSE ICON ======================== */
 
-.lozenge-outline-neutral.lozenge-large {
-    line-height: 22px;
-}
-
-/* --- Close Icon --- */
 .lozenge-close {
     display: inline-flex;
     align-items: center;
@@ -201,29 +139,10 @@
 
 .lozenge-close:hover {
     opacity: 1;
-    background-color: rgba(0, 0, 0, 0.1);
-    /* Subtle hover bg */
 }
 
 .lozenge-close svg {
-    fill: currentColor;
-    width: 8px;
-    height: 8px;
-}
-
-/* Adjust icon size for large lozenge if needed */
-.lozenge-large .lozenge-close svg {
-    width: 10px;
-    height: 10px;
-}
-
-/* Adjust margins/padding when close icon is present */
-/* For Pill shape, we might want a bit more padding on the right if there's a close icon */
-.lozenge-pill:has(.lozenge-close) {
-    padding-right: 4px;
-    /* Ensure 4px on right */
-}
-
-.lozenge-pill.lozenge-large:has(.lozenge-close) {
-    padding-right: 6px;
+    width: 12px;
+    height: 12px;
+    fill: none;
 }
