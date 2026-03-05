@@ -11,7 +11,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-Thin.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-Thin.ttf') format('truetype');
   font-weight: 100;
   font-style: normal;
   font-display: swap;
@@ -19,7 +19,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-Light.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-Light.ttf') format('truetype');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -27,7 +27,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-LightIt.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-LightIt.ttf') format('truetype');
   font-weight: 300;
   font-style: italic;
   font-display: swap;
@@ -35,7 +35,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-Regular.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -43,7 +43,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-RegIt.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-RegIt.ttf') format('truetype');
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -51,7 +51,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-Sbold.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-Sbold.ttf') format('truetype');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -59,7 +59,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-SboldIt.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-SboldIt.ttf') format('truetype');
   font-weight: 600;
   font-style: italic;
   font-display: swap;
@@ -67,7 +67,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-Bold.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-Bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -75,7 +75,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-BoldIt.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-BoldIt.ttf') format('truetype');
   font-weight: 700;
   font-style: italic;
   font-display: swap;
@@ -83,7 +83,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-Xbold.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-Xbold.ttf') format('truetype');
   font-weight: 800;
   font-style: normal;
   font-display: swap;
@@ -91,7 +91,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-XboldIt.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-XboldIt.ttf') format('truetype');
   font-weight: 800;
   font-style: italic;
   font-display: swap;
@@ -99,7 +99,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-Black.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-Black.ttf') format('truetype');
   font-weight: 900;
   font-style: normal;
   font-display: swap;
@@ -107,7 +107,7 @@
 
 @font-face {
   font-family: 'Proxima Nova';
-  src: url('../fonts/ProximaNova-BlackIt.ttf') format('truetype');
+  src: url('../../fonts/ProximaNova-BlackIt.ttf') format('truetype');
   font-weight: 900;
   font-style: italic;
   font-display: swap;
@@ -122,7 +122,7 @@
 /*
 @font-face {
   font-family: 'Manrope';
-  src: url('../fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  src: url('../../fonts/Manrope-VariableFont_wght.ttf') format('truetype');
   font-weight: 200 800;
   font-style: normal;
   font-display: swap;
@@ -130,7 +130,7 @@
 
 @font-face {
   font-family: 'Manrope';
-  src: url('../fonts/Manrope-Medium.ttf') format('truetype');
+  src: url('../../fonts/Manrope-Medium.ttf') format('truetype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -138,7 +138,7 @@
 
 @font-face {
   font-family: 'Manrope';
-  src: url('../fonts/Manrope-SemiBold.ttf') format('truetype');
+  src: url('../../fonts/Manrope-SemiBold.ttf') format('truetype');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -146,7 +146,7 @@
 
 @font-face {
   font-family: 'Manrope';
-  src: url('../fonts/Manrope-Bold.ttf') format('truetype');
+  src: url('../../fonts/Manrope-Bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -154,7 +154,7 @@
 
 @font-face {
   font-family: 'Manrope';
-  src: url('../fonts/Manrope-ExtraBold.ttf') format('truetype');
+  src: url('../../fonts/Manrope-ExtraBold.ttf') format('truetype');
   font-weight: 800;
   font-style: normal;
   font-display: swap;
@@ -162,7 +162,7 @@
 
 @font-face {
   font-family: 'Fragment Mono';
-  src: url('../fonts/FragmentMono-Regular.ttf') format('truetype');
+  src: url('../../fonts/FragmentMono-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -170,7 +170,7 @@
 
 @font-face {
   font-family: 'Fragment Mono';
-  src: url('../fonts/FragmentMono-Italic.ttf') format('truetype');
+  src: url('../../fonts/FragmentMono-Italic.ttf') format('truetype');
   font-weight: 400;
   font-style: italic;
   font-display: swap;

@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(python3 -c \":*)",
-      "Bash(test -f /tmp/app-tokens.css)",
-      "Bash(open \"/Users/sougata/Projects/Components v0.1/output.html\")"
-    ]
-  }
-}

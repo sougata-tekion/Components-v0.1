@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System</title>
+    <link rel="stylesheet" href="assets/css/tokens/primitives.css">
+    <link rel="stylesheet" href="assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="assets/css/tokens/typography.css">
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            height: 100%;
+            font-family: var(--font-family);
+            background-color: var(--bg-secondary);
+            color: var(--text-primary);
+        }
+
+        /* ── Shell layout ── */
+
+        .shell {
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* ── Sidebar ── */
+
+        .sidebar {
+            width: 232px;
+            flex-shrink: 0;
+            background-color: var(--bg-primary);
+            border-right: 1px solid var(--border-primary);
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+        }
+
+        .sidebar-header {
+            padding: 20px 16px 16px;
+            border-bottom: 1px solid var(--border-primary);
+        }
+
+        .sidebar-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: 0.01em;
+        }
+
+        .sidebar-subtitle {
+            font-size: 11px;
+            color: var(--text-tertiary);
+            margin-top: 2px;
+        }
+
+        /* ── Nav sections ── */
+
+        .nav-section {
+            padding: 16px 0 8px;
+        }
+
+        .nav-section + .nav-section {
+            border-top: 1px solid var(--border-primary);
+        }
+
+        .nav-section-label {
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-tertiary);
+            padding: 0 16px 8px;
+        }
+
+        /* ── Nav group (e.g. Buttons) ── */
+
+        .nav-group-label {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            padding: 6px 16px 2px;
+            margin-top: 4px;
+        }
+
+        /* ── Nav items ── */
+
+        .nav-item {
+            display: block;
+            width: 100%;
+            text-align: left;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-family);
+            font-size: 13px;
+            color: var(--text-secondary);
+            padding: 7px 16px 7px 16px;
+            border-radius: 0;
+            transition: background-color 0.1s, color 0.1s;
+            line-height: 1.4;
+        }
+
+        .nav-item:hover {
+            background-color: var(--bg-hover);
+            color: var(--text-primary);
+        }
+
+        .nav-item.active {
+            background-color: var(--bg-active);
+            color: var(--text-brand-primary, var(--text-primary));
+            font-weight: 600;
+        }
+
+        /* Indent items that belong to a sub-group */
+        .nav-item--indented {
+            padding-left: 28px;
+        }
+
+        /* ── Content frame ── */
+
+        .content {
+            flex: 1;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #content-frame {
+            width: 100%;
+            height: 100%;
+            border: none;
+            flex: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="shell">
+
+        <!-- Sidebar navigation -->
+        <nav class="sidebar" role="navigation" aria-label="Design system navigation">
+
+            <div class="sidebar-header">
+                <div class="sidebar-title">Design System</div>
+                <div class="sidebar-subtitle">Components &amp; Tokens</div>
+            </div>
+
+            <!-- Tokens -->
+            <div class="nav-section">
+                <div class="nav-section-label">Tokens</div>
+                <button class="nav-item active" data-src="output.html">Design Tokens</button>
+            </div>
+
+            <!-- Components -->
+            <div class="nav-section">
+                <div class="nav-section-label">Components</div>
+
+                <div class="nav-group-label">Buttons</div>
+                <button class="nav-item nav-item--indented" data-src="components/button-standard.html">Standard</button>
+                <button class="nav-item nav-item--indented" data-src="components/button-destructive.html">Destructive</button>
+                <button class="nav-item nav-item--indented" data-src="components/button-dropdown.html">Dropdown</button>
+                <button class="nav-item nav-item--indented" data-src="components/button-group.html">Group</button>
+                <button class="nav-item nav-item--indented" data-src="components/button-icon.html">Icon</button>
+                <button class="nav-item nav-item--indented" data-src="components/button-link.html">Link</button>
+                <button class="nav-item nav-item--indented" data-src="components/button-split.html">Split</button>
+
+                <div class="nav-group-label">Form Controls</div>
+                <button class="nav-item nav-item--indented" data-src="components/checkbox.html">Checkbox</button>
+                <button class="nav-item nav-item--indented" data-src="components/radio.html">Radio</button>
+
+                <div class="nav-group-label">Data Display</div>
+                <button class="nav-item nav-item--indented" data-src="components/badge.html">Badge</button>
+                <button class="nav-item nav-item--indented" data-src="components/lozenge.html">Lozenge</button>
+            </div>
+
+        </nav>
+
+        <!-- Content area: loads target file in an iframe -->
+        <main class="content">
+            <iframe id="content-frame" src="output.html" title="Component preview"></iframe>
+        </main>
+
+    </div>
+
+    <script>
+        const frame = document.getElementById('content-frame');
+        const navItems = document.querySelectorAll('.nav-item[data-src]');
+
+        function navigate(src, activeItem) {
+            frame.src = src;
+            navItems.forEach(item => item.classList.remove('active'));
+            activeItem.classList.add('active');
+            // Persist selection in the URL hash so refreshing restores state
+            history.replaceState(null, '', '#' + encodeURIComponent(src));
+        }
+
+        navItems.forEach(item => {
+            item.addEventListener('click', () => navigate(item.dataset.src, item));
+        });
+
+        // Restore from hash on load
+        const hash = decodeURIComponent(location.hash.slice(1));
+        if (hash) {
+            const match = [...navItems].find(item => item.dataset.src === hash);
+            if (match) navigate(hash, match);
+        }
+    </script>
+</body>
+
+</html>
