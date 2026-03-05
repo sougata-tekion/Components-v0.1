@@ -2,10 +2,10 @@
 .btn-link {
     background-color: transparent;
     border: none;
-    color: rgb(var(--accent-text));
+    color: var(--accent-text);
 
     /* Typography: Label Base Bold */
-    font-family: var(--font-sans);
+    font-family: var(--font-family);
     font-size: var(--text-label-base-size);
     /* 14px */
     line-height: var(--text-label-base-height);
@@ -27,8 +27,8 @@
 /* Hover State */
 .btn-link:not(:disabled):hover,
 .btn-link.hover {
-    background-color: rgb(var(--accent-bg-light));
-    color: rgb(var(--accent-text-hover));
+    background-color: var(--accent-bg-light);
+    color: var(--accent-text-hover);
     text-decoration: none;
 }
 
@@ -36,15 +36,15 @@
 .btn-link:not(:disabled):active,
 .btn-link:not(:disabled).active,
 .btn-link.active {
-    background-color: rgb(var(--accent-bg-light));
-    color: rgb(var(--accent-text-active));
+    background-color: var(--accent-bg-light);
+    color: var(--accent-text-active);
 }
 
 /* Disabled State */
 .btn-link:disabled,
 .btn-link.disabled {
     background-color: transparent;
-    color: rgb(var(--text-on-color-disabled));
+    color: var(--text-on-color-disabled);
     cursor: not-allowed;
 }
 

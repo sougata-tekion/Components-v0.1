@@ -29,8 +29,8 @@
 .radio-circle {
     height: 16px;
     width: 16px;
-    background-color: rgb(var(--bg-primary));
-    border: 1px solid rgb(var(--border-dark));
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-dark);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -48,18 +48,18 @@
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background-color: rgb(var(--accent-bg));
+    background-color: var(--accent-bg);
     transform: scale(0);
     transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* Label Text */
 .radio-label {
-    font-family: var(--font-sans);
+    font-family: var(--font-family);
     font-size: var(--text-paragraph-base-size, 14px);
     line-height: var(--text-paragraph-base-height, 16px);
     font-weight: 400;
-    color: rgb(var(--text-primary));
+    color: var(--text-primary);
     padding-top: 1px;
     /* Optical alignment */
 }
@@ -68,80 +68,80 @@
 
 /* Hover (Unchecked) */
 .radio:hover input:not(:disabled):not(:checked)~.radio-circle {
-    border-color: rgb(var(--accent-border));
+    border-color: var(--accent-border);
 }
 
 /* Checked State */
 .radio input:checked~.radio-circle {
-    border-color: rgb(var(--accent-border));
-    background-color: rgb(var(--bg-primary));
+    border-color: var(--accent-border);
+    background-color: var(--bg-primary);
     /* Keep white background */
 }
 
 .radio input:checked~.radio-circle::after {
     transform: scale(1);
-    background-color: rgb(var(--accent-bg));
+    background-color: var(--accent-bg);
 }
 
 /* Hover (Checked) */
 .radio:hover input:not(:disabled):checked~.radio-circle {
-    border-color: rgb(var(--accent-border-hover));
+    border-color: var(--accent-border-hover);
 }
 
 .radio:hover input:not(:disabled):checked~.radio-circle::after {
-    background-color: rgb(var(--accent-bg-hover));
+    background-color: var(--accent-bg-hover);
 }
 
 /* Active (Pressed) State */
 .radio:active input:not(:disabled)~.radio-circle {
-    border-color: rgb(var(--accent-border-active));
+    border-color: var(--accent-border-active);
 }
 
 .radio:active input:not(:disabled):checked~.radio-circle {
-    border-color: rgb(var(--accent-border-active));
+    border-color: var(--accent-border-active);
 }
 
 .radio:active input:not(:disabled):checked~.radio-circle::after {
-    background-color: rgb(var(--accent-bg-active));
+    background-color: var(--accent-bg-active);
 }
 
 /* Focus State */
 .radio input:focus-visible~.radio-circle {
-    outline: 2px solid rgb(var(--accent-border));
+    outline: 2px solid var(--accent-border);
     outline-offset: 2px;
 }
 
 /* Disabled State */
 .radio input:disabled~.radio-circle {
-    background-color: rgb(var(--bg-disabled));
+    background-color: var(--bg-disabled);
     /* Can be transparent or disabled bg */
-    border-color: rgb(var(--border-disabled));
+    border-color: var(--border-disabled);
     cursor: not-allowed;
 }
 
 .radio input:disabled~.radio-circle::after {
-    background-color: rgb(var(--text-disabled));
+    background-color: var(--text-disabled);
 }
 
 .radio input:disabled~.radio-label {
-    color: rgb(var(--text-disabled));
+    color: var(--text-disabled);
     cursor: not-allowed;
 }
 
 /* For disabled unchecked, we want empty background usually or disabled bg */
 .radio input:disabled:not(:checked)~.radio-circle {
-    background-color: rgb(var(--bg-primary));
+    background-color: var(--bg-primary);
     /* Or bg-disabled if preferred. Figma shot looks white-ish inside for disabled unchecked? Checking.. actually disabled usually has bg-disabled. */
     /* Let's use bg-disabled for better visibility of disabled state if it's not white in design. 
        Re-checking screenshot... 4th item (Disabled Unchecked) looks like it has a white interior with gray border. 
        5th item (Disabled Checked) has white interior with gray dot and gray border.
     */
-    background-color: rgb(var(--bg-primary));
+    background-color: var(--bg-primary);
 }
 
 /* Wait, if it's disabled, the border is light gray. */
 /* Let's ensure specificity for disabled checked dot */
 .radio input:disabled:checked~.radio-circle::after {
-    background-color: rgb(var(--text-disabled));
+    background-color: var(--text-disabled);
     /* Gray dot */
 }

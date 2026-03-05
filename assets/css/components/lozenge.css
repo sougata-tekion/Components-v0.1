@@ -11,7 +11,7 @@
     /* Space between text and icon */
 
     /* Typography defaults */
-    font-family: var(--font-sans);
+    font-family: var(--font-family);
     font-weight: 600;
     text-transform: none;
     letter-spacing: 0;
@@ -55,38 +55,38 @@
 
 /* Accent (Blue) */
 .lozenge-solid-accent {
-    background-color: rgb(var(--accent-bg));
-    color: rgb(var(--text-on-color));
+    background-color: var(--accent-bg);
+    color: var(--text-on-color);
 }
 
 /* Negative (Red) */
 .lozenge-solid-negative {
-    background-color: rgb(var(--bg-negative));
-    color: rgb(var(--text-on-color));
+    background-color: var(--bg-negative);
+    color: var(--text-on-color);
 }
 
 /* Warning (Yellow) */
 .lozenge-solid-warning {
-    background-color: rgb(var(--warning-bg));
-    color: rgb(var(--text-on-color-inverse));
+    background-color: var(--warning-bg);
+    color: var(--text-on-color-inverse);
 }
 
 /* Positive (Green) */
 .lozenge-solid-positive {
-    background-color: rgb(var(--positive-bg));
-    color: rgb(var(--text-on-color));
+    background-color: var(--positive-bg);
+    color: var(--text-on-color);
 }
 
 /* Dark (Slate/Dark Grey) */
 .lozenge-solid-dark {
-    background-color: rgb(var(--always-dark-bg-primary));
-    color: rgb(var(--text-on-color));
+    background-color: var(--always-dark-bg-primary);
+    color: var(--text-on-color);
 }
 
 /* Neutral (Light Grey) */
 .lozenge-solid-neutral {
-    background-color: rgb(var(--bg-tertiary));
-    color: rgb(var(--text-primary));
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
 }
 
 
@@ -96,8 +96,8 @@
 /* Accent Outline */
 .lozenge-outline-accent {
     background-color: transparent;
-    border: 1px solid rgb(var(--accent-border));
-    color: rgb(var(--accent-text));
+    border: 1px solid var(--accent-border);
+    color: var(--accent-text);
 }
 
 .lozenge-outline-accent.lozenge-small {
@@ -112,8 +112,8 @@
 /* Negative Outline */
 .lozenge-outline-negative {
     background-color: transparent;
-    border: 1px solid rgb(var(--negative-border));
-    color: rgb(var(--negative-text));
+    border: 1px solid var(--negative-border);
+    color: var(--negative-text);
 }
 
 .lozenge-outline-negative.lozenge-small {
@@ -128,8 +128,8 @@
 /* Warning Outline */
 .lozenge-outline-warning {
     background-color: transparent;
-    border: 1px solid rgb(var(--warning-border));
-    color: rgb(var(--warning-text));
+    border: 1px solid var(--warning-border);
+    color: var(--warning-text);
 }
 
 .lozenge-outline-warning.lozenge-small {
@@ -144,8 +144,8 @@
 /* Positive Outline */
 .lozenge-outline-positive {
     background-color: transparent;
-    border: 1px solid rgb(var(--positive-border));
-    color: rgb(var(--positive-text));
+    border: 1px solid var(--positive-border);
+    color: var(--positive-text);
 }
 
 .lozenge-outline-positive.lozenge-small {
@@ -160,8 +160,8 @@
 /* Dark Outline */
 .lozenge-outline-dark {
     background-color: transparent;
-    border: 1px solid rgb(var(--always-dark-border));
-    color: rgb(var(--always-dark-bg-primary));
+    border: 1px solid var(--always-dark-border);
+    color: var(--always-dark-bg-primary);
 }
 
 .lozenge-outline-dark.lozenge-small {
@@ -176,8 +176,8 @@
 /* Neutral Outline */
 .lozenge-outline-neutral {
     background-color: transparent;
-    border: 1px solid rgb(var(--border-dark));
-    color: rgb(var(--text-primary));
+    border: 1px solid var(--border-dark);
+    color: var(--text-primary);
 }
 
 .lozenge-outline-neutral.lozenge-small {

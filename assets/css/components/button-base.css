@@ -4,7 +4,7 @@
     justify-content: center;
     gap: 8px;
     border-radius: 2px;
-    font-family: var(--font-sans);
+    font-family: var(--font-family);
     font-weight: var(--font-weight-semibold);
     cursor: pointer;
     transition: all 0.2s ease-in-out;

@@ -1,0 +1,581 @@
+/* ============================================================
+   LAYER 1 · PRIMITIVES
+   Raw, context-free values. Never reference these directly in
+   component CSS — use semantic aliases from colors.css /
+   typography.css instead.
+   ============================================================ */
+
+:root {
+
+  /* —— Color: Neutral ——————————————————————————————————————— */
+
+  --primitive-color-black: #000000;
+  --primitive-color-white: #ffffff;
+  --primitive-color-neutral-50: #f4f5f6;
+  --primitive-color-neutral-100: #edeef0;
+  --primitive-color-neutral-200: #d4d5d6;
+  --primitive-color-neutral-400: #969aa3;
+  --primitive-color-neutral-500: #6d707a;
+  --primitive-color-neutral-700: #444f5c;
+  --primitive-color-neutral-900: #161616;
+
+
+  /* —— Color: Blue (Accent) ————————————————————————————————— */
+
+  --primitive-color-blue-50: #ebf4ff;
+  --primitive-color-blue-100: #dbebff;
+  --primitive-color-blue-400: #3373dd;
+  --primitive-color-blue-500: #4285f4;
+  --primitive-color-blue-600: #0060ff;
+
+
+  /* —— Color: Red (Negative) ———————————————————————————————— */
+
+  --primitive-color-red-50: #feeae6;
+  --primitive-color-red-500: #ef4444;
+  --primitive-color-red-600: #c42106;
+  --primitive-color-red-620: #a01b05;
+  --primitive-color-red-700: #d62508;
+  --primitive-color-red-800: #931904;
+
+
+  /* —— Color: Yellow (Warning) —————————————————————————————— */
+
+  --primitive-color-yellow-50: #fff8e6;
+  --primitive-color-yellow-400: #ffd500;
+  --primitive-color-yellow-500: #e8aa00;
+  --primitive-color-yellow-700: #987002;
+
+
+  /* —— Color: Green (Positive) —————————————————————————————— */
+
+  --primitive-color-green-50: #effaee;
+  --primitive-color-green-400: #60d156;
+  --primitive-color-green-500: #56bf4d;
+  --primitive-color-green-700: #3c8635;
+
+
+  /* —— Color: Slate (Always Dark) ——————————————————————————— */
+
+  --primitive-color-slate-200: #d4d5d6;
+  --primitive-color-slate-400: #b7c7d5;
+  --primitive-color-slate-500: #6f7884;
+  --primitive-color-slate-700: #3f4757;
+  --primitive-color-slate-900: #152532;
+
+
+  /* —— Color: AI Gradient ——————————————————————————————————— */
+
+  --primitive-color-ai-teal-25:  #E7FCFF;
+  --primitive-color-ai-teal-50:  #e7f7f9;
+  --primitive-color-ai-teal-75:  #BDF7FF;
+  --primitive-color-ai-teal-100: #c8e1e4;
+  --primitive-color-ai-teal-200: #acc9cd;
+  --primitive-color-ai-teal-300: #8eccd3;
+  --primitive-color-ai-teal-400: #6ab5be;
+  --primitive-color-ai-warm-50:  #fbf8f2;
+  --primitive-color-ai-warm-75:  #F3E7CD;
+  --primitive-color-ai-warm-85:  #F5EDC9;
+  --primitive-color-ai-warm-100: #ebe3d1;
+  --primitive-color-ai-warm-200: #d6cbb3;
+
+  --primitive-color-ai-brand-blue: #2157f5;
+  --primitive-color-ai-brand-sky: #258dff;
+  --primitive-color-ai-brand-mint: #86ffbb;
+
+  --primitive-color-ai-primary-start: #2c70f5;
+  --primitive-color-ai-primary-end: #c87ae7;
+
+  --primitive-color-ai-blue: #2c70f5;
+  --primitive-color-ai-purple: #c87ae7;
+
+
+  /* —— Color: Analytics ————————————————————————————————————— */
+
+  --primitive-color-analytics-1: #648de6;
+  --primitive-color-analytics-2: #bba8f6;
+  --primitive-color-analytics-3: #2edcea;
+  --primitive-color-analytics-4: #c06868;
+  --primitive-color-analytics-5: #fc9a61;
+  --primitive-color-analytics-6: #fddc4a;
+  --primitive-color-analytics-7: #acd942;
+  --primitive-color-analytics-8: #68bea8;
+  --primitive-color-analytics-9: #eea4da;
+  --primitive-color-analytics-10: #a1c2ff;
+
+
+  /* —— Color: Support Backgrounds (12) ————————————————————— */
+
+  --primitive-color-support-bg-1: #fae3e1;
+  --primitive-color-support-bg-2: #ffe8e0;
+  --primitive-color-support-bg-3: #fff3e0;
+  --primitive-color-support-bg-4: #e1faf0;
+  --primitive-color-support-bg-5: #dcfaf6;
+  --primitive-color-support-bg-6: #e0fdff;
+  --primitive-color-support-bg-7: #e6e9fa;
+  --primitive-color-support-bg-8: #e6e1f5;
+  --primitive-color-support-bg-9: #ffe0ec;
+  --primitive-color-support-bg-10: #e1ecf5;
+  --primitive-color-support-bg-11: #ebf0f5;
+  --primitive-color-support-bg-12: #edd0cd;
+
+
+  /* —— Color: Support Foregrounds (12) ————————————————————— */
+
+  --primitive-color-support-fg-1: #f52f1d;
+  --primitive-color-support-fg-2: #fc602b;
+  --primitive-color-support-fg-3: #ffb23c;
+  --primitive-color-support-fg-4: #06bc75;
+  --primitive-color-support-fg-5: #00bfa5;
+  --primitive-color-support-fg-6: #46cad4;
+  --primitive-color-support-fg-7: #4f68f1;
+  --primitive-color-support-fg-8: #7a64c1;
+  --primitive-color-support-fg-9: #f45191;
+  --primitive-color-support-fg-10: #6285a3;
+  --primitive-color-support-fg-11: #b7c7d5;
+  --primitive-color-support-fg-12: #a11b07;
+
+
+  /* —— Spacing (8px base grid) —————————————————————————————— */
+
+  --primitive-space-none: 0;
+  --primitive-space-2xs: 4px;
+  --primitive-space-xs: 8px;
+  --primitive-space-sm: 12px;
+  --primitive-space-md: 16px;
+  --primitive-space-lg: 20px;
+  --primitive-space-xl: 24px;
+  --primitive-space-2xl: 32px;
+  --primitive-space-3xl: 40px;
+  --primitive-space-4xl: 48px;
+  --primitive-space-5xl: 64px;
+
+
+  /* —— Height Scale (numeric, 4px steps 0–80) ——————————————— */
+
+  --primitive-height-0: 0;
+  --primitive-height-4: 4px;
+  --primitive-height-8: 8px;
+  --primitive-height-12: 12px;
+  --primitive-height-16: 16px;
+  --primitive-height-20: 20px;
+  --primitive-height-24: 24px;
+  --primitive-height-28: 28px;
+  --primitive-height-32: 32px;
+  --primitive-height-36: 36px;
+  --primitive-height-40: 40px;
+  --primitive-height-44: 44px;
+  --primitive-height-48: 48px;
+  --primitive-height-52: 52px;
+  --primitive-height-56: 56px;
+  --primitive-height-60: 60px;
+  --primitive-height-64: 64px;
+  --primitive-height-68: 68px;
+  --primitive-height-72: 72px;
+  --primitive-height-76: 76px;
+  --primitive-height-80: 80px;
+
+
+  /* —— Font Sizes ——————————————————————————————————————————— */
+
+  --primitive-font-size-2xs: 8px;
+  --primitive-font-size-xs: 10px;
+  --primitive-font-size-sm: 12px;
+  --primitive-font-size-md: 14px;
+  --primitive-font-size-lg: 16px;
+  --primitive-font-size-xl: 20px;
+  --primitive-font-size-2xl: 24px;
+  --primitive-font-size-3xl: 32px;
+  --primitive-font-size-4xl: 48px;
+  --primitive-font-size-5xl: 64px;
+  --primitive-font-size-6xl: 80px;
+
+
+  /* —— Font Weights ————————————————————————————————————————— */
+
+  --primitive-font-weight-thin: 100;
+  --primitive-font-weight-extralight: 200;
+  --primitive-font-weight-light: 300;
+  --primitive-font-weight-normal: 400;
+  --primitive-font-weight-medium: 500;
+  --primitive-font-weight-semibold: 600;
+  --primitive-font-weight-bold: 700;
+  --primitive-font-weight-extrabold: 800;
+  --primitive-font-weight-black: 900;
+
+
+  /* —— Line Heights ————————————————————————————————————————— */
+
+  --primitive-line-height-none: 1;
+  --primitive-line-height-tightest: 1.1;
+  --primitive-line-height-tighter: 1.2;
+  --primitive-line-height-tight: 1.25;
+  --primitive-line-height-snug: 1.375;
+  --primitive-line-height-normal: 1.5;
+  --primitive-line-height-relaxed: 1.625;
+  --primitive-line-height-loose: 1.75;
+  --primitive-line-height-looser: 2;
+
+
+  /* —— Border Radius ———————————————————————————————————————— */
+
+  --primitive-radius-none: 0;
+  --primitive-radius-2xs: 2px;
+  --primitive-radius-xs: 4px;
+  --primitive-radius-sm: 6px;
+  --primitive-radius-md: 8px;
+  --primitive-radius-lg: 12px;
+  --primitive-radius-xl: 16px;
+  --primitive-radius-2xl: 20px;
+  --primitive-radius-3xl: 24px;
+  --primitive-radius-4xl: 32px;
+  --primitive-radius-full: 9999px;
+
+
+  /* —— Border Widths ———————————————————————————————————————— */
+
+  --primitive-border-width-none: 0;
+  --primitive-border-width-2xs: 1px;
+  --primitive-border-width-xs: 2px;
+  --primitive-border-width-sm: 3px;
+  --primitive-border-width-md: 4px;
+  --primitive-border-width-lg: 5px;
+  --primitive-border-width-xl: 6px;
+  --primitive-border-width-2xl: 7px;
+  --primitive-border-width-3xl: 8px;
+
+
+  /* —— Shadows ————————————————————————————————————————————— */
+
+  --primitive-shadow-none: none;
+  --primitive-shadow-2xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --primitive-shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --primitive-shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --primitive-shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+  --primitive-shadow-lg: 0 6px 10px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+  --primitive-shadow-xl: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+  --primitive-shadow-2xl: 0 15px 20px rgba(0, 0, 0, 0.1), 0 5px 8px rgba(0, 0, 0, 0.05);
+  --primitive-shadow-3xl: 0 20px 25px rgba(0, 0, 0, 0.1), 0 10px 10px rgba(0, 0, 0, 0.04);
+  --primitive-shadow-4xl: 0 25px 35px rgba(0, 0, 0, 0.15), 0 12px 15px rgba(0, 0, 0, 0.05);
+  --primitive-shadow-5xl: 0 25px 50px rgba(0, 0, 0, 0.25);
+
+
+  /* —— Transitions ————————————————————————————————————————— */
+
+  --primitive-transition-none: 0ms;
+  --primitive-transition-50: 50ms;
+  --primitive-transition-100: 100ms;
+  --primitive-transition-150: 150ms;
+  --primitive-transition-200: 200ms;
+  --primitive-transition-250: 250ms;
+  --primitive-transition-300: 300ms;
+  --primitive-transition-400: 400ms;
+  --primitive-transition-500: 500ms;
+  --primitive-transition-700: 700ms;
+  --primitive-transition-1000: 1000ms;
+
+
+  /* —— Easing —————————————————————————————————————————————— */
+
+  --primitive-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --primitive-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --primitive-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+
+  /* —— Icon Sizes —————————————————————————————————————————— */
+
+  --primitive-size-icon-3xs: 8px;
+  --primitive-size-icon-2xs: 10px;
+  --primitive-size-icon-xs: 12px;
+  --primitive-size-icon-sm: 14px;
+  --primitive-size-icon-md: 16px;
+  --primitive-size-icon-lg: 20px;
+  --primitive-size-icon-xl: 24px;
+  --primitive-size-icon-2xl: 28px;
+  --primitive-size-icon-3xl: 32px;
+  --primitive-size-icon-4xl: 40px;
+  --primitive-size-icon-5xl: 48px;
+
+
+  /* —— Opacity ————————————————————————————————————————————— */
+
+  --primitive-opacity-none: 0;
+  --primitive-opacity-low: 0.25;
+  --primitive-opacity-mid: 0.5;
+  --primitive-opacity-high: 0.75;
+  --primitive-opacity-full: 1;
+
+
+  /* —— Z-index ————————————————————————————————————————————— */
+
+  --primitive-z-index-base: 0;
+  --primitive-z-index-100: 100;
+  --primitive-z-index-200: 200;
+  --primitive-z-index-300: 300;
+  --primitive-z-index-400: 400;
+  --primitive-z-index-500: 500;
+  --primitive-z-index-600: 600;
+  --primitive-z-index-700: 700;
+  --primitive-z-index-max: 9999;
+
+
+  /* —— Letter Spacing —————————————————————————————————————— */
+
+  --primitive-letter-spacing-tightest: -0.04em;
+  --primitive-letter-spacing-tighter: -0.02em;
+  --primitive-letter-spacing-tight: -0.01em;
+  --primitive-letter-spacing-normal: 0em;
+  --primitive-letter-spacing-wide: 0.02em;
+  --primitive-letter-spacing-wider: 0.04em;
+  --primitive-letter-spacing-widest: 0.08em;
+
+
+  /* —— Margin —————————————————————————————————————————————— */
+
+  --primitive-margin-0: 0;
+  --primitive-margin-1: 1px;
+  --primitive-margin-2: 2px;
+  --primitive-margin-4: 4px;
+  --primitive-margin-8: 8px;
+  --primitive-margin-12: 12px;
+  --primitive-margin-16: 16px;
+  --primitive-margin-20: 20px;
+  --primitive-margin-24: 24px;
+  --primitive-margin-28: 28px;
+  --primitive-margin-32: 32px;
+  --primitive-margin-36: 36px;
+  --primitive-margin-40: 40px;
+  --primitive-margin-44: 44px;
+  --primitive-margin-48: 48px;
+  --primitive-margin-56: 56px;
+  --primitive-margin-64: 64px;
+  --primitive-margin-72: 72px;
+  --primitive-margin-80: 80px;
+
+
+  /* —— Container Widths ———————————————————————————————————— */
+
+  --primitive-container-xs: 320px;
+  --primitive-container-sm: 640px;
+  --primitive-container-md: 768px;
+  --primitive-container-lg: 1024px;
+  --primitive-container-xl: 1280px;
+  --primitive-container-2xl: 1536px;
+}
+
+
+/* ============================================================
+   LAYER 2 · SEMANTIC ALIASES (non-color, non-typography)
+   Contextual meaning applied to primitives.
+   ============================================================ */
+:root {
+
+  /* —— Spacing Aliases —————————————————————————————————————— */
+
+  --space-none: var(--primitive-space-none);
+  --space-2xs: var(--primitive-space-2xs);     /* 4px  */
+  --space-xs: var(--primitive-space-xs);       /* 8px  */
+  --space-sm: var(--primitive-space-sm);       /* 12px */
+  --space-md: var(--primitive-space-md);       /* 16px */
+  --space-lg: var(--primitive-space-lg);       /* 20px */
+  --space-xl: var(--primitive-space-xl);       /* 24px */
+  --space-2xl: var(--primitive-space-2xl);     /* 32px */
+  --space-3xl: var(--primitive-space-3xl);     /* 40px */
+  --space-4xl: var(--primitive-space-4xl);     /* 48px */
+  --space-5xl: var(--primitive-space-5xl);     /* 64px */
+
+
+  /* —— Height Aliases — numeric ————————————————————————————— */
+
+  --height-0: var(--primitive-height-0);
+  --height-4: var(--primitive-height-4);
+  --height-8: var(--primitive-height-8);
+  --height-12: var(--primitive-height-12);
+  --height-16: var(--primitive-height-16);
+  --height-20: var(--primitive-height-20);
+  --height-24: var(--primitive-height-24);
+  --height-28: var(--primitive-height-28);
+  --height-32: var(--primitive-height-32);
+  --height-36: var(--primitive-height-36);
+  --height-40: var(--primitive-height-40);
+  --height-44: var(--primitive-height-44);
+  --height-48: var(--primitive-height-48);
+  --height-52: var(--primitive-height-52);
+  --height-56: var(--primitive-height-56);
+  --height-60: var(--primitive-height-60);
+  --height-64: var(--primitive-height-64);
+  --height-68: var(--primitive-height-68);
+  --height-72: var(--primitive-height-72);
+  --height-76: var(--primitive-height-76);
+  --height-80: var(--primitive-height-80);
+
+  /* —— Height Aliases — t-shirt ————————————————————————————— */
+
+  --height-none: var(--height-0);
+  --height-2xs: var(--height-16);     /* 16px */
+  --height-xs: var(--height-20);      /* 20px */
+  --height-sm: var(--height-24);      /* 24px */
+  --height-md: var(--height-28);      /* 28px */
+  --height-lg: var(--height-32);      /* 32px */
+  --height-xl: var(--height-36);      /* 36px */
+  --height-2xl: var(--height-40);     /* 40px */
+  --height-3xl: var(--height-44);     /* 44px */
+  --height-4xl: var(--height-48);     /* 48px */
+  --height-5xl: var(--height-56);     /* 56px */
+  --height-6xl: var(--height-64);     /* 64px */
+
+
+  /* —— Border Radius Aliases ———————————————————————————————— */
+
+  --radius-none: var(--primitive-radius-none);
+  --radius-2xs: var(--primitive-radius-2xs);   /* 2px    */
+  --radius-xs: var(--primitive-radius-xs);     /* 4px    */
+  --radius-sm: var(--primitive-radius-sm);     /* 6px    */
+  --radius-md: var(--primitive-radius-md);     /* 8px    */
+  --radius-lg: var(--primitive-radius-lg);     /* 12px   */
+  --radius-xl: var(--primitive-radius-xl);     /* 16px   */
+  --radius-2xl: var(--primitive-radius-2xl);   /* 20px   */
+  --radius-3xl: var(--primitive-radius-3xl);   /* 24px   */
+  --radius-4xl: var(--primitive-radius-4xl);   /* 32px   */
+  --radius-full: var(--primitive-radius-full); /* 9999px */
+
+
+  /* —— Border Width Aliases ————————————————————————————————— */
+
+  --border-width-none: var(--primitive-border-width-none);
+  --border-width-2xs: var(--primitive-border-width-2xs);   /* 1px */
+  --border-width-xs: var(--primitive-border-width-xs);     /* 2px */
+  --border-width-sm: var(--primitive-border-width-sm);     /* 3px */
+  --border-width-md: var(--primitive-border-width-md);     /* 4px */
+  --border-width-lg: var(--primitive-border-width-lg);     /* 5px */
+  --border-width-xl: var(--primitive-border-width-xl);     /* 6px */
+  --border-width-2xl: var(--primitive-border-width-2xl);   /* 7px */
+  --border-width-3xl: var(--primitive-border-width-3xl);   /* 8px */
+
+
+  /* —— Shadow Aliases ——————————————————————————————————————— */
+
+  --shadow-none: var(--primitive-shadow-none);
+  --shadow-2xs: var(--primitive-shadow-2xs);
+  --shadow-xs: var(--primitive-shadow-xs);
+  --shadow-sm: var(--primitive-shadow-sm);
+  --shadow-md: var(--primitive-shadow-md);
+  --shadow-lg: var(--primitive-shadow-lg);
+  --shadow-xl: var(--primitive-shadow-xl);
+  --shadow-2xl: var(--primitive-shadow-2xl);
+  --shadow-3xl: var(--primitive-shadow-3xl);
+  --shadow-4xl: var(--primitive-shadow-4xl);
+  --shadow-5xl: var(--primitive-shadow-5xl);
+
+
+  /* —— Transition Aliases ——————————————————————————————————— */
+
+  --transition-none: var(--primitive-transition-none);
+  --transition-50: var(--primitive-transition-50);
+  --transition-100: var(--primitive-transition-100);
+  --transition-150: var(--primitive-transition-150);
+  --transition-200: var(--primitive-transition-200);
+  --transition-250: var(--primitive-transition-250);
+  --transition-300: var(--primitive-transition-300);
+  --transition-400: var(--primitive-transition-400);
+  --transition-500: var(--primitive-transition-500);
+  --transition-700: var(--primitive-transition-700);
+  --transition-1000: var(--primitive-transition-1000);
+
+  --transition-fast: var(--primitive-transition-150);
+  --transition-base: var(--primitive-transition-200);
+  --transition-slow: var(--primitive-transition-300);
+  --transition-slower: var(--primitive-transition-500);
+
+  --ease-in: var(--primitive-ease-in);
+  --ease-out: var(--primitive-ease-out);
+  --ease-in-out: var(--primitive-ease-in-out);
+
+
+  /* —— Icon Size Aliases ———————————————————————————————————— */
+
+  --size-icon-3xs: var(--primitive-size-icon-3xs);   /* 8px  */
+  --size-icon-2xs: var(--primitive-size-icon-2xs);   /* 10px */
+  --size-icon-xs: var(--primitive-size-icon-xs);     /* 12px */
+  --size-icon-sm: var(--primitive-size-icon-sm);     /* 14px */
+  --size-icon-md: var(--primitive-size-icon-md);     /* 16px */
+  --size-icon-lg: var(--primitive-size-icon-lg);     /* 20px */
+  --size-icon-xl: var(--primitive-size-icon-xl);     /* 24px */
+  --size-icon-2xl: var(--primitive-size-icon-2xl);   /* 28px */
+  --size-icon-3xl: var(--primitive-size-icon-3xl);   /* 32px */
+  --size-icon-4xl: var(--primitive-size-icon-4xl);   /* 40px */
+  --size-icon-5xl: var(--primitive-size-icon-5xl);   /* 48px */
+
+
+  /* —— Z-index Aliases —————————————————————————————————————— */
+
+  --z-index-base: var(--primitive-z-index-base);
+  --z-index-dropdown: var(--primitive-z-index-100);
+  --z-index-sticky: var(--primitive-z-index-200);
+  --z-index-fixed: var(--primitive-z-index-300);
+  --z-index-modal-backdrop: var(--primitive-z-index-400);
+  --z-index-modal: var(--primitive-z-index-500);
+  --z-index-popover: var(--primitive-z-index-600);
+  --z-index-tooltip: var(--primitive-z-index-700);
+  --z-index-nav: var(--primitive-z-index-max);
+  --z-index-max: var(--primitive-z-index-max);
+
+
+  /* —— Letter Spacing Aliases ——————————————————————————————— */
+
+  --letter-spacing-tightest: var(--primitive-letter-spacing-tightest);  /* -0.04em */
+  --letter-spacing-tighter: var(--primitive-letter-spacing-tighter);    /* -0.02em */
+  --letter-spacing-tight: var(--primitive-letter-spacing-tight);        /* -0.01em */
+  --letter-spacing-normal: var(--primitive-letter-spacing-normal);      /*  0em    */
+  --letter-spacing-wide: var(--primitive-letter-spacing-wide);          /*  0.02em */
+  --letter-spacing-wider: var(--primitive-letter-spacing-wider);        /*  0.04em */
+  --letter-spacing-widest: var(--primitive-letter-spacing-widest);      /*  0.08em */
+
+
+  /* —— Margin Aliases ——————————————————————————————————————— */
+
+  --margin-0: var(--primitive-margin-0);
+  --margin-1: var(--primitive-margin-1);       /*  1px */
+  --margin-2: var(--primitive-margin-2);       /*  2px */
+  --margin-4: var(--primitive-margin-4);       /*  4px */
+  --margin-8: var(--primitive-margin-8);       /*  8px */
+  --margin-12: var(--primitive-margin-12);     /* 12px */
+  --margin-16: var(--primitive-margin-16);     /* 16px */
+  --margin-20: var(--primitive-margin-20);     /* 20px */
+  --margin-24: var(--primitive-margin-24);     /* 24px */
+  --margin-28: var(--primitive-margin-28);     /* 28px */
+  --margin-32: var(--primitive-margin-32);     /* 32px */
+  --margin-36: var(--primitive-margin-36);     /* 36px */
+  --margin-40: var(--primitive-margin-40);     /* 40px */
+  --margin-44: var(--primitive-margin-44);     /* 44px */
+  --margin-48: var(--primitive-margin-48);     /* 48px */
+  --margin-56: var(--primitive-margin-56);     /* 56px */
+  --margin-64: var(--primitive-margin-64);     /* 64px */
+  --margin-72: var(--primitive-margin-72);     /* 72px */
+  --margin-80: var(--primitive-margin-80);     /* 80px */
+
+
+  /* —— Container Aliases ———————————————————————————————————— */
+
+  --container-xs: var(--primitive-container-xs);     /* 320px  */
+  --container-sm: var(--primitive-container-sm);     /* 640px  */
+  --container-md: var(--primitive-container-md);     /* 768px  */
+  --container-lg: var(--primitive-container-lg);     /* 1024px */
+  --container-xl: var(--primitive-container-xl);     /* 1280px */
+  --container-2xl: var(--primitive-container-2xl);   /* 1536px */
+
+
+  /* —— Gap Aliases —————————————————————————————————————————— */
+
+  --gap-none: var(--primitive-space-none);
+  --gap-2xs: var(--primitive-space-2xs);       /* 4px  */
+  --gap-xs: var(--primitive-space-xs);         /* 8px  */
+  --gap-sm: var(--primitive-space-sm);         /* 12px */
+  --gap-md: var(--primitive-space-md);         /* 16px */
+  --gap-lg: var(--primitive-space-lg);         /* 20px */
+  --gap-xl: var(--primitive-space-xl);         /* 24px */
+  --gap-2xl: var(--primitive-space-2xl);       /* 32px */
+  --gap-3xl: var(--primitive-space-3xl);       /* 40px */
+  --gap-4xl: var(--primitive-space-4xl);       /* 48px */
+  --gap-5xl: var(--primitive-space-5xl);       /* 64px */
+}

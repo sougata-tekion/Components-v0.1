@@ -8,9 +8,11 @@ This document outlines the project structure, typography, and color tokens defin
 Components v0.1/
 ├── assets/
 │   ├── css/
-│   │   ├── tokens/              ← Design tokens (color + typography)
-│   │   │   ├── colors.css
-│   │   │   └── typography.css
+│   │   ├── tokens/              ← Design tokens (3-layer architecture)
+│   │   │   ├── primitives.css   ← Layer 1: raw values + non-color/typo aliases
+│   │   │   ├── colors.css       ← Layer 2: semantic color tokens
+│   │   │   ├── typography.css   ← Layer 2: font faces + typographic scale
+│   │   │   └── components.css   ← Layer 3: per-component tokens (commented out)
 │   │   ├── components/          ← Component-specific styles
 │   │   │   ├── button-base.css
 │   │   │   ├── button-standard.css
@@ -41,7 +43,10 @@ Components v0.1/
 
 | What | Where | Notes |
 |------|-------|-------|
-| Color & typography tokens | `assets/css/tokens/` | CSS custom properties — never hardcode hex values |
+| Primitive tokens | `assets/css/tokens/primitives.css` | Layer 1: raw hex values, spacing, heights, radius, shadows, etc. |
+| Color tokens | `assets/css/tokens/colors.css` | Layer 2: semantic colors + compat aliases + deprecated old names |
+| Typography tokens | `assets/css/tokens/typography.css` | Layer 2: font faces, font-size/weight/line-height aliases, typographic scale |
+| Component tokens | `assets/css/tokens/components.css` | Layer 3: per-component token assignments (currently commented out) |
 | Component styles | `assets/css/components/` | One file per component, uses tokens only |
 | Showcase scaffolding | `assets/css/scaffolding/showcase.css` | Layout, grids, headers for showcase pages |
 | Showcase HTML pages | `components/` | HTML only — all CSS is external |
@@ -53,6 +58,7 @@ Components v0.1/
 2. Create `components/<component-name>.html` as the showcase page.
 3. In the HTML `<head>`, link these stylesheets (in order):
     ```html
+    <link rel="stylesheet" href="../assets/css/tokens/primitives.css">
     <link rel="stylesheet" href="../assets/css/tokens/colors.css">
     <link rel="stylesheet" href="../assets/css/tokens/typography.css">
     <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">

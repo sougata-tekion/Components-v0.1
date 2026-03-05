@@ -1,181 +1,291 @@
-:root {
-    /* Font Family */
-    --font-sans: 'Proxima Nova', sans-serif;
+/* ============================================================
+   LAYER 2 · TYPOGRAPHY SEMANTICS
+   Font faces, family, and typographic scale.
+   Requires: primitives.css loaded first.
+   ============================================================ */
 
-    /* Typographic Scale & Weights */
 
-    /* Headings (Weight: 600) */
-    --text-heading-1-size: 32px;
-    --text-heading-1-height: 48px;
+/* ============================================================
+   FONT FACES — Proxima Nova (loaded from /fonts folder)
+   ============================================================ */
 
-    --text-heading-2-size: 26px;
-    --text-heading-2-height: 40px;
-
-    --text-heading-3-size: 24px;
-    --text-heading-3-height: 36px;
-
-    --text-heading-4-size: 20px;
-    --text-heading-4-height: 32px;
-
-    --text-heading-5-size: 16px;
-    --text-heading-5-height: 24px;
-
-    --text-heading-6-size: 14px;
-    --text-heading-6-height: 22px;
-
-    /* Paragraphs (Normal: 400, Bold: 600) */
-    --text-paragraph-large-size: 16px;
-    --text-paragraph-large-height: 24px;
-
-    --text-paragraph-base-size: 14px;
-    --text-paragraph-base-height: 20px;
-
-    --text-paragraph-small-size: 12px;
-    --text-paragraph-small-height: 16px;
-
-    /* Labels (Normal: 400, Bold: 600) */
-    --text-label-xlarge-size: 16px;
-    --text-label-xlarge-height: 16px;
-
-    --text-label-large-size: 16px;
-    --text-label-large-height: 16px;
-
-    --text-label-base-size: 14px;
-    --text-label-base-height: 16px;
-
-    --text-label-small-size: 12px;
-    --text-label-small-height: 18px;
-
-    /* Common Weights */
-    --font-weight-regular: 400;
-    --font-weight-semibold: 600;
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
 }
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-LightIt.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-RegIt.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-Sbold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-SboldIt.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-BoldIt.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-Xbold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-XboldIt.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../fonts/ProximaNova-BlackIt.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* ============================================================
+   FONT FACES — Manrope + Fragment Mono (commented out for now)
+   Uncomment when switching from Proxima Nova to Manrope.
+   ============================================================ */
+
+/*
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fragment Mono';
+  src: url('../fonts/FragmentMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fragment Mono';
+  src: url('../fonts/FragmentMono-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+*/
+
+
+/* ============================================================
+   SEMANTIC TYPOGRAPHY TOKENS
+   ============================================================ */
+:root {
+
+  /* —— Font Family —————————————————————————————————————————— */
+
+  --font-family: 'Proxima Nova', sans-serif;
+  --font-family-mono: monospace;
+
+  /* DEPRECATED — use --font-family instead */
+  --font-sans: var(--font-family);             /* → --font-family */
+
+
+  /* —— Font Size Aliases ———————————————————————————————————— */
+
+  --font-size-2xs: var(--primitive-font-size-2xs);   /* 8px  */
+  --font-size-xs: var(--primitive-font-size-xs);     /* 10px */
+  --font-size-sm: var(--primitive-font-size-sm);     /* 12px */
+  --font-size-md: var(--primitive-font-size-md);     /* 14px */
+  --font-size-lg: var(--primitive-font-size-lg);     /* 16px */
+  --font-size-xl: var(--primitive-font-size-xl);     /* 20px */
+  --font-size-2xl: var(--primitive-font-size-2xl);   /* 24px */
+  --font-size-3xl: var(--primitive-font-size-3xl);   /* 32px */
+  --font-size-4xl: var(--primitive-font-size-4xl);   /* 48px */
+  --font-size-5xl: var(--primitive-font-size-5xl);   /* 64px */
+  --font-size-6xl: var(--primitive-font-size-6xl);   /* 80px */
+
+
+  /* —— Font Weight Aliases —————————————————————————————————— */
+
+  --font-weight-thin: var(--primitive-font-weight-thin);             /* 100 */
+  --font-weight-extralight: var(--primitive-font-weight-extralight); /* 200 */
+  --font-weight-light: var(--primitive-font-weight-light);           /* 300 */
+  --font-weight-normal: var(--primitive-font-weight-normal);         /* 400 */
+  --font-weight-regular: var(--primitive-font-weight-normal);        /* 400 — alias */
+  --font-weight-medium: var(--primitive-font-weight-medium);         /* 500 */
+  --font-weight-semibold: var(--primitive-font-weight-semibold);     /* 600 */
+  --font-weight-bold: var(--primitive-font-weight-bold);             /* 700 */
+  --font-weight-extrabold: var(--primitive-font-weight-extrabold);   /* 800 */
+  --font-weight-black: var(--primitive-font-weight-black);           /* 900 */
+
+
+  /* —— Line Height Aliases —————————————————————————————————— */
+
+  --line-height-none: var(--primitive-line-height-none);           /* 1     */
+  --line-height-tightest: var(--primitive-line-height-tightest);   /* 1.1   */
+  --line-height-tighter: var(--primitive-line-height-tighter);     /* 1.2   */
+  --line-height-tight: var(--primitive-line-height-tight);         /* 1.25  */
+  --line-height-snug: var(--primitive-line-height-snug);           /* 1.375 */
+  --line-height-normal: var(--primitive-line-height-normal);       /* 1.5   */
+  --line-height-relaxed: var(--primitive-line-height-relaxed);     /* 1.625 */
+  --line-height-loose: var(--primitive-line-height-loose);         /* 1.75  */
+  --line-height-looser: var(--primitive-line-height-looser);       /* 2     */
+
+
+  /* —— Typographic Scale (current Figma values) ————————————— */
+
+  /* Headings (Weight: 600 unless noted) */
+  --text-heading-1-size: 32px;
+  --text-heading-1-height: 48px;
+
+  --text-heading-2-size: 26px;
+  --text-heading-2-height: 40px;
+
+  --text-heading-3-size: 24px;
+  --text-heading-3-height: 36px;
+
+  --text-heading-4-size: 20px;
+  --text-heading-4-height: 32px;
+  --text-heading-4-weight: var(--font-weight-semibold);
+
+  --text-heading-5-size: 16px;
+  --text-heading-5-height: 24px;
+  --text-heading-5-weight: var(--font-weight-semibold);
+
+  --text-heading-6-size: 14px;
+  --text-heading-6-height: 22px;
+
+  /* Paragraphs (Normal: 400, Bold: 600) */
+  --text-paragraph-large-size: 16px;
+  --text-paragraph-large-height: 24px;
+
+  --text-paragraph-base-size: 14px;
+  --text-paragraph-base-height: 20px;
+
+  --text-paragraph-small-size: 12px;
+  --text-paragraph-small-height: 16px;
+
+  /* Labels (Normal: 400, Bold: 600) */
+  --text-label-xlarge-size: 16px;
+  --text-label-xlarge-height: 16px;
+
+  --text-label-large-size: 16px;
+  --text-label-large-height: 16px;
+
+  --text-label-base-size: 14px;
+  --text-label-base-height: 16px;
+
+  --text-label-small-size: 12px;
+  --text-label-small-height: 18px;
+}
+
+
+/* ============================================================
+   BASE STYLES
+   ============================================================ */
 
 body {
-    font-family: var(--font-sans);
-}
-
-/* Utilities using Figma Token naming convention (replacing / with -) */
-
-/* Headings */
-.heading-1 {
-    font-size: var(--text-heading-1-size);
-    line-height: var(--text-heading-1-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.heading-2 {
-    font-size: var(--text-heading-2-size);
-    line-height: var(--text-heading-2-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.heading-3 {
-    font-size: var(--text-heading-3-size);
-    line-height: var(--text-heading-3-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.heading-4 {
-    font-size: var(--text-heading-4-size);
-    line-height: var(--text-heading-4-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.heading-5 {
-    font-size: var(--text-heading-5-size);
-    line-height: var(--text-heading-5-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.heading-6 {
-    font-size: var(--text-heading-6-size);
-    line-height: var(--text-heading-6-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-/* Paragraphs */
-.paragraph-large {
-    font-size: var(--text-paragraph-large-size);
-    line-height: var(--text-paragraph-large-height);
-    font-weight: var(--font-weight-regular);
-}
-
-.paragraph-large-bold {
-    font-size: var(--text-paragraph-large-size);
-    line-height: var(--text-paragraph-large-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.paragraph-base {
-    font-size: var(--text-paragraph-base-size);
-    line-height: var(--text-paragraph-base-height);
-    font-weight: var(--font-weight-regular);
-}
-
-.paragraph-base-bold {
-    font-size: var(--text-paragraph-base-size);
-    line-height: var(--text-paragraph-base-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.paragraph-small {
-    font-size: var(--text-paragraph-small-size);
-    line-height: var(--text-paragraph-small-height);
-    font-weight: var(--font-weight-regular);
-}
-
-.paragraph-small-bold {
-    font-size: var(--text-paragraph-small-size);
-    line-height: var(--text-paragraph-small-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-/* Labels */
-.label-xlarge {
-    font-size: var(--text-label-xlarge-size);
-    line-height: var(--text-label-xlarge-height);
-    font-weight: var(--font-weight-regular);
-}
-
-.label-xlarge-bold {
-    font-size: var(--text-label-xlarge-size);
-    line-height: var(--text-label-xlarge-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.label-large {
-    font-size: var(--text-label-large-size);
-    line-height: var(--text-label-large-height);
-    font-weight: var(--font-weight-regular);
-}
-
-.label-large-bold {
-    font-size: var(--text-label-large-size);
-    line-height: var(--text-label-large-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.label-base {
-    font-size: var(--text-label-base-size);
-    line-height: var(--text-label-base-height);
-    font-weight: var(--font-weight-regular);
-}
-
-.label-base-bold {
-    font-size: var(--text-label-base-size);
-    line-height: var(--text-label-base-height);
-    font-weight: var(--font-weight-semibold);
-}
-
-.label-small {
-    font-size: var(--text-label-small-size);
-    line-height: var(--text-label-small-height);
-    font-weight: var(--font-weight-regular);
-}
-
-.label-small-bold {
-    font-size: var(--text-label-small-size);
-    line-height: var(--text-label-small-height);
-    font-weight: var(--font-weight-semibold);
+  font-family: var(--font-family);
 }

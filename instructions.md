@@ -4,7 +4,7 @@ These instructions summarize the workflow and best practices established during 
 
 ## 1. Preparation & Analysis
 
-*   **Token Review:** Before writing code, inspect `assets/css/tokens/colors.css` and `assets/css/tokens/typography.css` to understand the available variables.
+*   **Token Review:** Before writing code, inspect `assets/css/tokens/primitives.css`, `assets/css/tokens/colors.css`, and `assets/css/tokens/typography.css` to understand the available variables. Tokens follow a 3-layer architecture: Primitives → Semantics → Components.
 *   **Variant Scoping:** Check explicitly which variants exist for *this specific component*. Do not assume parity with other components (e.g., just because "Standard Button" has a Tertiary style doesn't mean "Split Button" does).
 *   **Variant Matrix:** Explicitly calculate the total number of variants required.
     *   *Formula:* `(Styles) x (Sizes) x (Layouts/Icons) x (States)`
@@ -26,7 +26,7 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
 
 ## 3. Implementation Guidelines (CSS)
 
-*   **Variables First:** Always map properties to CSS variables (e.g., `rgb(var(--border-dark))`) instead of hex codes.
+*   **Variables First:** Always map properties to CSS variables (e.g., `var(--border-dark)`) instead of hex codes. Tokens resolve to hex values, so use `var()` directly — never wrap in `rgb()`.
 *   **Pseudo-classes:** Implement `:hover`, `:active`, and `:disabled` mapped strictly to the Figma prototype's state colors.
 *   **Box Model:** Use `inline-flex` for alignment consistency.
 
@@ -98,4 +98,30 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
 2.  **Never hardcode hex in scaffolding:** Even "throwaway" layout styles should use tokens. When token values change, scaffolding should update automatically.
 3.  **Co-location vs centralisation:** Co-locating CSS next to HTML feels convenient early on, but breaks down as the system grows. A clear `assets/css/components/` directory scales better and makes the dependency graph explicit via `<link>` tags.
 4.  **Class name conflicts across pages:** When consolidating inline styles, watch for the same class name (e.g., `.section-title`, `.grid`) being styled differently on different pages. Resolve with modifiers or renamed classes rather than letting specificity fights emerge.
+
+## Use Case: 3-Layer Token Architecture Migration
+
+**What was wrong:**
+*   **Flat token structure:** All tokens lived in two files (`colors.css` + `typography.css`) with no layering. Raw values and semantic names were mixed together.
+*   **Space-separated RGB format:** Colors were stored as `--bg-primary: 255 255 255` and consumed via `rgb(var(--bg-primary))`. This made every color reference verbose and prevented using hex values directly.
+*   **Naming drift:** The Figma file used names like `--bg-negative`, `--support-bg1`, `--support-fg1`, while the app codebase used `--negative-bg`, `--support-bg-1`, `--support-fg-1`. No mapping existed between the two.
+
+**What was done:**
+1.  Adopted a **3-layer token architecture** from the app's `app-tokens.css`:
+    *   **Layer 1 — Primitives** (`primitives.css`): Raw hex values, spacing scale, heights, border-radius, shadows, transitions, z-index, etc. Also includes non-color/non-typography semantic aliases (spacing, height, radius, border-width, shadow, transition, icon-size, z-index).
+    *   **Layer 2 — Semantics** (`colors.css` + `typography.css`): Contextual meaning applied to primitives. Colors reference primitives via `var()` chains. Typography keeps font faces and the typographic scale.
+    *   **Layer 3 — Components** (`components.css`): Per-component token assignments. Currently fully commented out — will be activated as components mature.
+2.  Switched color format from **space-separated RGB to hex**. All component CSS migrated from `rgb(var(--token))` to `var(--token)` (205 occurrences across 11 files).
+3.  Created a **deprecated alias layer** in `colors.css` with 29 old Figma names mapped to new names:
+    *   `--bg-negative` → `--negative-bg` (4 tokens)
+    *   `--support-bg1` through `--support-bg12` → `--support-bg-1` through `--support-bg-12`
+    *   `--support-fg1` through `--support-fg12` → `--support-fg-1` through `--support-fg-12`
+    *   `--font-sans` → `--font-family` (in typography.css)
+4.  Updated HTML `<link>` order: `primitives.css` → `colors.css` → `typography.css` → `showcase.css` → component CSS.
+
+**Learnings:**
+1.  **Hex is cleaner than RGB wrappers:** Using hex tokens consumed directly via `var()` eliminates the `rgb(var())` boilerplate and makes CSS more readable. The tradeoff is losing the ability to do `rgba(var(--color), 0.5)` — use separate opacity tokens or hardcode specific alpha variants when needed.
+2.  **Deprecated aliases enable incremental migration:** Rather than renaming everything at once (breaking Figma MCP reads), keep old names as `var()` aliases pointing to the new names. Each deprecated alias has a comment showing the replacement. After remapping from Figma, the deprecated section can be removed.
+3.  **Pre-check mapping completeness before migration:** Before creating deprecated aliases, verify every old name has a corresponding new name. A single unmapped token would silently break.
+4.  **Comment out, don't delete:** Component-level tokens from the app were preserved as a commented-out block in `components.css`. This serves as a reference for future component token activation without needing to re-extract from the app codebase.
 

@@ -55,5 +55,5 @@
 /* Ensure separator remains visible but subtle on disabled filled buttons */
 .btn-group .btn-primary:disabled:first-child,
 .btn-group .btn-primary.disabled:first-child {
-    border-right-color: rgb(var(--border-on-color-disabled));
+    border-right-color: var(--border-on-color-disabled);
 }

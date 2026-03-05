@@ -51,15 +51,15 @@
 /* Styles: Action */
 /* Action - Filled */
 .btn-action-filled {
-    background-color: rgb(var(--bg-secondary));
-    color: rgb(var(--icon-dark));
+    background-color: var(--bg-secondary);
+    color: var(--icon-dark);
     border: none;
 }
 
 .btn-action-filled:hover,
 .btn-action-filled.hover {
-    background-color: rgb(var(--bg-hover));
-    color: rgb(var(--accent-icon-hover));
+    background-color: var(--bg-hover);
+    color: var(--accent-icon-hover);
 }
 
 /* Rechecking Figma Screenshot:
@@ -70,68 +70,68 @@
 
 .btn-action-filled:active,
 .btn-action-filled.active {
-    background-color: rgb(var(--bg-active));
-    color: rgb(var(--accent-icon-active));
+    background-color: var(--bg-active);
+    color: var(--accent-icon-active);
 }
 
 /* Action - Ghost (No Background) */
 .btn-action-ghost {
     background-color: transparent;
-    color: rgb(var(--icon-dark));
+    color: var(--icon-dark);
     border: none;
 }
 
 .btn-action-ghost:hover,
 .btn-action-ghost.hover {
-    background-color: rgb(var(--bg-hover));
-    color: rgb(var(--accent-icon-hover));
+    background-color: var(--bg-hover);
+    color: var(--accent-icon-hover);
 }
 
 .btn-action-ghost:active,
 .btn-action-ghost.active {
-    background-color: rgb(var(--bg-active));
-    color: rgb(var(--accent-icon-active));
+    background-color: var(--bg-active);
+    color: var(--accent-icon-active);
 }
 
 
 /* Styles: Destructive */
 /* Destructive - Filled */
 .btn-destructive-filled {
-    background-color: rgb(var(--bg-negative));
-    color: rgb(var(--text-on-color));
+    background-color: var(--bg-negative);
+    color: var(--text-on-color);
     /* White text usually on negative */
     border: none;
 }
 
 .btn-destructive-filled:hover,
 .btn-destructive-filled.hover {
-    background-color: rgb(var(--bg-negative-hover));
+    background-color: var(--bg-negative-hover);
 }
 
 .btn-destructive-filled:active,
 .btn-destructive-filled.active {
-    background-color: rgb(var(--bg-negative-active));
+    background-color: var(--bg-negative-active);
 }
 
 /* Destructive - Ghost */
 .btn-destructive-ghost {
     background-color: transparent;
-    color: rgb(var(--negative-icon));
+    color: var(--negative-icon);
     border: none;
 }
 
 .btn-destructive-ghost:hover,
 .btn-destructive-ghost.hover {
-    background-color: rgb(var(--bg-negative-light));
+    background-color: var(--bg-negative-light);
     /* Light red bg hover? Check colors.css */
-    color: rgb(var(--negative-icon-hover));
+    color: var(--negative-icon-hover);
 }
 
 .btn-destructive-ghost:active,
 .btn-destructive-ghost.active {
-    background-color: rgb(var(--bg-negative-light));
+    background-color: var(--bg-negative-light);
     /* Or darker? */
-    color: rgb(var(--negative-icon-active));
+    color: var(--negative-icon-active);
 }
 
 
@@ -140,7 +140,7 @@
 .btn-icon:disabled,
 .btn-icon.disabled {
     cursor: not-allowed;
-    color: rgb(var(--icon-disabled));
+    color: var(--icon-disabled);
 }
 
 /* For filled variants, disabled state includes a background */
@@ -148,7 +148,7 @@
 .btn-action-filled.disabled,
 .btn-destructive-filled:disabled,
 .btn-destructive-filled.disabled {
-    background-color: rgb(var(--bg-disabled));
+    background-color: var(--bg-disabled);
 }
 
 /* For ghost variants, disabled state remains transparent */

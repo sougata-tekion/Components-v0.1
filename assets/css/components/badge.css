@@ -10,7 +10,7 @@
     border-radius: 99px;
 
     /* Typography: label-small-bold */
-    font-family: var(--font-sans);
+    font-family: var(--font-family);
     font-size: 12px;
     font-weight: 600;
     line-height: 16px;
@@ -30,40 +30,40 @@
 
 /* Default / Accent (Primary Blue) */
 .badge-accent {
-    background-color: rgb(var(--accent-bg));
-    color: rgb(var(--text-on-color));
+    background-color: var(--accent-bg);
+    color: var(--text-on-color);
 }
 
 /* Neutral / Gray */
 .badge-neutral {
-    background-color: rgb(var(--bg-tertiary));
-    color: rgb(var(--text-primary));
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
 }
 
 /* Negative / Red */
 .badge-negative {
-    background-color: rgb(var(--bg-negative));
-    color: rgb(var(--text-on-color));
+    background-color: var(--bg-negative);
+    color: var(--text-on-color);
 }
 
 /* Positive / Green */
 .badge-positive {
-    background-color: rgb(var(--positive-bg));
-    color: rgb(var(--text-on-color));
+    background-color: var(--positive-bg);
+    color: var(--text-on-color);
 }
 
 /* Warning / Yellow */
 .badge-warning {
-    background-color: rgb(var(--warning-bg));
-    color: rgb(var(--text-on-color-inverse));
+    background-color: var(--warning-bg);
+    color: var(--text-on-color-inverse);
     /* Usually dark text on yellow */
 }
 
 /* Ghost / Outline Variant (Self-initiated common pattern) */
 .badge-outline {
     background-color: transparent;
-    border: 1px solid rgb(var(--border-primary));
-    color: rgb(var(--text-secondary));
+    border: 1px solid var(--border-primary);
+    color: var(--text-secondary);
     line-height: 14px;
     /* Adjust for border */
 }
