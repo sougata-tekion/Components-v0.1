@@ -71,6 +71,17 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
 
     > **Rule:** Never reference `--primitive-*` tokens directly in component CSS. Always go through the Layer 2 semantic aliases (`--radius-*`, `--space-*`, etc.).
 
+*   **Icon Placeholder for All Icons (MANDATORY):** Whenever a component contains an icon, **always** wrap it in the icon-placeholder component (`<span class="icon-placeholder">…</span>`). Never use bare `<svg>` or `<img>` elements directly inside components.
+
+    *   **Choose the correct variant** from the Figma design. The variant is marked on the component node itself:
+        *   **01 · Basic** — no background, container wraps icon tightly. Sizes: xs (16), sm (24), md (32), lg (40).
+        *   **02 · Filled** — colored background + padding. Sizes: sm–xxl. Shapes: circle, rect.
+        *   **03 · Numeric** — numbered badge. Sizes: sm–lg. Shapes: circle, rect.
+    *   **Inline `<svg>` with `fill="currentColor"`:** Use inline SVGs (path data from `assets/images/icons/`) inside the `.icon-placeholder` wrapper. Set `fill="currentColor"` on the path so the icon inherits the parent component's `color` property — which is already controlled via color tokens (e.g., `var(--color-text-on-color)` for white-on-dark, `var(--color-text-secondary)` for neutral). **Never use hardcoded fill colors or CSS `filter` hacks.**
+    *   **`<img>` fallback:** Use `<img src="…">` only when colour adaptation is not needed (i.e., the icon is always one fixed colour). For icons that must change colour per variant, always prefer inline `<svg>` with `fill="currentColor"`.
+    *   **If no size class matches** the Figma icon dimensions, use the bare `.icon-placeholder` class (no size modifier) and control icon dimensions from the parent component's CSS.
+    *   **Link `icon-placeholder.css`** in any showcase page that uses icons — add it before the component CSS in the `<link>` order.
+
 *   **Pseudo-classes:** Implement `:hover`, `:active`, and `:disabled` mapped strictly to the Figma prototype's state colors.
 *   **Box Model:** Use `inline-flex` for alignment consistency.
 
@@ -190,4 +201,31 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
 2.  **Three files, three categories:** Colors → `colors.css`. Typography → `typography.css`. Everything else (spacing, sizing, radius, borders, transitions) → `primitives.css` Layer 2 aliases.
 3.  **Hardcoded values need a comment:** When no primitive matches, leave an inline comment (e.g., `0 6px; /* no 6px spacing primitive */`). This makes future audits instant — any value without a comment is a candidate for tokenisation.
 4.  **`--height-*` doubles as line-height for fixed-height components:** For components where `line-height` must exactly match `height` (like badges and small lozenges), reuse the same `--height-*` token for both properties.
+
+## Use Case: Icon Placeholder Integration (Lozenge Close Icon)
+
+**What was wrong:**
+*   Lozenge close icons used bare inline `<svg>` elements with hand-drawn paths (`stroke="currentColor"`) directly inside the component markup.
+*   No reuse of the icon-placeholder component — the icon was bespoke per component.
+*   Inline SVGs made the HTML noisy (4 lines of SVG per icon × 48 variants = 192 lines of icon markup).
+
+**What was done:**
+1.  Replaced all 48 bespoke inline SVGs with the **icon-placeholder component** (Basic / 01 variant) wrapping the `Close_thick.svg` path data as an inline `<svg>` with `fill="currentColor"`:
+    ```html
+    <span class="lozenge-close">
+        <span class="icon-placeholder">
+            <svg viewBox="0 0 16 16" fill="none">
+                <path d="…" fill="currentColor"/>
+            </svg>
+        </span>
+    </span>
+    ```
+2.  Updated `.lozenge-close` CSS to target `.icon-placeholder > svg` and set `fill: currentColor`. The icon now inherits the lozenge's `color` property directly — white on solid dark backgrounds, coloured text on outline variants — all driven by existing color tokens.
+3.  Since the Figma icon size (12px) doesn't match any icon-placeholder size class, used bare `.icon-placeholder` and set dimensions from lozenge CSS: `width/height: var(--size-icon-xs)`.
+5.  Added `<link>` for `icon-placeholder.css` in `lozenge.html`.
+
+**Learnings:**
+1.  **Always use icon-placeholder for icons.** Never embed bare `<svg>` or `<img>` directly inside a component. The icon-placeholder provides consistent sizing, alignment, and a standard wrapper for the design system.
+2.  **Inline `<svg>` + `fill="currentColor"` for colour adaptation.** When an icon must change colour per variant (e.g., white on dark solid backgrounds, coloured on outline), use inline `<svg>` with `fill="currentColor"` so the icon inherits the parent's `color` property — which is already set via color tokens. Never use hardcoded fill colours or CSS `filter` hacks. Reserve `<img>` for icons that are always one fixed colour.
+3.  **Custom icon sizes:** When the Figma icon dimensions don't match any icon-placeholder size class (xs/sm/md/lg), omit the size class and control dimensions from the consuming component's CSS, targeting `.icon-placeholder > svg` or `.icon-placeholder > img`.
 

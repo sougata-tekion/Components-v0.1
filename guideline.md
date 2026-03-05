@@ -25,6 +25,7 @@ Components v0.1/
 │   │   │   ├── checkbox.css
 │   │   │   ├── radio.css
 │   │   │   ├── badge.css
+│   │   │   ├── icon-placeholder.css
 │   │   │   └── lozenge.css
 │   │   └── scaffolding/         ← Showcase page layout styles
 │   │       └── showcase.css
@@ -89,6 +90,34 @@ Every value in component CSS must come from a token. The file to use depends on 
     <button class="nav-item nav-item--indented" data-src="components/<component-name>.html">Component Name</button>
     ```
     If no existing group fits, create a new `<div class="nav-group-label">` section for it.
+
+### Icon usage rule — always use icon-placeholder
+
+**Every icon in every component** must be wrapped in the icon-placeholder component. Never use bare `<svg>` or `<img>` elements directly inside components.
+
+| Step | Action |
+|---|---|
+| 1. Identify the variant | Check the Figma node — the icon-placeholder variant is marked on the component (01 Basic, 02 Filled, 03 Numeric). |
+| 2. Choose the size class | Match the Figma icon dimensions to an icon-placeholder size class (xs/sm/md/lg for Basic). If no match, omit the size class and set dimensions from the component CSS. |
+| 3. Use inline `<svg>` for colour-adaptive icons | Use inline `<svg>` with `fill="currentColor"` inside the `.icon-placeholder` wrapper. The icon inherits the parent's `color` property (set via color tokens). Use `<img>` only when the icon is always one fixed colour. |
+| 4. Never use `filter` or hardcoded fills | Colour must come from CSS color tokens via `currentColor` inheritance — never from `filter: brightness(0) invert(1)` or hardcoded hex fills. |
+| 5. Link the stylesheet | Add `<link rel="stylesheet" href="../assets/css/components/icon-placeholder.css">` in the showcase page `<head>`, before the component CSS. |
+
+**HTML pattern (colour-adaptive):**
+```html
+<span class="icon-placeholder icon-placeholder-sm">
+    <svg viewBox="0 0 16 16" fill="none"><path d="…" fill="currentColor"/></svg>
+</span>
+```
+
+**HTML pattern (fixed-colour):**
+```html
+<span class="icon-placeholder icon-placeholder-sm">
+    <img src="../assets/images/icons/IconName.svg" alt="description">
+</span>
+```
+
+> **Rule:** If you find a bare `<svg>` or `<img>` icon inside a component that is not wrapped in `.icon-placeholder`, refactor it.
 
 ---
 

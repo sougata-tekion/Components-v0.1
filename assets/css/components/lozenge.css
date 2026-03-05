@@ -126,23 +126,18 @@
 }
 
 /* ======================== CLOSE ICON ======================== */
+/* Uses the icon-placeholder component (Basic / 01 variant).
+   No size class needed — lozenge controls the 12px icon dimensions. */
 
 .lozenge-close {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    opacity: 0.7;
-    transition: opacity var(--transition-base);
-    border-radius: 50%;
 }
 
-.lozenge-close:hover {
-    opacity: 1;
-}
-
-.lozenge-close svg {
-    width: var(--size-icon-xs);
+.lozenge-close .icon-placeholder > svg {
+    width: var(--size-icon-xs);    /* 12px */
     height: var(--size-icon-xs);
-    fill: none;
+    fill: currentColor;
 }

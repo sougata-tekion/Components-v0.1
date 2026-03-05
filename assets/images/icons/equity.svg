@@ -1,0 +1,13 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="equity" clip-path="url(#clip0_218_4950)">
+<g id="Path">
+<path d="M1.333 1.333V14.666H14.666V1.333H1.333ZM0.667 0H15.334C15.702 0 16.001 0.298 16.001 0.667V15.334C16.001 15.702 15.703 16.001 15.334 16.001H0.667C0.299 16.001 0 15.703 0 15.334V0.667C0 0.299 0.298 0 0.667 0Z" fill="#444F5C"/>
+<path d="M5.797 11.113V4.888H10.202V6.027H7.122V7.38H10.137V8.519H7.122V9.966H10.202V11.114L5.797 11.113Z" fill="#444F5C"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_218_4950">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
