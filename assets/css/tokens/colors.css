@@ -15,196 +15,196 @@
    ============================================================ */
 :root {
 
-  /* —— Background Colors ———————————————————————————————————— */
+   /* —— Background Colors ———————————————————————————————————— */
 
-  --color-bg-primary: var(--primitive-color-white);
-  --color-bg-secondary: var(--primitive-color-neutral-100);
-  --color-bg-tertiary: var(--primitive-color-neutral-200);
-  --color-bg-muted: var(--primitive-color-neutral-50);
-  --color-bg-disabled: var(--primitive-color-neutral-50);
-  --color-bg-hover: var(--color-bg-muted);
-  --color-bg-active: var(--primitive-color-blue-100);
-  --color-bg-active-disabled: var(--primitive-color-neutral-100);
-  --color-bg-overlay: var(--primitive-color-black);
+   --color-bg-primary: var(--primitive-color-white);
+   --color-bg-secondary: var(--primitive-color-neutral-100);
+   --color-bg-tertiary: var(--primitive-color-neutral-200);
+   --color-bg-muted: var(--primitive-color-neutral-50);
+   --color-bg-disabled: var(--primitive-color-neutral-50);
+   --color-bg-hover: var(--color-bg-muted);
+   --color-bg-active: var(--primitive-color-blue-100);
+   --color-bg-active-disabled: var(--primitive-color-neutral-100);
+   --color-bg-overlay: var(--primitive-color-black);
 
-  --color-bg-overlay-opacity-none: var(--primitive-opacity-none);      /* 0    */
-  --color-bg-overlay-opacity-subtle: var(--primitive-opacity-low);     /* 0.25 */
-  --color-bg-overlay-opacity: var(--primitive-opacity-mid);            /* 0.5  */
-  --color-bg-overlay-opacity-heavy: var(--primitive-opacity-high);     /* 0.75 */
-  --color-bg-overlay-opacity-full: var(--primitive-opacity-full);      /* 1    */
-
-
-  /* —— Text Colors —————————————————————————————————————————— */
-
-  --color-text-primary: var(--primitive-color-neutral-900);
-  --color-text-secondary: var(--primitive-color-neutral-700);
-  --color-text-tertiary: var(--primitive-color-neutral-400);
-  --color-text-disabled: var(--primitive-color-neutral-200);
-  --color-text-on-color: var(--primitive-color-white);
-  --color-text-on-color-inverse: var(--primitive-color-black);
-  --color-text-on-color-disabled: var(--primitive-color-neutral-500);
+   --color-bg-overlay-opacity-none: var(--primitive-opacity-none);  /* 0    */
+   --color-bg-overlay-opacity-subtle: var(--primitive-opacity-low);  /* 0.25 */
+   --color-bg-overlay-opacity: var(--primitive-opacity-mid);  /* 0.5  */
+   --color-bg-overlay-opacity-heavy: var(--primitive-opacity-high);  /* 0.75 */
+   --color-bg-overlay-opacity-full: var(--primitive-opacity-full);  /* 1    */
 
 
-  /* —— Border Colors ———————————————————————————————————————— */
+   /* —— Text Colors —————————————————————————————————————————— */
 
-  --color-border-primary: var(--primitive-color-neutral-100);
-  --color-border-dark: var(--primitive-color-neutral-400);
-  --color-border-light: var(--primitive-color-neutral-50);
-  --color-border-disabled: var(--primitive-color-neutral-200);
-  --color-border-on-color-disabled: var(--primitive-color-neutral-200);
-
-
-  /* —— Icon Colors —————————————————————————————————————————— */
-
-  --color-icon-light: var(--primitive-color-neutral-400);
-  --color-icon-dark: var(--primitive-color-neutral-700);
-  --color-icon-disabled: var(--primitive-color-neutral-200);
-  --color-icon-on-color: var(--primitive-color-white);
-  --color-icon-on-color-inverse: var(--primitive-color-black);
-  --color-icon-on-color-disabled: var(--primitive-color-neutral-400);
+   --color-text-primary: var(--primitive-color-neutral-900);
+   --color-text-secondary: var(--primitive-color-neutral-700);
+   --color-text-tertiary: var(--primitive-color-neutral-400);
+   --color-text-disabled: var(--primitive-color-neutral-200);
+   --color-text-on-color: var(--primitive-color-white);
+   --color-text-on-color-inverse: var(--primitive-color-black);
+   --color-text-on-color-disabled: var(--primitive-color-neutral-500);
 
 
-  /* —— Accent Colors ———————————————————————————————————————— */
+   /* —— Border Colors ———————————————————————————————————————— */
 
-  --color-accent-bg: var(--primitive-color-blue-500);
-  --color-accent-bg-hover: var(--primitive-color-blue-600);
-  --color-accent-bg-active: var(--primitive-color-blue-600);
-  --color-accent-bg-light: var(--primitive-color-blue-50);
-  --color-accent-text: var(--primitive-color-blue-400);
-  --color-accent-text-hover: var(--primitive-color-blue-600);
-  --color-accent-text-active: var(--primitive-color-blue-600);
-  --color-accent-icon: var(--primitive-color-blue-500);
-  --color-accent-icon-hover: var(--primitive-color-blue-600);
-  --color-accent-icon-active: var(--primitive-color-blue-600);
-  --color-accent-border: var(--primitive-color-blue-500);
-  --color-accent-border-hover: var(--primitive-color-blue-500);
-  --color-accent-border-active: var(--primitive-color-blue-600);
+   --color-border-primary: var(--primitive-color-neutral-100);
+   --color-border-dark: var(--primitive-color-neutral-400);
+   --color-border-light: var(--primitive-color-neutral-50);
+   --color-border-disabled: var(--primitive-color-neutral-200);
+   --color-border-on-color-disabled: var(--primitive-color-neutral-200);
 
 
-  /* —— AI Brand Colors —————————————————————————————————————— */
+   /* —— Icon Colors —————————————————————————————————————————— */
 
-  --color-ai-brand-text: var(--primitive-color-ai-brand-blue);
-  --color-ai-brand-border: var(--primitive-color-ai-brand-blue);
-  --color-ai-blue-subtle: var(--primitive-color-blue-50);
-  --color-ai-blue: var(--primitive-color-ai-blue);
-  --color-ai-purple: var(--primitive-color-ai-purple);
-  --color-ai-purple-subtle: var(--primitive-color-support-bg-8);
-
-
-  /* —— Negative / Error Colors —————————————————————————————— */
-
-  --color-negative-bg: var(--primitive-color-red-600);
-  --color-negative-bg-hover: var(--primitive-color-red-700);
-  --color-negative-bg-active: var(--primitive-color-red-800);
-  --color-negative-bg-light: var(--primitive-color-red-50);
-  --color-negative-text: var(--primitive-color-red-620);
-  --color-negative-text-hover: var(--primitive-color-red-600);
-  --color-negative-text-active: var(--primitive-color-red-600);
-  --color-negative-icon: var(--primitive-color-red-620);
-  --color-negative-icon-hover: var(--primitive-color-red-600);
-  --color-negative-icon-active: var(--primitive-color-red-600);
-  --color-negative-border: var(--primitive-color-red-600);
-  --color-negative-border-hover: var(--primitive-color-red-700);
-  --color-negative-border-active: var(--primitive-color-red-800);
+   --color-icon-light: var(--primitive-color-neutral-400);
+   --color-icon-dark: var(--primitive-color-neutral-700);
+   --color-icon-disabled: var(--primitive-color-neutral-200);
+   --color-icon-on-color: var(--primitive-color-white);
+   --color-icon-on-color-inverse: var(--primitive-color-black);
+   --color-icon-on-color-disabled: var(--primitive-color-neutral-400);
 
 
-  /* —— Warning Colors ——————————————————————————————————————— */
+   /* —— Accent Colors ———————————————————————————————————————— */
 
-  --color-warning-bg: var(--primitive-color-yellow-400);
-  --color-warning-bg-hover: var(--primitive-color-yellow-50);
-  --color-warning-bg-active: var(--primitive-color-yellow-700);
-  --color-warning-bg-light: var(--primitive-color-yellow-50);
-  --color-warning-text: var(--primitive-color-yellow-700);
-  --color-warning-text-hover: var(--primitive-color-yellow-700);
-  --color-warning-text-active: var(--primitive-color-yellow-500);
-  --color-warning-icon: var(--primitive-color-yellow-500);
-  --color-warning-icon-hover: var(--primitive-color-yellow-500);
-  --color-warning-icon-active: var(--primitive-color-yellow-500);
-  --color-warning-border: var(--primitive-color-yellow-500);
-  --color-warning-border-hover: var(--primitive-color-yellow-400);
-  --color-warning-border-active: var(--primitive-color-yellow-400);
-
-
-  /* —— Positive / Success Colors ———————————————————————————— */
-
-  --color-positive-bg: var(--primitive-color-green-400);
-  --color-positive-bg-hover: var(--primitive-color-green-700);
-  --color-positive-bg-active: var(--primitive-color-green-500);
-  --color-positive-bg-light: var(--primitive-color-green-50);
-  --color-positive-text: var(--primitive-color-green-700);
-  --color-positive-text-hover: var(--primitive-color-green-400);
-  --color-positive-text-active: var(--primitive-color-green-500);
-  --color-positive-icon: var(--primitive-color-green-400);
-  --color-positive-icon-hover: var(--primitive-color-green-700);
-  --color-positive-icon-active: var(--primitive-color-green-500);
-  --color-positive-border: var(--primitive-color-green-500);
-  --color-positive-border-hover: var(--primitive-color-green-700);
-  --color-positive-border-active: var(--primitive-color-green-400);
+   --color-accent-bg: var(--primitive-color-blue-500);
+   --color-accent-bg-hover: var(--primitive-color-blue-600);
+   --color-accent-bg-active: var(--primitive-color-blue-600);
+   --color-accent-bg-light: var(--primitive-color-blue-50);
+   --color-accent-text: var(--primitive-color-blue-400);
+   --color-accent-text-hover: var(--primitive-color-blue-600);
+   --color-accent-text-active: var(--primitive-color-blue-600);
+   --color-accent-icon: var(--primitive-color-blue-500);
+   --color-accent-icon-hover: var(--primitive-color-blue-600);
+   --color-accent-icon-active: var(--primitive-color-blue-600);
+   --color-accent-border: var(--primitive-color-blue-500);
+   --color-accent-border-hover: var(--primitive-color-blue-500);
+   --color-accent-border-active: var(--primitive-color-blue-600);
 
 
-  /* —— Always Dark Colors ——————————————————————————————————— */
+   /* —— AI Brand Colors —————————————————————————————————————— */
 
-  --color-always-dark-bg-primary: var(--primitive-color-slate-700);
-  --color-always-dark-bg-secondary: var(--primitive-color-slate-500);
-  --color-always-dark-text-primary: var(--primitive-color-neutral-50);
-  --color-always-dark-text-secondary: var(--primitive-color-neutral-100);
-  --color-always-dark-icon: var(--primitive-color-slate-200);
-  --color-always-dark-border: var(--primitive-color-slate-900);
-
-
-  /* —— AI Gradient Backgrounds —————————————————————————————— */
-
-  --color-ai-surface-bg: linear-gradient(143.74deg, var(--primitive-color-ai-teal-50) 0%, var(--primitive-color-ai-warm-50) 100%);
-  --color-ai-surface-bg-expanded: linear-gradient(167.99deg, var(--primitive-color-ai-teal-50) 0%, var(--primitive-color-ai-warm-50) 100%);
-  --color-ai-fab-bg-hover: linear-gradient(99deg, var(--primitive-color-ai-teal-25) 0%, var(--primitive-color-ai-warm-75) 100%);
-  --color-ai-fab-bg-active: linear-gradient(99deg, var(--primitive-color-ai-teal-75) 0%, var(--primitive-color-ai-warm-85) 100%);
-  --color-ai-logo-bg: linear-gradient(-44.62deg, var(--primitive-color-ai-brand-blue) 2.91%, var(--primitive-color-ai-brand-sky) 40.71%, var(--primitive-color-ai-brand-mint) 106.85%);
-  --color-ai-primary-bg: linear-gradient(135deg, var(--primitive-color-ai-primary-start) 28.53%, var(--primitive-color-ai-primary-end) 111.04%);
-
-  --color-danger: var(--primitive-color-red-500);
+   --color-ai-brand-text: var(--primitive-color-ai-brand-blue);
+   --color-ai-brand-border: var(--primitive-color-ai-brand-blue);
+   --color-ai-blue-subtle: var(--primitive-color-blue-50);
+   --color-ai-blue: var(--primitive-color-ai-blue);
+   --color-ai-purple: var(--primitive-color-ai-purple);
+   --color-ai-purple-subtle: var(--primitive-color-support-bg-8);
 
 
-  /* —— Analytics Colors ————————————————————————————————————— */
+   /* —— Negative / Error Colors —————————————————————————————— */
 
-  --color-analytics-1: var(--primitive-color-analytics-1);
-  --color-analytics-2: var(--primitive-color-analytics-2);
-  --color-analytics-3: var(--primitive-color-analytics-3);
-  --color-analytics-4: var(--primitive-color-analytics-4);
-  --color-analytics-5: var(--primitive-color-analytics-5);
-  --color-analytics-6: var(--primitive-color-analytics-6);
-  --color-analytics-7: var(--primitive-color-analytics-7);
-  --color-analytics-8: var(--primitive-color-analytics-8);
-  --color-analytics-9: var(--primitive-color-analytics-9);
-  --color-analytics-10: var(--primitive-color-analytics-10);
+   --color-negative-bg: var(--primitive-color-red-600);
+   --color-negative-bg-hover: var(--primitive-color-red-700);
+   --color-negative-bg-active: var(--primitive-color-red-800);
+   --color-negative-bg-light: var(--primitive-color-red-50);
+   --color-negative-text: var(--primitive-color-red-620);
+   --color-negative-text-hover: var(--primitive-color-red-600);
+   --color-negative-text-active: var(--primitive-color-red-600);
+   --color-negative-icon: var(--primitive-color-red-620);
+   --color-negative-icon-hover: var(--primitive-color-red-600);
+   --color-negative-icon-active: var(--primitive-color-red-600);
+   --color-negative-border: var(--primitive-color-red-600);
+   --color-negative-border-hover: var(--primitive-color-red-700);
+   --color-negative-border-active: var(--primitive-color-red-800);
 
 
-  /* —— Support Colors ——————————————————————————————————————— */
+   /* —— Warning Colors ——————————————————————————————————————— */
 
-  --color-support-bg-1: var(--primitive-color-support-bg-1);
-  --color-support-bg-2: var(--primitive-color-support-bg-2);
-  --color-support-bg-3: var(--primitive-color-support-bg-3);
-  --color-support-bg-4: var(--primitive-color-support-bg-4);
-  --color-support-bg-5: var(--primitive-color-support-bg-5);
-  --color-support-bg-6: var(--primitive-color-support-bg-6);
-  --color-support-bg-7: var(--primitive-color-support-bg-7);
-  --color-support-bg-8: var(--primitive-color-support-bg-8);
-  --color-support-bg-9: var(--primitive-color-support-bg-9);
-  --color-support-bg-10: var(--primitive-color-support-bg-10);
-  --color-support-bg-11: var(--primitive-color-support-bg-11);
-  --color-support-bg-12: var(--primitive-color-support-bg-12);
+   --color-warning-bg: var(--primitive-color-yellow-400);
+   --color-warning-bg-hover: var(--primitive-color-yellow-50);
+   --color-warning-bg-active: var(--primitive-color-yellow-700);
+   --color-warning-bg-light: var(--primitive-color-yellow-50);
+   --color-warning-text: var(--primitive-color-yellow-700);
+   --color-warning-text-hover: var(--primitive-color-yellow-700);
+   --color-warning-text-active: var(--primitive-color-yellow-500);
+   --color-warning-icon: var(--primitive-color-yellow-500);
+   --color-warning-icon-hover: var(--primitive-color-yellow-500);
+   --color-warning-icon-active: var(--primitive-color-yellow-500);
+   --color-warning-border: var(--primitive-color-yellow-500);
+   --color-warning-border-hover: var(--primitive-color-yellow-400);
+   --color-warning-border-active: var(--primitive-color-yellow-400);
 
-  --color-support-fg-1: var(--primitive-color-support-fg-1);
-  --color-support-fg-2: var(--primitive-color-support-fg-2);
-  --color-support-fg-3: var(--primitive-color-support-fg-3);
-  --color-support-fg-4: var(--primitive-color-support-fg-4);
-  --color-support-fg-5: var(--primitive-color-support-fg-5);
-  --color-support-fg-6: var(--primitive-color-support-fg-6);
-  --color-support-fg-7: var(--primitive-color-support-fg-7);
-  --color-support-fg-8: var(--primitive-color-support-fg-8);
-  --color-support-fg-9: var(--primitive-color-support-fg-9);
-  --color-support-fg-10: var(--primitive-color-support-fg-10);
-  --color-support-fg-11: var(--primitive-color-support-fg-11);
-  --color-support-fg-12: var(--primitive-color-support-fg-12);
+
+   /* —— Positive / Success Colors ———————————————————————————— */
+
+   --color-positive-bg: var(--primitive-color-green-400);
+   --color-positive-bg-hover: var(--primitive-color-green-700);
+   --color-positive-bg-active: var(--primitive-color-green-500);
+   --color-positive-bg-light: var(--primitive-color-green-50);
+   --color-positive-text: var(--primitive-color-green-700);
+   --color-positive-text-hover: var(--primitive-color-green-400);
+   --color-positive-text-active: var(--primitive-color-green-500);
+   --color-positive-icon: var(--primitive-color-green-400);
+   --color-positive-icon-hover: var(--primitive-color-green-700);
+   --color-positive-icon-active: var(--primitive-color-green-500);
+   --color-positive-border: var(--primitive-color-green-500);
+   --color-positive-border-hover: var(--primitive-color-green-700);
+   --color-positive-border-active: var(--primitive-color-green-400);
+
+
+   /* —— Always Dark Colors ——————————————————————————————————— */
+
+   --color-always-dark-bg-primary: var(--primitive-color-slate-700);
+   --color-always-dark-bg-secondary: var(--primitive-color-slate-500);
+   --color-always-dark-text-primary: var(--primitive-color-neutral-50);
+   --color-always-dark-text-secondary: var(--primitive-color-neutral-100);
+   --color-always-dark-icon: var(--primitive-color-slate-200);
+   --color-always-dark-border: var(--primitive-color-slate-900);
+
+
+   /* —— AI Gradient Backgrounds —————————————————————————————— */
+
+   --color-ai-surface-bg: linear-gradient(143.74deg, var(--primitive-color-ai-teal-50) 0%, var(--primitive-color-ai-warm-50) 100%);
+   --color-ai-surface-bg-expanded: linear-gradient(167.99deg, var(--primitive-color-ai-teal-50) 0%, var(--primitive-color-ai-warm-50) 100%);
+   --color-ai-fab-bg-hover: linear-gradient(99deg, var(--primitive-color-ai-teal-25) 0%, var(--primitive-color-ai-warm-75) 100%);
+   --color-ai-fab-bg-active: linear-gradient(99deg, var(--primitive-color-ai-teal-75) 0%, var(--primitive-color-ai-warm-85) 100%);
+   --color-ai-logo-bg: linear-gradient(-44.62deg, var(--primitive-color-ai-brand-blue) 2.91%, var(--primitive-color-ai-brand-sky) 40.71%, var(--primitive-color-ai-brand-mint) 106.85%);
+   --color-ai-primary-bg: linear-gradient(135deg, var(--primitive-color-ai-primary-start) 28.53%, var(--primitive-color-ai-primary-end) 111.04%);
+
+   --color-danger: var(--primitive-color-red-500);
+
+
+   /* —— Analytics Colors ————————————————————————————————————— */
+
+   --color-analytics-1: var(--primitive-color-analytics-1);
+   --color-analytics-2: var(--primitive-color-analytics-2);
+   --color-analytics-3: var(--primitive-color-analytics-3);
+   --color-analytics-4: var(--primitive-color-analytics-4);
+   --color-analytics-5: var(--primitive-color-analytics-5);
+   --color-analytics-6: var(--primitive-color-analytics-6);
+   --color-analytics-7: var(--primitive-color-analytics-7);
+   --color-analytics-8: var(--primitive-color-analytics-8);
+   --color-analytics-9: var(--primitive-color-analytics-9);
+   --color-analytics-10: var(--primitive-color-analytics-10);
+
+
+   /* —— Support Colors ——————————————————————————————————————— */
+
+   --color-support-bg-1: var(--primitive-color-support-bg-1);
+   --color-support-bg-2: var(--primitive-color-support-bg-2);
+   --color-support-bg-3: var(--primitive-color-support-bg-3);
+   --color-support-bg-4: var(--primitive-color-support-bg-4);
+   --color-support-bg-5: var(--primitive-color-support-bg-5);
+   --color-support-bg-6: var(--primitive-color-support-bg-6);
+   --color-support-bg-7: var(--primitive-color-support-bg-7);
+   --color-support-bg-8: var(--primitive-color-support-bg-8);
+   --color-support-bg-9: var(--primitive-color-support-bg-9);
+   --color-support-bg-10: var(--primitive-color-support-bg-10);
+   --color-support-bg-11: var(--primitive-color-support-bg-11);
+   --color-support-bg-12: var(--primitive-color-support-bg-12);
+
+   --color-support-fg-1: var(--primitive-color-support-fg-1);
+   --color-support-fg-2: var(--primitive-color-support-fg-2);
+   --color-support-fg-3: var(--primitive-color-support-fg-3);
+   --color-support-fg-4: var(--primitive-color-support-fg-4);
+   --color-support-fg-5: var(--primitive-color-support-fg-5);
+   --color-support-fg-6: var(--primitive-color-support-fg-6);
+   --color-support-fg-7: var(--primitive-color-support-fg-7);
+   --color-support-fg-8: var(--primitive-color-support-fg-8);
+   --color-support-fg-9: var(--primitive-color-support-fg-9);
+   --color-support-fg-10: var(--primitive-color-support-fg-10);
+   --color-support-fg-11: var(--primitive-color-support-fg-11);
+   --color-support-fg-12: var(--primitive-color-support-fg-12);
 }
 
 
@@ -217,216 +217,171 @@
    ============================================================ */
 :root {
 
-  /* —— Backgrounds —————————————————————————————————————————— */
+   /* —— Backgrounds —————————————————————————————————————————— */
 
-  --bg-primary:          var(--color-bg-primary);          /* → --color-bg-primary          */
-  --bg-secondary:        var(--color-bg-secondary);        /* → --color-bg-secondary        */
-  --bg-tertiary:         var(--color-bg-tertiary);         /* → --color-bg-tertiary         */
-  --bg-muted:            var(--color-bg-muted);            /* → --color-bg-muted            */
-  --bg-disabled:         var(--color-bg-disabled);         /* → --color-bg-disabled         */
-  --bg-hover:            var(--color-bg-hover);            /* → --color-bg-hover            */
-  --bg-active:           var(--color-bg-active);           /* → --color-bg-active           */
-  --bg-active-disabled:  var(--color-bg-active-disabled);  /* → --color-bg-active-disabled  */
-  --bg-overlay:          var(--color-bg-overlay);          /* → --color-bg-overlay          */
-  --bg-overlay-dark:     var(--color-bg-overlay);          /* → --color-bg-overlay          */
-
-
-  /* —— Text ——————————————————————————————————————————————— */
-
-  --text-primary:            var(--color-text-primary);            /* → --color-text-primary            */
-  --text-secondary:          var(--color-text-secondary);          /* → --color-text-secondary          */
-  --text-tertiary:           var(--color-text-tertiary);           /* → --color-text-tertiary           */
-  --text-disabled:           var(--color-text-disabled);           /* → --color-text-disabled           */
-  --text-on-color:           var(--color-text-on-color);           /* → --color-text-on-color           */
-  --text-on-color-inverse:   var(--color-text-on-color-inverse);   /* → --color-text-on-color-inverse   */
-  --text-on-color-disabled:  var(--color-text-on-color-disabled);  /* → --color-text-on-color-disabled  */
+   --bg-primary: var(--color-bg-primary);  /* → --color-bg-primary          */
+   --bg-secondary: var(--color-bg-secondary);  /* → --color-bg-secondary        */
+   --bg-tertiary: var(--color-bg-tertiary);  /* → --color-bg-tertiary         */
+   --bg-muted: var(--color-bg-muted);  /* → --color-bg-muted            */
+   --bg-disabled: var(--color-bg-disabled);  /* → --color-bg-disabled         */
+   --bg-hover: var(--color-bg-hover);  /* → --color-bg-hover            */
+   --bg-active: var(--color-bg-active);  /* → --color-bg-active           */
+   --bg-active-disabled: var(--color-bg-active-disabled);  /* → --color-bg-active-disabled  */
+   --bg-overlay: var(--color-bg-overlay);  /* → --color-bg-overlay          */
+   --bg-overlay-dark: var(--color-bg-overlay);  /* → --color-bg-overlay          */
 
 
-  /* —— Borders ———————————————————————————————————————————— */
+   /* —— Text ——————————————————————————————————————————————— */
 
-  --border-primary:            var(--color-border-primary);            /* → --color-border-primary            */
-  --border-dark:               var(--color-border-dark);               /* → --color-border-dark               */
-  --border-light:              var(--color-border-light);              /* → --color-border-light              */
-  --border-disabled:           var(--color-border-disabled);           /* → --color-border-disabled           */
-  --border-on-color-disabled:  var(--color-border-on-color-disabled);  /* → --color-border-on-color-disabled  */
-
-
-  /* —— Icons —————————————————————————————————————————————— */
-
-  --icon-light:              var(--color-icon-light);              /* → --color-icon-light              */
-  --icon-dark:               var(--color-icon-dark);               /* → --color-icon-dark               */
-  --icon-disabled:           var(--color-icon-disabled);           /* → --color-icon-disabled           */
-  --icon-on-color:           var(--color-icon-on-color);           /* → --color-icon-on-color           */
-  --icon-on-color-inverse:   var(--color-icon-on-color-inverse);   /* → --color-icon-on-color-inverse   */
-  --icon-on-color-disabled:  var(--color-icon-on-color-disabled);  /* → --color-icon-on-color-disabled  */
+   --text-primary: var(--color-text-primary);  /* → --color-text-primary            */
+   --text-secondary: var(--color-text-secondary);  /* → --color-text-secondary          */
+   --text-tertiary: var(--color-text-tertiary);  /* → --color-text-tertiary           */
+   --text-disabled: var(--color-text-disabled);  /* → --color-text-disabled           */
+   --text-on-color: var(--color-text-on-color);  /* → --color-text-on-color           */
+   --text-on-color-inverse: var(--color-text-on-color-inverse);  /* → --color-text-on-color-inverse   */
+   --text-on-color-disabled: var(--color-text-on-color-disabled);  /* → --color-text-on-color-disabled  */
 
 
-  /* —— Accent ————————————————————————————————————————————— */
+   /* —— Borders ———————————————————————————————————————————— */
 
-  --accent-bg:             var(--color-accent-bg);             /* → --color-accent-bg             */
-  --accent-bg-hover:       var(--color-accent-bg-hover);       /* → --color-accent-bg-hover       */
-  --accent-bg-active:      var(--color-accent-bg-active);      /* → --color-accent-bg-active      */
-  --accent-bg-light:       var(--color-accent-bg-light);       /* → --color-accent-bg-light       */
-  --accent-text:           var(--color-accent-text);           /* → --color-accent-text           */
-  --accent-text-hover:     var(--color-accent-text-hover);     /* → --color-accent-text-hover     */
-  --accent-text-active:    var(--color-accent-text-active);    /* → --color-accent-text-active    */
-  --accent-icon:           var(--color-accent-icon);           /* → --color-accent-icon           */
-  --accent-icon-hover:     var(--color-accent-icon-hover);     /* → --color-accent-icon-hover     */
-  --accent-icon-active:    var(--color-accent-icon-active);    /* → --color-accent-icon-active    */
-  --accent-border:         var(--color-accent-border);         /* → --color-accent-border         */
-  --accent-border-hover:   var(--color-accent-border-hover);   /* → --color-accent-border-hover   */
-  --accent-border-active:  var(--color-accent-border-active);  /* → --color-accent-border-active  */
+   --border-primary: var(--color-border-primary);  /* → --color-border-primary            */
+   --border-dark: var(--color-border-dark);  /* → --color-border-dark               */
+   --border-light: var(--color-border-light);  /* → --color-border-light              */
+   --border-disabled: var(--color-border-disabled);  /* → --color-border-disabled           */
+   --border-on-color-disabled: var(--color-border-on-color-disabled);  /* → --color-border-on-color-disabled  */
 
 
-  /* —— Negative ——————————————————————————————————————————— */
+   /* —— Icons —————————————————————————————————————————————— */
 
-  --negative-bg:             var(--color-negative-bg);             /* → --color-negative-bg             */
-  --negative-bg-hover:       var(--color-negative-bg-hover);       /* → --color-negative-bg-hover       */
-  --negative-bg-active:      var(--color-negative-bg-active);      /* → --color-negative-bg-active      */
-  --negative-bg-light:       var(--color-negative-bg-light);       /* → --color-negative-bg-light       */
-  --negative-text:           var(--color-negative-text);           /* → --color-negative-text           */
-  --negative-text-hover:     var(--color-negative-text-hover);     /* → --color-negative-text-hover     */
-  --negative-text-active:    var(--color-negative-text-active);    /* → --color-negative-text-active    */
-  --negative-icon:           var(--color-negative-icon);           /* → --color-negative-icon           */
-  --negative-icon-hover:     var(--color-negative-icon-hover);     /* → --color-negative-icon-hover     */
-  --negative-icon-active:    var(--color-negative-icon-active);    /* → --color-negative-icon-active    */
-  --negative-border:         var(--color-negative-border);         /* → --color-negative-border         */
-  --negative-border-hover:   var(--color-negative-border-hover);   /* → --color-negative-border-hover   */
-  --negative-border-active:  var(--color-negative-border-active);  /* → --color-negative-border-active  */
+   --icon-light: var(--color-icon-light);  /* → --color-icon-light              */
+   --icon-dark: var(--color-icon-dark);  /* → --color-icon-dark               */
+   --icon-disabled: var(--color-icon-disabled);  /* → --color-icon-disabled           */
+   --icon-on-color: var(--color-icon-on-color);  /* → --color-icon-on-color           */
+   --icon-on-color-inverse: var(--color-icon-on-color-inverse);  /* → --color-icon-on-color-inverse   */
+   --icon-on-color-disabled: var(--color-icon-on-color-disabled);  /* → --color-icon-on-color-disabled  */
 
 
-  /* —— Warning ———————————————————————————————————————————— */
+   /* —— Accent ————————————————————————————————————————————— */
 
-  --warning-bg:             var(--color-warning-bg);             /* → --color-warning-bg             */
-  --warning-bg-hover:       var(--color-warning-bg-hover);       /* → --color-warning-bg-hover       */
-  --warning-bg-active:      var(--color-warning-bg-active);      /* → --color-warning-bg-active      */
-  --warning-bg-light:       var(--color-warning-bg-light);       /* → --color-warning-bg-light       */
-  --warning-text:           var(--color-warning-text);           /* → --color-warning-text           */
-  --warning-text-hover:     var(--color-warning-text-hover);     /* → --color-warning-text-hover     */
-  --warning-text-active:    var(--color-warning-text-active);    /* → --color-warning-text-active    */
-  --warning-icon:           var(--color-warning-icon);           /* → --color-warning-icon           */
-  --warning-icon-hover:     var(--color-warning-icon-hover);     /* → --color-warning-icon-hover     */
-  --warning-icon-active:    var(--color-warning-icon-active);    /* → --color-warning-icon-active    */
-  --warning-border:         var(--color-warning-border);         /* → --color-warning-border         */
-  --warning-border-hover:   var(--color-warning-border-hover);   /* → --color-warning-border-hover   */
-  --warning-border-active:  var(--color-warning-border-active);  /* → --color-warning-border-active  */
-
-
-  /* —— Positive ——————————————————————————————————————————— */
-
-  --positive-bg:             var(--color-positive-bg);             /* → --color-positive-bg             */
-  --positive-bg-hover:       var(--color-positive-bg-hover);       /* → --color-positive-bg-hover       */
-  --positive-bg-active:      var(--color-positive-bg-active);      /* → --color-positive-bg-active      */
-  --positive-bg-light:       var(--color-positive-bg-light);       /* → --color-positive-bg-light       */
-  --positive-text:           var(--color-positive-text);           /* → --color-positive-text           */
-  --positive-text-hover:     var(--color-positive-text-hover);     /* → --color-positive-text-hover     */
-  --positive-text-active:    var(--color-positive-text-active);    /* → --color-positive-text-active    */
-  --positive-icon:           var(--color-positive-icon);           /* → --color-positive-icon           */
-  --positive-icon-hover:     var(--color-positive-icon-hover);     /* → --color-positive-icon-hover     */
-  --positive-icon-active:    var(--color-positive-icon-active);    /* → --color-positive-icon-active    */
-  --positive-border:         var(--color-positive-border);         /* → --color-positive-border         */
-  --positive-border-hover:   var(--color-positive-border-hover);   /* → --color-positive-border-hover   */
-  --positive-border-active:  var(--color-positive-border-active);  /* → --color-positive-border-active  */
+   --accent-bg: var(--color-accent-bg);  /* → --color-accent-bg             */
+   --accent-bg-hover: var(--color-accent-bg-hover);  /* → --color-accent-bg-hover       */
+   --accent-bg-active: var(--color-accent-bg-active);  /* → --color-accent-bg-active      */
+   --accent-bg-light: var(--color-accent-bg-light);  /* → --color-accent-bg-light       */
+   --accent-text: var(--color-accent-text);  /* → --color-accent-text           */
+   --accent-text-hover: var(--color-accent-text-hover);  /* → --color-accent-text-hover     */
+   --accent-text-active: var(--color-accent-text-active);  /* → --color-accent-text-active    */
+   --accent-icon: var(--color-accent-icon);  /* → --color-accent-icon           */
+   --accent-icon-hover: var(--color-accent-icon-hover);  /* → --color-accent-icon-hover     */
+   --accent-icon-active: var(--color-accent-icon-active);  /* → --color-accent-icon-active    */
+   --accent-border: var(--color-accent-border);  /* → --color-accent-border         */
+   --accent-border-hover: var(--color-accent-border-hover);  /* → --color-accent-border-hover   */
+   --accent-border-active: var(--color-accent-border-active);  /* → --color-accent-border-active  */
 
 
-  /* —— Always Dark ———————————————————————————————————————— */
+   /* —— Negative ——————————————————————————————————————————— */
 
-  --always-dark-bg-primary:      var(--color-always-dark-bg-primary);      /* → --color-always-dark-bg-primary      */
-  --always-dark-bg-secondary:    var(--color-always-dark-bg-secondary);    /* → --color-always-dark-bg-secondary    */
-  --always-dark-text-primary:    var(--color-always-dark-text-primary);    /* → --color-always-dark-text-primary    */
-  --always-dark-text-secondary:  var(--color-always-dark-text-secondary);  /* → --color-always-dark-text-secondary  */
-  --always-dark-icon:            var(--color-always-dark-icon);            /* → --color-always-dark-icon            */
-  --always-dark-border:          var(--color-always-dark-border);          /* → --color-always-dark-border          */
-
-
-  /* —— Analytics —————————————————————————————————————————— */
-
-  --analytics-1:   var(--color-analytics-1);   /* → --color-analytics-1  */
-  --analytics-2:   var(--color-analytics-2);   /* → --color-analytics-2  */
-  --analytics-3:   var(--color-analytics-3);   /* → --color-analytics-3  */
-  --analytics-4:   var(--color-analytics-4);   /* → --color-analytics-4  */
-  --analytics-5:   var(--color-analytics-5);   /* → --color-analytics-5  */
-  --analytics-6:   var(--color-analytics-6);   /* → --color-analytics-6  */
-  --analytics-7:   var(--color-analytics-7);   /* → --color-analytics-7  */
-  --analytics-8:   var(--color-analytics-8);   /* → --color-analytics-8  */
-  --analytics-9:   var(--color-analytics-9);   /* → --color-analytics-9  */
-  --analytics-10:  var(--color-analytics-10);  /* → --color-analytics-10 */
+   /* --bg-negative* → use --color-negative-bg* instead */
+   --bg-negative: var(--color-negative-bg);  /* → --color-negative-bg             */
+   --bg-negative-hover: var(--color-negative-bg-hover);  /* → --color-negative-bg-hover       */
+   --bg-negative-active: var(--color-negative-bg-active);  /* → --color-negative-bg-active      */
+   --bg-negative-light: var(--color-negative-bg-light);  /* → --color-negative-bg-light       */
+   --negative-text: var(--color-negative-text);  /* → --color-negative-text           */
+   --negative-text-hover: var(--color-negative-text-hover);  /* → --color-negative-text-hover     */
+   --negative-text-active: var(--color-negative-text-active);  /* → --color-negative-text-active    */
+   --negative-icon: var(--color-negative-icon);  /* → --color-negative-icon           */
+   --negative-icon-hover: var(--color-negative-icon-hover);  /* → --color-negative-icon-hover     */
+   --negative-icon-active: var(--color-negative-icon-active);  /* → --color-negative-icon-active    */
+   --negative-border: var(--color-negative-border);  /* → --color-negative-border         */
+   --negative-border-hover: var(--color-negative-border-hover);  /* → --color-negative-border-hover   */
+   --negative-border-active: var(--color-negative-border-active);  /* → --color-negative-border-active  */
 
 
-  /* —— Support BG ————————————————————————————————————————— */
+   /* —— Warning ———————————————————————————————————————————— */
 
-  --support-bg-1:   var(--color-support-bg-1);   /* → --color-support-bg-1  */
-  --support-bg-2:   var(--color-support-bg-2);   /* → --color-support-bg-2  */
-  --support-bg-3:   var(--color-support-bg-3);   /* → --color-support-bg-3  */
-  --support-bg-4:   var(--color-support-bg-4);   /* → --color-support-bg-4  */
-  --support-bg-5:   var(--color-support-bg-5);   /* → --color-support-bg-5  */
-  --support-bg-6:   var(--color-support-bg-6);   /* → --color-support-bg-6  */
-  --support-bg-7:   var(--color-support-bg-7);   /* → --color-support-bg-7  */
-  --support-bg-8:   var(--color-support-bg-8);   /* → --color-support-bg-8  */
-  --support-bg-9:   var(--color-support-bg-9);   /* → --color-support-bg-9  */
-  --support-bg-10:  var(--color-support-bg-10);  /* → --color-support-bg-10 */
-  --support-bg-11:  var(--color-support-bg-11);  /* → --color-support-bg-11 */
-  --support-bg-12:  var(--color-support-bg-12);  /* → --color-support-bg-12 */
-
-
-  /* —— Support FG ————————————————————————————————————————— */
-
-  --support-fg-1:   var(--color-support-fg-1);   /* → --color-support-fg-1  */
-  --support-fg-2:   var(--color-support-fg-2);   /* → --color-support-fg-2  */
-  --support-fg-3:   var(--color-support-fg-3);   /* → --color-support-fg-3  */
-  --support-fg-4:   var(--color-support-fg-4);   /* → --color-support-fg-4  */
-  --support-fg-5:   var(--color-support-fg-5);   /* → --color-support-fg-5  */
-  --support-fg-6:   var(--color-support-fg-6);   /* → --color-support-fg-6  */
-  --support-fg-7:   var(--color-support-fg-7);   /* → --color-support-fg-7  */
-  --support-fg-8:   var(--color-support-fg-8);   /* → --color-support-fg-8  */
-  --support-fg-9:   var(--color-support-fg-9);   /* → --color-support-fg-9  */
-  --support-fg-10:  var(--color-support-fg-10);  /* → --color-support-fg-10 */
-  --support-fg-11:  var(--color-support-fg-11);  /* → --color-support-fg-11 */
-  --support-fg-12:  var(--color-support-fg-12);  /* → --color-support-fg-12 */
-}
+   --warning-bg: var(--color-warning-bg);  /* → --color-warning-bg             */
+   --warning-bg-hover: var(--color-warning-bg-hover);  /* → --color-warning-bg-hover       */
+   --warning-bg-active: var(--color-warning-bg-active);  /* → --color-warning-bg-active      */
+   --warning-bg-light: var(--color-warning-bg-light);  /* → --color-warning-bg-light       */
+   --warning-text: var(--color-warning-text);  /* → --color-warning-text           */
+   --warning-text-hover: var(--color-warning-text-hover);  /* → --color-warning-text-hover     */
+   --warning-text-active: var(--color-warning-text-active);  /* → --color-warning-text-active    */
+   --warning-icon: var(--color-warning-icon);  /* → --color-warning-icon           */
+   --warning-icon-hover: var(--color-warning-icon-hover);  /* → --color-warning-icon-hover     */
+   --warning-icon-active: var(--color-warning-icon-active);  /* → --color-warning-icon-active    */
+   --warning-border: var(--color-warning-border);  /* → --color-warning-border         */
+   --warning-border-hover: var(--color-warning-border-hover);  /* → --color-warning-border-hover   */
+   --warning-border-active: var(--color-warning-border-active);  /* → --color-warning-border-active  */
 
 
-/* ============================================================
-   3. DEPRECATED ALIASES
-   Old token names that differ from the current nomenclature.
-   Kept for backwards compatibility with older code & Figma MCP reads.
-   Each entry maps to its replacement name.
+   /* —— Positive ——————————————————————————————————————————— */
 
-   ⚠  DEPRECATED — migrate to the new name shown in the comment.
-   ============================================================ */
-:root {
+   --positive-bg: var(--color-positive-bg);  /* → --color-positive-bg             */
+   --positive-bg-hover: var(--color-positive-bg-hover);  /* → --color-positive-bg-hover       */
+   --positive-bg-active: var(--color-positive-bg-active);  /* → --color-positive-bg-active      */
+   --positive-bg-light: var(--color-positive-bg-light);  /* → --color-positive-bg-light       */
+   --positive-text: var(--color-positive-text);  /* → --color-positive-text           */
+   --positive-text-hover: var(--color-positive-text-hover);  /* → --color-positive-text-hover     */
+   --positive-text-active: var(--color-positive-text-active);  /* → --color-positive-text-active    */
+   --positive-icon: var(--color-positive-icon);  /* → --color-positive-icon           */
+   --positive-icon-hover: var(--color-positive-icon-hover);  /* → --color-positive-icon-hover     */
+   --positive-icon-active: var(--color-positive-icon-active);  /* → --color-positive-icon-active    */
+   --positive-border: var(--color-positive-border);  /* → --color-positive-border         */
+   --positive-border-hover: var(--color-positive-border-hover);  /* → --color-positive-border-hover   */
+   --positive-border-active: var(--color-positive-border-active);  /* → --color-positive-border-active  */
 
-  /* --bg-negative* → use --negative-bg* instead */
-  --bg-negative:        var(--negative-bg);         /* → --negative-bg        */
-  --bg-negative-hover:  var(--negative-bg-hover);   /* → --negative-bg-hover  */
-  --bg-negative-active: var(--negative-bg-active);  /* → --negative-bg-active */
-  --bg-negative-light:  var(--negative-bg-light);   /* → --negative-bg-light  */
 
-  /* --support-bg<N> (no hyphen) → use --support-bg-<N> instead */
-  --support-bg1:  var(--support-bg-1);   /* → --support-bg-1  */
-  --support-bg2:  var(--support-bg-2);   /* → --support-bg-2  */
-  --support-bg3:  var(--support-bg-3);   /* → --support-bg-3  */
-  --support-bg4:  var(--support-bg-4);   /* → --support-bg-4  */
-  --support-bg5:  var(--support-bg-5);   /* → --support-bg-5  */
-  --support-bg6:  var(--support-bg-6);   /* → --support-bg-6  */
-  --support-bg7:  var(--support-bg-7);   /* → --support-bg-7  */
-  --support-bg8:  var(--support-bg-8);   /* → --support-bg-8  */
-  --support-bg9:  var(--support-bg-9);   /* → --support-bg-9  */
-  --support-bg10: var(--support-bg-10);  /* → --support-bg-10 */
-  --support-bg11: var(--support-bg-11);  /* → --support-bg-11 */
-  --support-bg12: var(--support-bg-12);  /* → --support-bg-12 */
+   /* —— Always Dark ———————————————————————————————————————— */
 
-  /* --support-fg<N> (no hyphen) → use --support-fg-<N> instead */
-  --support-fg1:  var(--support-fg-1);   /* → --support-fg-1  */
-  --support-fg2:  var(--support-fg-2);   /* → --support-fg-2  */
-  --support-fg3:  var(--support-fg-3);   /* → --support-fg-3  */
-  --support-fg4:  var(--support-fg-4);   /* → --support-fg-4  */
-  --support-fg5:  var(--support-fg-5);   /* → --support-fg-5  */
-  --support-fg6:  var(--support-fg-6);   /* → --support-fg-6  */
-  --support-fg7:  var(--support-fg-7);   /* → --support-fg-7  */
-  --support-fg8:  var(--support-fg-8);   /* → --support-fg-8  */
-  --support-fg9:  var(--support-fg-9);   /* → --support-fg-9  */
-  --support-fg10: var(--support-fg-10);  /* → --support-fg-10 */
-  --support-fg11: var(--support-fg-11);  /* → --support-fg-11 */
-  --support-fg12: var(--support-fg-12);  /* → --support-fg-12 */
+   --always-dark-bg-primary: var(--color-always-dark-bg-primary);  /* → --color-always-dark-bg-primary      */
+   --always-dark-bg-secondary: var(--color-always-dark-bg-secondary);  /* → --color-always-dark-bg-secondary    */
+   --always-dark-text-primary: var(--color-always-dark-text-primary);  /* → --color-always-dark-text-primary    */
+   --always-dark-text-secondary: var(--color-always-dark-text-secondary);  /* → --color-always-dark-text-secondary  */
+   --always-dark-icon: var(--color-always-dark-icon);  /* → --color-always-dark-icon            */
+   --always-dark-border: var(--color-always-dark-border);  /* → --color-always-dark-border          */
+
+
+   /* —— Analytics —————————————————————————————————————————— */
+
+   --analytics-1: var(--color-analytics-1);  /* → --color-analytics-1  */
+   --analytics-2: var(--color-analytics-2);  /* → --color-analytics-2  */
+   --analytics-3: var(--color-analytics-3);  /* → --color-analytics-3  */
+   --analytics-4: var(--color-analytics-4);  /* → --color-analytics-4  */
+   --analytics-5: var(--color-analytics-5);  /* → --color-analytics-5  */
+   --analytics-6: var(--color-analytics-6);  /* → --color-analytics-6  */
+   --analytics-7: var(--color-analytics-7);  /* → --color-analytics-7  */
+   --analytics-8: var(--color-analytics-8);  /* → --color-analytics-8  */
+   --analytics-9: var(--color-analytics-9);  /* → --color-analytics-9  */
+   --analytics-10: var(--color-analytics-10);  /* → --color-analytics-10 */
+
+
+   /* —— Support BG ————————————————————————————————————————— */
+
+   --support-bg1: var(--color-support-bg-1);  /* → --color-support-bg-1  */
+   --support-bg2: var(--color-support-bg-2);  /* → --color-support-bg-2  */
+   --support-bg3: var(--color-support-bg-3);  /* → --color-support-bg-3  */
+   --support-bg4: var(--color-support-bg-4);  /* → --color-support-bg-4  */
+   --support-bg5: var(--color-support-bg-5);  /* → --color-support-bg-5  */
+   --support-bg6: var(--color-support-bg-6);  /* → --color-support-bg-6  */
+   --support-bg7: var(--color-support-bg-7);  /* → --color-support-bg-7  */
+   --support-bg8: var(--color-support-bg-8);  /* → --color-support-bg-8  */
+   --support-bg9: var(--color-support-bg-9);  /* → --color-support-bg-9  */
+   --support-bg10: var(--color-support-bg-10);  /* → --color-support-bg-10 */
+   --support-bg11: var(--color-support-bg-11);  /* → --color-support-bg-11 */
+   --support-bg12: var(--color-support-bg-12);  /* → --color-support-bg-12 */
+
+
+   /* —— Support FG ————————————————————————————————————————— */
+
+   --support-fg1: var(--color-support-fg-1);  /* → --color-support-fg-1  */
+   --support-fg2: var(--color-support-fg-2);  /* → --color-support-fg-2  */
+   --support-fg3: var(--color-support-fg-3);  /* → --color-support-fg-3  */
+   --support-fg4: var(--color-support-fg-4);  /* → --color-support-fg-4  */
+   --support-fg5: var(--color-support-fg-5);  /* → --color-support-fg-5  */
+   --support-fg6: var(--color-support-fg-6);  /* → --color-support-fg-6  */
+   --support-fg7: var(--color-support-fg-7);  /* → --color-support-fg-7  */
+   --support-fg8: var(--color-support-fg-8);  /* → --color-support-fg-8  */
+   --support-fg9: var(--color-support-fg-9);  /* → --color-support-fg-9  */
+   --support-fg10: var(--color-support-fg-10);  /* → --color-support-fg-10 */
+   --support-fg11: var(--color-support-fg-11);  /* → --color-support-fg-11 */
+   --support-fg12: var(--color-support-fg-12);  /* → --color-support-fg-12 */
 }
