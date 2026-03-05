@@ -1,10 +1,12 @@
-/* Checkbox Component */
+/* ============================================================
+   Checkbox Component
+   ============================================================ */
 
 /* Container */
 .checkbox {
     display: inline-flex;
-    align-items: flex-start;
-    gap: 8px;
+    align-items: center;
+    gap: var(--gap-xs); /* 8px */
     cursor: pointer;
     position: relative;
     user-select: none;
@@ -15,7 +17,7 @@
     cursor: not-allowed;
 }
 
-/* Hidden Input - we hide it but keep it accessible */
+/* Hidden Input */
 .checkbox input {
     position: absolute;
     opacity: 0;
@@ -27,45 +29,41 @@
 
 /* Custom Checkbox Base */
 .checkbox-box {
-    height: 16px;
-    width: 16px;
-    background-color: var(--bg-primary);
-    border: 1px solid var(--border-dark);
-    border-radius: 2px;
+    height: var(--size-icon-md); /* 16px */
+    width: var(--size-icon-md); /* 16px */
+    background-color: var(--color-bg-primary);
+    border: var(--border-width-2xs) solid var(--color-border-dark);
+    border-radius: var(--radius-2xs); /* 2px */
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: all 0.2s ease;
+    transition: all var(--transition-base) ease;
     flex-shrink: 0;
-    color: var(--text-on-color);
-    margin-top: 0px;
-    /* Align with text line-height if needed, usually 0 or small partial */
+    color: var(--color-text-on-color);
 }
 
 /* Circular Variant */
 .checkbox.circular .checkbox-box {
-    border-radius: 50%;
+    border-radius: var(--radius-full);
 }
 
-/* Label Text */
+/* Label Text — label/medium from Figma → --text-label-base */
 .checkbox-label {
     font-family: var(--font-family);
-    font-size: var(--text-paragraph-base-size, 14px);
-    line-height: var(--text-paragraph-base-height, 16px);
-    font-weight: 400;
-    color: var(--text-primary);
-    padding-top: 1px;
-    /* Optical alignment with 16px box */
+    font-size: var(--text-label-base-size); /* 14px */
+    line-height: var(--text-label-base-height); /* 16px */
+    font-weight: var(--font-weight-normal);
+    color: var(--color-text-primary);
+    padding: var(--space-2xs) 0; /* 4px vertical — click target per Figma */
 }
 
 /* --- Icons --- */
 .checkbox-icon {
-    width: 10px;
-    height: 10px;
+    width: var(--size-icon-2xs); /* 10px */
+    height: var(--size-icon-2xs); /* 10px */
     fill: none;
     stroke: currentColor;
     stroke-width: 2;
-    /* 1.5 or 2 depending on visual weight */
     stroke-linecap: round;
     stroke-linejoin: round;
     display: none;
@@ -73,78 +71,73 @@
 
 /* --- States --- */
 
-/* Hover (Unchecked) */
-.checkbox:hover input:not(:disabled):not(:checked):not(:indeterminate)~.checkbox-box {
-    border-color: var(--accent-border);
-    background-color: var(--bg-primary);
-    /* Ensure it stays white/primary */
+/* Hover (Unchecked) — Figma: brand/border/hover #4285f4 */
+.checkbox:hover input:not(:disabled):not(:checked):not(:indeterminate) ~ .checkbox-box {
+    border-color: var(--color-accent-border-hover);
 }
 
-/* Checked State */
-.checkbox input:checked~.checkbox-box {
-    background-color: var(--accent-bg);
-    border-color: var(--accent-border);
+/* Checked — Figma: brand/bg/primary #4285f4, no visible border */
+.checkbox input:checked ~ .checkbox-box {
+    background-color: var(--color-accent-bg);
+    border-color: var(--color-accent-bg);
 }
 
-.checkbox input:checked~.checkbox-box .icon-check {
+.checkbox input:checked ~ .checkbox-box .icon-check {
     display: block;
 }
 
-/* Indeterminate State */
-.checkbox input:indeterminate~.checkbox-box {
-    background-color: var(--accent-bg);
-    border-color: var(--accent-border);
+/* Indeterminate — same as Checked */
+.checkbox input:indeterminate ~ .checkbox-box {
+    background-color: var(--color-accent-bg);
+    border-color: var(--color-accent-bg);
 }
 
-.checkbox input:indeterminate~.checkbox-box .icon-minus {
+.checkbox input:indeterminate ~ .checkbox-box .icon-minus {
     display: block;
 }
 
-/* Hover (Checked/Indeterminate) */
-.checkbox:hover input:not(:disabled):checked~.checkbox-box,
-.checkbox:hover input:not(:disabled):indeterminate~.checkbox-box {
-    background-color: var(--accent-bg-hover);
-    border-color: var(--accent-border-hover);
+/* Hover (Checked/Indeterminate) — Figma: brand/bg/hover #0060ff */
+.checkbox:hover input:not(:disabled):checked ~ .checkbox-box,
+.checkbox:hover input:not(:disabled):indeterminate ~ .checkbox-box {
+    background-color: var(--color-accent-bg-hover);
+    border-color: var(--color-accent-bg-hover);
 }
 
-/* Active (Pressed) State */
-.checkbox:active input:not(:disabled)~.checkbox-box {
-    border-color: var(--accent-border-active);
+/* Active (Pressed) — Figma: brand/border/active #0060ff */
+.checkbox:active input:not(:disabled) ~ .checkbox-box {
+    border-color: var(--color-accent-border-active);
 }
 
-.checkbox:active input:not(:disabled):checked~.checkbox-box,
-.checkbox:active input:not(:disabled):indeterminate~.checkbox-box {
-    background-color: var(--accent-bg-active);
-    border-color: var(--accent-border-active);
+/* Active (Pressed, Checked/Indeterminate) — Figma: brand/bg/active #0060ff */
+.checkbox:active input:not(:disabled):checked ~ .checkbox-box,
+.checkbox:active input:not(:disabled):indeterminate ~ .checkbox-box {
+    background-color: var(--color-accent-bg-active);
+    border-color: var(--color-accent-bg-active);
 }
 
-/* Focus State */
-.checkbox input:focus-visible~.checkbox-box {
-    outline: 2px solid var(--accent-border);
-    outline-offset: 2px;
+/* Focus */
+.checkbox input:focus-visible ~ .checkbox-box {
+    outline: var(--border-width-xs) solid var(--color-accent-border);
+    outline-offset: var(--border-width-xs);
 }
 
-/* Disabled State */
-.checkbox input:disabled~.checkbox-box {
-    background-color: var(--bg-disabled);
-    border-color: var(--border-disabled);
+/* Disabled — Figma: bg-disabled #f4f5f6, border-disabled #d4d5d6 */
+.checkbox input:disabled ~ .checkbox-box {
+    background-color: var(--color-bg-disabled);
+    border-color: var(--color-border-disabled);
     cursor: not-allowed;
 }
 
-.checkbox input:disabled~.checkbox-label {
-    color: var(--text-disabled);
+/* Disabled label — Figma: text/secondary #444f5c */
+.checkbox input:disabled ~ .checkbox-label {
+    color: var(--color-text-secondary);
     cursor: not-allowed;
 }
 
-.checkbox input:disabled:checked~.checkbox-box,
-.checkbox input:disabled:indeterminate~.checkbox-box {
-    background-color: var(--bg-disabled);
-    border-color: var(--border-disabled);
-    color: var(--text-disabled);
-    /* Icon color greyed out */
-}
-
-/* Fix for circular icon alignment if needed */
-.checkbox.circular .checkbox-box .checkbox-icon {
-    /* Identical */
+/* Disabled Checked/Indeterminate — Figma: icon/on-color-disabled #969aa3 */
+.checkbox input:disabled:checked ~ .checkbox-box,
+.checkbox input:disabled:indeterminate ~ .checkbox-box {
+    background-color: var(--color-bg-disabled);
+    border-color: var(--color-border-disabled);
+    color: var(--color-icon-on-color-disabled);
 }

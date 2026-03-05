@@ -10,32 +10,46 @@
     <link rel="stylesheet" href="../assets/css/tokens/typography.css">
     <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
     <link rel="stylesheet" href="../assets/css/components/radio.css">
+    <style>
+        /* Showcase-only: force hover appearance for static display */
+        .force-hover .radio-circle {
+            border-color: var(--color-accent-border-active);
+        }
+    </style>
 </head>
 
 <body>
     <div class="wrapper">
-        <h1 class="heading-1">Radio Button Components</h1>
+        <h1>Radio Button Components</h1>
 
-        <div class="grid-container grid-container--4col">
+        <div class="grid-container grid-container--5col">
             <!-- Column Headers -->
-            <div class="grid-header">Unchecked</div>
+            <div class="grid-header">Default</div>
+            <div class="grid-header">Hover</div>
             <div class="grid-header">Checked</div>
-            <div class="grid-header">Disabled Unchecked</div>
+            <div class="grid-header">Disabled</div>
             <div class="grid-header">Disabled Checked</div>
 
-            <!-- ROW: Default -->
+            <!-- ROW: States -->
             <div class="row-label row-label--span">States</div>
 
-            <!-- Unchecked -->
+            <!-- Default Unchecked -->
             <label class="radio">
-                <input type="radio" name="demo-1" value="1">
+                <input type="radio" name="demo-default" value="1">
+                <span class="radio-circle"></span>
+                <span class="radio-label">Label</span>
+            </label>
+
+            <!-- Hover (forced for static showcase) -->
+            <label class="radio force-hover">
+                <input type="radio" name="demo-hover" value="1">
                 <span class="radio-circle"></span>
                 <span class="radio-label">Label</span>
             </label>
 
             <!-- Checked -->
             <label class="radio">
-                <input type="radio" name="demo-1" value="2" checked>
+                <input type="radio" name="demo-checked" value="1" checked>
                 <span class="radio-circle"></span>
                 <span class="radio-label">Label</span>
             </label>
@@ -58,7 +72,7 @@
             <div class="row-label row-label--span">Interactive Group Demo</div>
 
             <div class="full-span">
-                <p class="paragraph-base">Select an option:</p>
+                <p>Select an option:</p>
                 <div class="demo-group">
                     <label class="radio">
                         <input type="radio" name="group1" value="option1">

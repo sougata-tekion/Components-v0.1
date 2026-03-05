@@ -10,11 +10,37 @@
     <link rel="stylesheet" href="../assets/css/tokens/typography.css">
     <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
     <link rel="stylesheet" href="../assets/css/components/checkbox.css">
+    <style>
+        /* Showcase-only: force hover appearance for static display */
+        .force-hover input:not(:checked):not(:indeterminate) ~ .checkbox-box {
+            border-color: var(--color-accent-border-hover);
+        }
+        .force-hover input:checked ~ .checkbox-box,
+        .force-hover input:indeterminate ~ .checkbox-box {
+            background-color: var(--color-accent-bg-hover);
+            border-color: var(--color-accent-bg-hover);
+        }
+
+        /* Showcase-only: force active appearance for static display */
+        .force-active input:not(:checked):not(:indeterminate) ~ .checkbox-box {
+            border-color: var(--color-accent-border-active);
+        }
+        .force-active input:checked ~ .checkbox-box,
+        .force-active input:indeterminate ~ .checkbox-box {
+            background-color: var(--color-accent-bg-active);
+            border-color: var(--color-accent-bg-active);
+        }
+    </style>
 </head>
 
 <body>
     <div class="wrapper">
-        <h1 class="heading-1">Checkbox Components</h1>
+        <h1>Checkbox Components</h1>
+
+        <!-- ============================================================
+             SECTION 1: WITHOUT LABELS
+             ============================================================ -->
+        <h2>Without Labels</h2>
 
         <div class="grid-container grid-container--5col">
             <!-- Column Headers -->
@@ -25,156 +51,387 @@
             <div class="grid-header">Circular Checked</div>
 
             <!-- ROW: Default -->
-            <div class="row-label row-label--span">Default State</div>
+            <div class="row-label row-label--span">Default</div>
 
-            <!-- Boxy Unchecked -->
             <label class="checkbox">
                 <input type="checkbox">
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
-                <span class="checkbox-label">Label</span>
             </label>
 
-            <!-- Boxy Indeterminate -->
             <label class="checkbox">
                 <input type="checkbox" class="indeterminate-checkbox">
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
-                <span class="checkbox-label">Label</span>
             </label>
 
-            <!-- Boxy Checked -->
             <label class="checkbox">
                 <input type="checkbox" checked>
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
-                <span class="checkbox-label">Label</span>
             </label>
 
-            <!-- Circular Unchecked -->
             <label class="checkbox circular">
                 <input type="checkbox">
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox circular">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <!-- ROW: Hover -->
+            <div class="row-label row-label--span">Hover</div>
+
+            <label class="checkbox force-hover">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox force-hover">
+                <input type="checkbox" class="indeterminate-checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox force-hover">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox circular force-hover">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox circular force-hover">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <!-- ROW: Active -->
+            <div class="row-label row-label--span">Active</div>
+
+            <label class="checkbox force-active">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox force-active">
+                <input type="checkbox" class="indeterminate-checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox force-active">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox circular force-active">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox circular force-active">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <!-- ROW: Disabled -->
+            <div class="row-label row-label--span">Disabled</div>
+
+            <label class="checkbox disabled">
+                <input type="checkbox" disabled>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox disabled">
+                <input type="checkbox" class="indeterminate-checkbox" disabled>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox disabled">
+                <input type="checkbox" checked disabled>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox circular disabled">
+                <input type="checkbox" disabled>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+
+            <label class="checkbox circular disabled">
+                <input type="checkbox" checked disabled>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+            </label>
+        </div>
+
+        <!-- ============================================================
+             SECTION 2: WITH LABELS
+             ============================================================ -->
+        <h2>With Labels</h2>
+
+        <div class="grid-container grid-container--5col">
+            <!-- Column Headers -->
+            <div class="grid-header">Boxy Unchecked</div>
+            <div class="grid-header">Boxy Indeterminate</div>
+            <div class="grid-header">Boxy Checked</div>
+            <div class="grid-header">Circular Unchecked</div>
+            <div class="grid-header">Circular Checked</div>
+
+            <!-- ROW: Default -->
+            <div class="row-label row-label--span">Default</div>
+
+            <label class="checkbox">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
                 <span class="checkbox-label">Label</span>
             </label>
 
-            <!-- Circular Checked -->
+            <label class="checkbox">
+                <input type="checkbox" class="indeterminate-checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox circular">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
             <label class="checkbox circular">
                 <input type="checkbox" checked>
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <!-- ROW: Hover -->
+            <div class="row-label row-label--span">Hover</div>
+
+            <label class="checkbox force-hover">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox force-hover">
+                <input type="checkbox" class="indeterminate-checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox force-hover">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox circular force-hover">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox circular force-hover">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <!-- ROW: Active -->
+            <div class="row-label row-label--span">Active</div>
+
+            <label class="checkbox force-active">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox force-active">
+                <input type="checkbox" class="indeterminate-checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox force-active">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox circular force-active">
+                <input type="checkbox">
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
+                </span>
+                <span class="checkbox-label">Label</span>
+            </label>
+
+            <label class="checkbox circular force-active">
+                <input type="checkbox" checked>
+                <span class="checkbox-box">
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
                 <span class="checkbox-label">Label</span>
             </label>
 
             <!-- ROW: Disabled -->
-            <div class="row-label row-label--span">Disabled State</div>
+            <div class="row-label row-label--span">Disabled</div>
 
-            <!-- Boxy Unchecked Disabled -->
             <label class="checkbox disabled">
                 <input type="checkbox" disabled>
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
                 <span class="checkbox-label">Label</span>
             </label>
 
-            <!-- Boxy Indeterminate Disabled -->
             <label class="checkbox disabled">
                 <input type="checkbox" class="indeterminate-checkbox" disabled>
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
                 <span class="checkbox-label">Label</span>
             </label>
 
-            <!-- Boxy Checked Disabled -->
             <label class="checkbox disabled">
                 <input type="checkbox" checked disabled>
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
                 <span class="checkbox-label">Label</span>
             </label>
 
-            <!-- Circular Unchecked Disabled -->
             <label class="checkbox circular disabled">
                 <input type="checkbox" disabled>
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
                 <span class="checkbox-label">Label</span>
             </label>
 
-            <!-- Circular Checked Disabled -->
             <label class="checkbox circular disabled">
                 <input type="checkbox" checked disabled>
                 <span class="checkbox-box">
-                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8">
-                        <path d="M1 4L3.5 6.5L9 1" />
-                    </svg>
-                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2">
-                        <path d="M1 1H9" />
-                    </svg>
+                    <svg class="checkbox-icon icon-check" viewBox="0 0 10 8"><path d="M1 4L3.5 6.5L9 1" /></svg>
+                    <svg class="checkbox-icon icon-minus" viewBox="0 0 10 2"><path d="M1 1H9" /></svg>
                 </span>
                 <span class="checkbox-label">Label</span>
             </label>
-
         </div>
     </div>
 
     <script>
-        // Init indeterminate state
+        // Set indeterminate state (cannot be set via HTML attribute)
         document.querySelectorAll('.indeterminate-checkbox').forEach(input => {
             input.indeterminate = true;
         });
