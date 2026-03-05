@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icon Placeholder</title>
+    <link rel="stylesheet" href="../assets/css/tokens/primitives.css">
+    <link rel="stylesheet" href="../assets/css/tokens/colors.css">
+    <link rel="stylesheet" href="../assets/css/tokens/typography.css">
+    <link rel="stylesheet" href="../assets/css/scaffolding/showcase.css">
+    <link rel="stylesheet" href="../assets/css/components/icon-placeholder.css">
+
+    <!-- Page-specific showcase layout (not component styles) -->
+    <style>
+        .placeholder-row {
+            display: flex;
+            gap: 24px;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            margin-bottom: 32px;
+        }
+
+        .placeholder-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .placeholder-item .label {
+            margin-bottom: 0;
+        }
+
+        .shape-label {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+            margin-top: 8px;
+        }
+
+        .usage-note {
+            font-size: 13px;
+            color: var(--text-tertiary);
+            font-family: monospace;
+            background: var(--bg-muted);
+            padding: 12px 16px;
+            border-radius: 6px;
+            margin-top: 16px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <h1>Icon Placeholder</h1>
+
+        <!-- ============================================================
+             01 · Basic Icon Placeholder
+             4 sizes: XSmall, Small, Medium, Large
+             ============================================================ -->
+        <div class="section section--compact">
+            <h2 class="section-label">01 &middot; Icon Placeholder</h2>
+
+            <div class="placeholder-row">
+                <div class="placeholder-item">
+                    <span class="label">XSmall</span>
+                    <span class="icon-placeholder icon-placeholder-xs">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Small</span>
+                    <span class="icon-placeholder icon-placeholder-sm">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Medium</span>
+                    <span class="icon-placeholder icon-placeholder-md">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Large</span>
+                    <span class="icon-placeholder icon-placeholder-lg">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+            </div>
+
+            <!-- img tag demo -->
+            <p class="shape-label">Via &lt;img&gt; tag</p>
+            <div class="placeholder-row">
+                <div class="placeholder-item">
+                    <span class="label">Small</span>
+                    <span class="icon-placeholder icon-placeholder-sm">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23444f5c'%3E%3Cpath d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'/%3E%3C/svg%3E" alt="star icon">
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Large</span>
+                    <span class="icon-placeholder icon-placeholder-lg">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23444f5c'%3E%3Cpath d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'/%3E%3C/svg%3E" alt="star icon">
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================
+             02 · Filled Icon Placeholder
+             5 sizes x 2 shapes = 10 variants
+             ============================================================ -->
+        <div class="section section--compact">
+            <h2 class="section-label">02 &middot; Icon Placeholder (Filled)</h2>
+
+            <!-- Circle -->
+            <p class="shape-label">Circle</p>
+            <div class="placeholder-row">
+                <div class="placeholder-item">
+                    <span class="label">Small</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-circle icon-placeholder-sm">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Medium</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-circle icon-placeholder-md">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Large</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-circle icon-placeholder-lg">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">XLarge</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-circle icon-placeholder-xl">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">XXLarge</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-circle icon-placeholder-xxl">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Rectangle -->
+            <p class="shape-label">Rectangle</p>
+            <div class="placeholder-row">
+                <div class="placeholder-item">
+                    <span class="label">Small</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-rect icon-placeholder-sm">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Medium</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-rect icon-placeholder-md">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Large</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-rect icon-placeholder-lg">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">XLarge</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-rect icon-placeholder-xl">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">XXLarge</span>
+                    <span class="icon-placeholder icon-placeholder-filled icon-placeholder-rect icon-placeholder-xxl">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================
+             03 · Numeric Icon Placeholder
+             3 sizes x 2 shapes = 6 variants
+             ============================================================ -->
+        <div class="section section--compact">
+            <h2 class="section-label">03 &middot; Icon Placeholder (Numeric)</h2>
+
+            <!-- Circle -->
+            <p class="shape-label">Circle</p>
+            <div class="placeholder-row">
+                <div class="placeholder-item">
+                    <span class="label">Small</span>
+                    <span class="icon-placeholder icon-placeholder-numeric icon-placeholder-circle icon-placeholder-sm">
+                        <span>1</span>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Medium</span>
+                    <span class="icon-placeholder icon-placeholder-numeric icon-placeholder-circle icon-placeholder-md">
+                        <span>1</span>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Large</span>
+                    <span class="icon-placeholder icon-placeholder-numeric icon-placeholder-circle icon-placeholder-lg">
+                        <span>1</span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Rectangle -->
+            <p class="shape-label">Rectangle</p>
+            <div class="placeholder-row">
+                <div class="placeholder-item">
+                    <span class="label">Small</span>
+                    <span class="icon-placeholder icon-placeholder-numeric icon-placeholder-rect icon-placeholder-sm">
+                        <span>1</span>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Medium</span>
+                    <span class="icon-placeholder icon-placeholder-numeric icon-placeholder-rect icon-placeholder-md">
+                        <span>1</span>
+                    </span>
+                </div>
+                <div class="placeholder-item">
+                    <span class="label">Large</span>
+                    <span class="icon-placeholder icon-placeholder-numeric icon-placeholder-rect icon-placeholder-lg">
+                        <span>1</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

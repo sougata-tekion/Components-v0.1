@@ -84,6 +84,11 @@ Every value in component CSS must come from a token. The file to use depends on 
     ```
 4. Use scaffolding classes from `showcase.css` for the page layout (`.showcase-container`, `.variant-grid`, `.grid-header`, `.row-label`, etc.).
 5. **Do not** add `<style>` blocks in the HTML — all styles belong in external CSS files.
+6. Add a nav entry in `index.html` under the appropriate group (`Buttons`, `Form Controls`, `Data Display`, etc.). Insert alphabetically within the group:
+    ```html
+    <button class="nav-item nav-item--indented" data-src="components/<component-name>.html">Component Name</button>
+    ```
+    If no existing group fits, create a new `<div class="nav-group-label">` section for it.
 
 ---
 

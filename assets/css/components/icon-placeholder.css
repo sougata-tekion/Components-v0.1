@@ -1,0 +1,188 @@
+/* ============================================================
+   Icon Placeholder
+   Three variants: Basic, Filled, Numeric
+
+   Usage:
+   Basic:   <span class="icon-placeholder icon-placeholder-sm"><svg>…</svg></span>
+   Filled:  <span class="icon-placeholder icon-placeholder-filled icon-placeholder-circle icon-placeholder-md"><svg>…</svg></span>
+   Numeric: <span class="icon-placeholder icon-placeholder-numeric icon-placeholder-circle icon-placeholder-sm"><span>1</span></span>
+
+   Icon slot accepts inline <svg> or <img> as a direct child.
+   ============================================================ */
+
+
+/* ======================== BASE ======================== */
+
+.icon-placeholder {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.icon-placeholder > svg,
+.icon-placeholder > img {
+    display: block;
+    flex-shrink: 0;
+}
+
+
+/* ============================================================
+   01 · Basic — no background, container wraps icon tightly
+   Sizes: xs (16), sm (24), md (32), lg (40)
+   ============================================================ */
+
+.icon-placeholder-xs > svg,
+.icon-placeholder-xs > img {
+    width: var(--size-icon-md);      /* 16px */
+    height: var(--size-icon-md);
+}
+
+.icon-placeholder-sm > svg,
+.icon-placeholder-sm > img {
+    width: var(--size-icon-xl);      /* 24px */
+    height: var(--size-icon-xl);
+}
+
+.icon-placeholder-md > svg,
+.icon-placeholder-md > img {
+    width: var(--size-icon-3xl);     /* 32px */
+    height: var(--size-icon-3xl);
+}
+
+.icon-placeholder-lg > svg,
+.icon-placeholder-lg > img {
+    width: var(--size-icon-4xl);     /* 40px */
+    height: var(--size-icon-4xl);
+}
+
+
+/* ============================================================
+   02 · Filled — colored background + padding around icon
+   Sizes: sm (24), md (32), lg (40), xl (48), xxl (64)
+   Shapes: circle, rect
+   ============================================================ */
+
+.icon-placeholder-filled {
+    background-color: var(--color-support-bg-10);
+}
+
+
+/* Shape modifiers (shared by Filled and Numeric) */
+
+.icon-placeholder-circle {
+    border-radius: var(--radius-full);
+}
+
+.icon-placeholder-rect {
+    border-radius: var(--radius-xs);   /* 4px */
+}
+
+
+/* Filled · padding per size */
+
+.icon-placeholder-filled.icon-placeholder-sm {
+    padding: var(--space-2xs);         /* 4px */
+}
+
+.icon-placeholder-filled.icon-placeholder-md {
+    padding: var(--space-xs);          /* 8px */
+}
+
+.icon-placeholder-filled.icon-placeholder-lg {
+    padding: var(--space-xs);          /* 8px */
+}
+
+.icon-placeholder-filled.icon-placeholder-xl {
+    padding: var(--space-sm);          /* 12px */
+}
+
+.icon-placeholder-filled.icon-placeholder-xxl {
+    padding: var(--space-md);          /* 16px */
+}
+
+
+/* Filled · icon size per size (overrides basic sizing) */
+
+.icon-placeholder-filled.icon-placeholder-sm > svg,
+.icon-placeholder-filled.icon-placeholder-sm > img,
+.icon-placeholder-filled.icon-placeholder-md > svg,
+.icon-placeholder-filled.icon-placeholder-md > img {
+    width: var(--size-icon-md);        /* 16px */
+    height: var(--size-icon-md);
+}
+
+.icon-placeholder-filled.icon-placeholder-lg > svg,
+.icon-placeholder-filled.icon-placeholder-lg > img,
+.icon-placeholder-filled.icon-placeholder-xl > svg,
+.icon-placeholder-filled.icon-placeholder-xl > img {
+    width: var(--size-icon-xl);        /* 24px */
+    height: var(--size-icon-xl);
+}
+
+.icon-placeholder-filled.icon-placeholder-xxl > svg,
+.icon-placeholder-filled.icon-placeholder-xxl > img {
+    width: var(--size-icon-3xl);       /* 32px */
+    height: var(--size-icon-3xl);
+}
+
+
+/* ============================================================
+   03 · Numeric — colored background + number text (no icon)
+   Sizes: sm (24), md (32), lg (40)
+   Shapes: circle, rect
+   ============================================================ */
+
+.icon-placeholder-numeric {
+    background-color: var(--color-support-bg-11);
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);  /* Figma: rgba(0,0,0,0.8) — no exact token */
+    text-align: center;
+}
+
+
+/* Numeric · padding per size */
+
+.icon-placeholder-numeric.icon-placeholder-sm {
+    padding: 2px;                      /* no 2px spacing primitive */
+}
+
+.icon-placeholder-numeric.icon-placeholder-md {
+    padding: 2px;                      /* no 2px spacing primitive */
+}
+
+.icon-placeholder-numeric.icon-placeholder-lg {
+    padding: 6px;                      /* no 6px spacing primitive */
+}
+
+
+/* Numeric · inner text span */
+
+.icon-placeholder-numeric > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.icon-placeholder-numeric.icon-placeholder-sm > span {
+    width: var(--height-20);           /* 20px */
+    height: var(--height-20);
+    font-size: var(--font-size-sm);    /* 12px */
+    line-height: 22px;                 /* no 22px line-height primitive */
+}
+
+.icon-placeholder-numeric.icon-placeholder-md > span {
+    width: var(--height-28);           /* 28px */
+    height: var(--height-28);
+    font-size: var(--font-size-md);    /* 14px */
+    line-height: 22px;                 /* no 22px line-height primitive */
+}
+
+.icon-placeholder-numeric.icon-placeholder-lg > span {
+    width: var(--height-28);           /* 28px */
+    height: var(--height-28);
+    font-size: 18px;                   /* no 18px font-size primitive */
+    line-height: 22px;                 /* no 22px line-height primitive */
+}

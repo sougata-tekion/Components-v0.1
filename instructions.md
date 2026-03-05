@@ -81,6 +81,11 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
     *   Ensure columns are consistent (e.g., Label row vs Button row).
     *   Prevent elements (like Icons) from leaking outside their containers.
 *   **Completeness Check:** Verify that every single calculated variant from step 1 is present on the page.
+*   **Index Registration:** After creating the showcase HTML, add a nav entry in `index.html`. Place it under the correct group (`Buttons`, `Form Controls`, `Data Display`, etc.) in alphabetical order using the pattern:
+    ```html
+    <button class="nav-item nav-item--indented" data-src="components/<name>.html">Label</button>
+    ```
+    If no existing group fits, create a new `<div class="nav-group-label">` section.
 
 ## Use Case: Button Component Context
 
