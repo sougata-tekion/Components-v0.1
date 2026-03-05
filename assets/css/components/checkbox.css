@@ -57,15 +57,8 @@
     padding: var(--space-2xs) 0; /* 4px vertical — click target per Figma */
 }
 
-/* --- Icons --- */
-.checkbox-icon {
-    width: var(--size-icon-2xs); /* 10px */
-    height: var(--size-icon-2xs); /* 10px */
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
+/* --- Icons (icon-placeholder inside checkbox-box) --- */
+.checkbox-box .icon-placeholder {
     display: none;
 }
 
@@ -83,7 +76,7 @@
 }
 
 .checkbox input:checked ~ .checkbox-box .icon-check {
-    display: block;
+    display: inline-flex;
 }
 
 /* Indeterminate — same as Checked */
@@ -93,7 +86,7 @@
 }
 
 .checkbox input:indeterminate ~ .checkbox-box .icon-minus {
-    display: block;
+    display: inline-flex;
 }
 
 /* Hover (Checked/Indeterminate) — Figma: brand/bg/hover #0060ff */
