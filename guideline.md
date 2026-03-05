@@ -52,6 +52,24 @@ Components v0.1/
 | Showcase HTML pages | `components/` | HTML only — all CSS is external |
 | Fonts | `assets/fonts/` | Font files loaded by typography tokens |
 
+### Token usage rule — one file per concern
+
+Every value in component CSS must come from a token. The file to use depends on the property type:
+
+| Property type | Token file | Token family |
+|---|---|---|
+| All colors | `colors.css` | `--color-*` |
+| Font family, size, weight, line-height | `typography.css` | `--font-family`, `--text-*`, `--font-weight-*` |
+| Spacing, padding, gap | `primitives.css` | `--space-*`, `--gap-*` |
+| Element heights, min-width | `primitives.css` | `--height-*` |
+| Border radius | `primitives.css` | `--radius-*` |
+| Border width | `primitives.css` | `--border-width-*` |
+| Icon / SVG dimensions | `primitives.css` | `--size-icon-*` |
+| Transitions / easing | `primitives.css` | `--transition-*`, `--ease-*` |
+| Letter spacing | `primitives.css` | `--letter-spacing-*` |
+
+> **If no primitive matches, keep the value hardcoded and add a comment** (e.g., `padding: 0 6px; /* no 6px spacing primitive */`). Never silently leave a magic number.
+
 ### Adding a new component
 
 1. Create `assets/css/components/<component-name>.css` with the component styles.
@@ -77,7 +95,10 @@ The Figma design file uses an **older token naming convention**. The CSS codebas
 
 > **Figma token names are for reading. CSS semantic tokens are for writing.**
 >
-> Read the design intent from Figma, but always write code using the `--color-*` (colors) and `--text-*` (typography) semantic token names defined in the CSS.
+> Read the design intent from Figma, but always write code using the correct semantic token from the appropriate file:
+> - **Colors** → `--color-*` from `colors.css`
+> - **Typography** → `--font-family`, `--text-*`, `--font-weight-*` from `typography.css`
+> - **Everything else** (spacing, height, radius, borders, transitions…) → semantic aliases from `primitives.css`
 
 ### How the Layers Work
 

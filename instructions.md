@@ -57,6 +57,20 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
 
 *   **Semantic Tokens Only:** Always use the modern `--color-*` and `--text-*` semantic token names in component CSS. Never use the flat/legacy names from Figma (e.g., write `var(--color-border-dark)` not `var(--border-dark)`). The compat aliases exist solely for backward compatibility with older code — new code must not rely on them.
 *   **No Hex Codes:** Tokens resolve to hex values, so use `var()` directly — never hardcode hex values or wrap in `rgb()`.
+*   **Primitives for Structure:** All non-color, non-typography values must use semantic aliases from `primitives.css` wherever a match exists. Only keep a value hardcoded if no matching primitive is available (add a comment explaining why).
+
+    | Property type | Token family | Examples |
+    |---|---|---|
+    | Spacing / padding / gap | `--space-*` / `--gap-*` | `--space-xs` = 8px, `--gap-2xs` = 4px |
+    | Element heights | `--height-*` | `--height-16`, `--height-24` |
+    | Border radius | `--radius-*` | `--radius-full` for pills, `--radius-2xs` = 2px |
+    | Border width | `--border-width-*` | `--border-width-2xs` = 1px |
+    | Icon / SVG sizes | `--size-icon-*` | `--size-icon-xs` = 12px, `--size-icon-md` = 16px |
+    | Transitions | `--transition-*` | `--transition-base` = 200ms, `--transition-fast` = 150ms |
+    | Letter spacing | `--letter-spacing-*` | `--letter-spacing-normal` = 0 |
+
+    > **Rule:** Never reference `--primitive-*` tokens directly in component CSS. Always go through the Layer 2 semantic aliases (`--radius-*`, `--space-*`, etc.).
+
 *   **Pseudo-classes:** Implement `:hover`, `:active`, and `:disabled` mapped strictly to the Figma prototype's state colors.
 *   **Box Model:** Use `inline-flex` for alignment consistency.
 
@@ -154,4 +168,21 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
 2.  **Deprecated aliases enable incremental migration:** Rather than renaming everything at once (breaking Figma MCP reads), keep old names as `var()` aliases pointing to the new names. Each deprecated alias has a comment showing the replacement. After remapping from Figma, the deprecated section can be removed.
 3.  **Pre-check mapping completeness before migration:** Before creating deprecated aliases, verify every old name has a corresponding new name. A single unmapped token would silently break.
 4.  **Comment out, don't delete:** Component-level tokens from the app were preserved as a commented-out block in `components.css`. This serves as a reference for future component token activation without needing to re-extract from the app codebase.
+
+## Use Case: Primitive Token Audit (Badge & Lozenge)
+
+**What was missed initially:**
+*   Token migration passes focused only on color token names (`--bg-negative` → `--color-negative-bg`) and typography tokens.
+*   Structural/geometry values like `height: 16px`, `padding: 0 4px`, `border-radius: 99px`, `border: 1px solid`, and `gap: 4px` were left as hardcoded pixel values, even though matching semantic aliases existed in `primitives.css`.
+
+**What was done:**
+*   Audited every hardcoded value in the component CSS against the primitive token tables.
+*   Replaced all values that had a matching semantic alias (e.g., `16px` → `var(--height-16)`, `4px` → `var(--space-2xs)`, `99px` → `var(--radius-full)`, `1px` → `var(--border-width-2xs)`, `12px` icon → `var(--size-icon-xs)`, `0.2s` → `var(--transition-base)`).
+*   Left a comment on any value kept hardcoded because no primitive matched (e.g., `/* no 10px spacing primitive */`).
+
+**Learnings:**
+1.  **Do the primitive audit as part of every token migration pass** — not as a separate follow-up. After mapping colors and typography, immediately sweep for hardcoded geometry values.
+2.  **Three files, three categories:** Colors → `colors.css`. Typography → `typography.css`. Everything else (spacing, sizing, radius, borders, transitions) → `primitives.css` Layer 2 aliases.
+3.  **Hardcoded values need a comment:** When no primitive matches, leave an inline comment (e.g., `0 6px; /* no 6px spacing primitive */`). This makes future audits instant — any value without a comment is a candidate for tokenisation.
+4.  **`--height-*` doubles as line-height for fixed-height components:** For components where `line-height` must exactly match `height` (like badges and small lozenges), reuse the same `--height-*` token for both properties.
 

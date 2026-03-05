@@ -7,40 +7,40 @@
     vertical-align: middle;
     box-sizing: border-box;
     white-space: nowrap;
-    gap: 4px;
+    gap: var(--gap-2xs);
 
     /* Typography: label/small-bold */
     font-family: var(--font-family);
     font-size: var(--text-label-small-size);
     font-weight: var(--font-weight-semibold);
-    line-height: 16px;
-    letter-spacing: 0;
+    line-height: var(--height-16);
+    letter-spacing: var(--letter-spacing-normal);
 }
 
 /* ======================== SIZES ======================== */
 
 /* Default / Small */
 .lozenge-small {
-    height: 16px;
-    padding: 0 8px;
+    height: var(--height-16);
+    padding: 0 var(--space-xs);
 }
 
 /* Large */
 .lozenge-large {
-    height: 24px;
-    padding: 4px 10px;
+    height: var(--height-24);
+    padding: var(--space-2xs) 10px; /* no 10px spacing primitive */
 }
 
 /* ======================== SHAPES ======================== */
 
 /* Pill (rounded) */
 .lozenge-pill {
-    border-radius: 1000px;
+    border-radius: var(--radius-full);
 }
 
 /* Square */
 .lozenge-square {
-    border-radius: 2px;
+    border-radius: var(--radius-2xs);
 }
 
 /* ======================== SOLID VARIANTS ======================== */
@@ -86,42 +86,42 @@
 /* Accent Outline */
 .lozenge-outline-accent {
     background-color: var(--color-support-bg-7);
-    border: 1px solid var(--color-accent-bg);
+    border: var(--border-width-2xs) solid var(--color-accent-bg);
     color: var(--color-accent-text);
 }
 
 /* Negative Outline */
 .lozenge-outline-negative {
     background-color: var(--color-support-bg-1);
-    border: 1px solid var(--color-support-fg-1);
+    border: var(--border-width-2xs) solid var(--color-support-fg-1);
     color: var(--color-support-fg-1);
 }
 
 /* Warning Outline */
 .lozenge-outline-warning {
     background-color: var(--color-support-bg-3);
-    border: 1px solid var(--color-support-fg-3);
+    border: var(--border-width-2xs) solid var(--color-support-fg-3);
     color: var(--color-text-secondary);
 }
 
 /* Positive Outline */
 .lozenge-outline-positive {
     background-color: var(--color-support-bg-4);
-    border: 1px solid var(--color-support-fg-4);
+    border: var(--border-width-2xs) solid var(--color-support-fg-4);
     color: var(--color-support-fg-4);
 }
 
 /* Dark Outline */
 .lozenge-outline-dark {
     background-color: var(--color-support-bg-11);
-    border: 1px solid var(--color-support-fg-10);
+    border: var(--border-width-2xs) solid var(--color-support-fg-10);
     color: var(--color-support-fg-10);
 }
 
 /* Neutral Outline */
 .lozenge-outline-neutral {
     background-color: transparent;
-    border: 1px solid var(--color-bg-secondary);
+    border: var(--border-width-2xs) solid var(--color-bg-secondary);
     color: var(--color-text-secondary);
 }
 
@@ -133,7 +133,7 @@
     justify-content: center;
     cursor: pointer;
     opacity: 0.7;
-    transition: opacity 0.2s;
+    transition: opacity var(--transition-base);
     border-radius: 50%;
 }
 
@@ -142,7 +142,7 @@
 }
 
 .lozenge-close svg {
-    width: 12px;
-    height: 12px;
+    width: var(--size-icon-xs);
+    height: var(--size-icon-xs);
     fill: none;
 }

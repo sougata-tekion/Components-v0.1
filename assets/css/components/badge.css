@@ -4,16 +4,16 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    height: 16px;
-    min-width: 16px;
-    padding: 0 4px;
-    border-radius: 99px;
+    height: var(--height-16);
+    min-width: var(--height-16);
+    padding: 0 var(--space-2xs);
+    border-radius: var(--radius-full);
 
     /* Typography: label/small-bold */
     font-family: var(--font-family);
     font-size: var(--text-label-small-size);
     font-weight: var(--font-weight-semibold);
-    line-height: 16px;
+    line-height: var(--height-16);
 
     white-space: nowrap;
     box-sizing: border-box;
@@ -60,7 +60,7 @@
 /* Outline */
 .badge-outline {
     background-color: transparent;
-    border: 1px solid var(--color-border-primary);
+    border: var(--border-width-2xs) solid var(--color-border-primary);
     color: var(--color-text-secondary);
     line-height: 14px; /* Compensate for 1px border on each side */
 }
@@ -68,9 +68,9 @@
 /* ======================== SIZES ======================== */
 
 .badge-large {
-    height: 20px;
-    min-width: 20px;
-    padding: 0 6px;
-    font-size: 13px;
-    line-height: 20px;
+    height: var(--height-20);
+    min-width: var(--height-20);
+    padding: 0 6px;       /* no 6px spacing primitive */
+    font-size: 13px;      /* no 13px font-size primitive */
+    line-height: var(--height-20);
 }
