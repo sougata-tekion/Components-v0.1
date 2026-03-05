@@ -283,6 +283,190 @@
 
 
 /* ============================================================
+   DEPRECATED — Compat aliases for older Figma nomenclature.
+   These map the legacy token names (heading/*, paragraph/*,
+   label/*) from the Figma style library to the current
+   semantic --text-* tokens above.
+
+   ⚠  DEPRECATED — migrate to the --text-* name shown in the comment.
+   ============================================================ */
+:root {
+
+  /* —— Headings ——————————————————————————————————————————— */
+
+  /* Figma: heading/1  →  --text-heading-1 */
+  --heading-1-font-family:      var(--font-family);               /* → --font-family                */
+  --heading-1-font-size:        var(--text-heading-1-size);       /* → --text-heading-1-size         */
+  --heading-1-font-weight:      var(--font-weight-semibold);      /* → --font-weight-semibold        */
+  --heading-1-line-height:      var(--text-heading-1-height);     /* → --text-heading-1-height       */
+  --heading-1-letter-spacing:   0px;
+
+  /* Figma: heading/2  →  --text-heading-2 */
+  --heading-2-font-family:      var(--font-family);               /* → --font-family                */
+  --heading-2-font-size:        var(--text-heading-2-size);       /* → --text-heading-2-size         */
+  --heading-2-font-weight:      var(--font-weight-semibold);      /* → --font-weight-semibold        */
+  --heading-2-line-height:      var(--text-heading-2-height);     /* → --text-heading-2-height       */
+  --heading-2-letter-spacing:   0px;
+
+  /* Figma: heading/3  →  --text-heading-3 */
+  --heading-3-font-family:      var(--font-family);               /* → --font-family                */
+  --heading-3-font-size:        var(--text-heading-3-size);       /* → --text-heading-3-size         */
+  --heading-3-font-weight:      var(--font-weight-semibold);      /* → --font-weight-semibold        */
+  --heading-3-line-height:      var(--text-heading-3-height);     /* → --text-heading-3-height       */
+  --heading-3-letter-spacing:   0px;
+
+  /* Figma: heading/4  →  --text-heading-4 */
+  --heading-4-font-family:      var(--font-family);               /* → --font-family                */
+  --heading-4-font-size:        var(--text-heading-4-size);       /* → --text-heading-4-size         */
+  --heading-4-font-weight:      var(--font-weight-semibold);      /* → --font-weight-semibold        */
+  --heading-4-line-height:      var(--text-heading-4-height);     /* → --text-heading-4-height       */
+  --heading-4-letter-spacing:   0px;
+
+  /* Figma: heading/5  →  --text-heading-5 */
+  --heading-5-font-family:      var(--font-family);               /* → --font-family                */
+  --heading-5-font-size:        var(--text-heading-5-size);       /* → --text-heading-5-size         */
+  --heading-5-font-weight:      var(--font-weight-semibold);      /* → --font-weight-semibold        */
+  --heading-5-line-height:      var(--text-heading-5-height);     /* → --text-heading-5-height       */
+  --heading-5-letter-spacing:   0px;
+
+  /* Figma: heading/6  →  --text-heading-6 */
+  --heading-6-font-family:      var(--font-family);               /* → --font-family                */
+  --heading-6-font-size:        var(--text-heading-6-size);       /* → --text-heading-6-size         */
+  --heading-6-font-weight:      var(--font-weight-semibold);      /* → --font-weight-semibold        */
+  --heading-6-line-height:      var(--text-heading-6-height);     /* → --text-heading-6-height       */
+  --heading-6-letter-spacing:   0px;
+
+
+  /* —— Paragraphs ————————————————————————————————————————— */
+
+  /* Figma: paragraph/large  →  --text-paragraph-large */
+  --paragraph-large-font-family:       var(--font-family);                /* → --font-family                    */
+  --paragraph-large-font-size:         var(--text-paragraph-large-size);  /* → --text-paragraph-large-size       */
+  --paragraph-large-font-weight:       var(--font-weight-normal);         /* → --font-weight-normal              */
+  --paragraph-large-line-height:       var(--text-paragraph-large-height);/* → --text-paragraph-large-height     */
+  --paragraph-large-letter-spacing:    0px;
+
+  /* Figma: paragraph/large-bold  →  --text-paragraph-large (semibold) */
+  --paragraph-large-bold-font-family:       var(--font-family);                /* → --font-family                */
+  --paragraph-large-bold-font-size:         var(--text-paragraph-large-size);  /* → --text-paragraph-large-size   */
+  --paragraph-large-bold-font-weight:       var(--font-weight-semibold);       /* → --font-weight-semibold        */
+  --paragraph-large-bold-line-height:       var(--text-paragraph-large-height);/* → --text-paragraph-large-height */
+  --paragraph-large-bold-letter-spacing:    0px;
+
+  /* Figma: paragraph/medium  →  --text-paragraph-base  (medium renamed to base) */
+  --paragraph-medium-font-family:      var(--font-family);                /* → --font-family                    */
+  --paragraph-medium-font-size:        var(--text-paragraph-base-size);   /* → --text-paragraph-base-size        */
+  --paragraph-medium-font-weight:      var(--font-weight-normal);         /* → --font-weight-normal              */
+  --paragraph-medium-line-height:      var(--text-paragraph-base-height); /* → --text-paragraph-base-height      */
+  --paragraph-medium-letter-spacing:   0px;
+
+  /* Figma: paragraph/medium-bold  →  --text-paragraph-base (semibold, medium renamed to base) */
+  --paragraph-medium-bold-font-family:      var(--font-family);                /* → --font-family                */
+  --paragraph-medium-bold-font-size:        var(--text-paragraph-base-size);   /* → --text-paragraph-base-size    */
+  --paragraph-medium-bold-font-weight:      var(--font-weight-semibold);       /* → --font-weight-semibold        */
+  --paragraph-medium-bold-line-height:      var(--text-paragraph-base-height); /* → --text-paragraph-base-height  */
+  --paragraph-medium-bold-letter-spacing:   0px;
+
+  /* Figma: paragraph/small  →  --text-paragraph-small */
+  --paragraph-small-font-family:       var(--font-family);                 /* → --font-family                     */
+  --paragraph-small-font-size:         var(--text-paragraph-small-size);   /* → --text-paragraph-small-size        */
+  --paragraph-small-font-weight:       var(--font-weight-normal);          /* → --font-weight-normal               */
+  --paragraph-small-line-height:       var(--text-paragraph-small-height); /* → --text-paragraph-small-height      */
+  --paragraph-small-letter-spacing:    0px;
+
+  /* Figma: paragraph/small-bold  →  --text-paragraph-small (semibold) */
+  --paragraph-small-bold-font-family:       var(--font-family);                 /* → --font-family                 */
+  --paragraph-small-bold-font-size:         var(--text-paragraph-small-size);   /* → --text-paragraph-small-size    */
+  --paragraph-small-bold-font-weight:       var(--font-weight-semibold);        /* → --font-weight-semibold         */
+  --paragraph-small-bold-line-height:       var(--text-paragraph-small-height); /* → --text-paragraph-small-height  */
+  --paragraph-small-bold-letter-spacing:    0px;
+
+
+  /* —— Labels —————————————————————————————————————————————— */
+
+  /* Figma: label/xlarge  →  --text-label-xlarge */
+  --label-xlarge-font-family:      var(--font-family);                /* → --font-family                   */
+  --label-xlarge-font-size:        var(--text-label-xlarge-size);     /* → --text-label-xlarge-size         */
+  --label-xlarge-font-weight:      var(--font-weight-normal);         /* → --font-weight-normal             */
+  --label-xlarge-line-height:      var(--text-label-xlarge-height);   /* → --text-label-xlarge-height       */
+  --label-xlarge-letter-spacing:   0px;
+
+  /* Figma: label/xlarge-bold  →  --text-label-xlarge (semibold) */
+  --label-xlarge-bold-font-family:      var(--font-family);                /* → --font-family               */
+  --label-xlarge-bold-font-size:        var(--text-label-xlarge-size);     /* → --text-label-xlarge-size     */
+  --label-xlarge-bold-font-weight:      var(--font-weight-semibold);       /* → --font-weight-semibold       */
+  --label-xlarge-bold-line-height:      var(--text-label-xlarge-height);   /* → --text-label-xlarge-height   */
+  --label-xlarge-bold-letter-spacing:   0px;
+
+  /* Figma: label/large  →  --text-label-large */
+  --label-large-font-family:      var(--font-family);                /* → --font-family                   */
+  --label-large-font-size:        var(--text-label-large-size);      /* → --text-label-large-size          */
+  --label-large-font-weight:      var(--font-weight-normal);         /* → --font-weight-normal             */
+  --label-large-line-height:      var(--text-label-large-height);    /* → --text-label-large-height        */
+  --label-large-letter-spacing:   0px;
+
+  /* Figma: label/large-bold  →  --text-label-large (semibold) */
+  --label-large-bold-font-family:      var(--font-family);                /* → --font-family               */
+  --label-large-bold-font-size:        var(--text-label-large-size);      /* → --text-label-large-size      */
+  --label-large-bold-font-weight:      var(--font-weight-semibold);       /* → --font-weight-semibold       */
+  --label-large-bold-line-height:      var(--text-label-large-height);    /* → --text-label-large-height    */
+  --label-large-bold-letter-spacing:   0px;
+
+  /* Figma: label/large-bold-underline  →  --text-label-large (semibold + underline) */
+  --label-large-bold-underline-font-family:      var(--font-family);              /* → --font-family              */
+  --label-large-bold-underline-font-size:        var(--text-label-large-size);    /* → --text-label-large-size    */
+  --label-large-bold-underline-font-weight:      var(--font-weight-semibold);     /* → --font-weight-semibold     */
+  --label-large-bold-underline-line-height:      var(--text-label-large-height);  /* → --text-label-large-height  */
+  --label-large-bold-underline-letter-spacing:   0px;
+  --label-large-bold-underline-text-decoration:  underline;
+
+  /* Figma: label/medium  →  --text-label-base  (medium renamed to base) */
+  --label-medium-font-family:      var(--font-family);               /* → --font-family                  */
+  --label-medium-font-size:        var(--text-label-base-size);      /* → --text-label-base-size          */
+  --label-medium-font-weight:      var(--font-weight-normal);        /* → --font-weight-normal            */
+  --label-medium-line-height:      var(--text-label-base-height);    /* → --text-label-base-height        */
+  --label-medium-letter-spacing:   0px;
+
+  /* Figma: label/medium-bold  →  --text-label-base (semibold, medium renamed to base) */
+  --label-medium-bold-font-family:      var(--font-family);               /* → --font-family              */
+  --label-medium-bold-font-size:        var(--text-label-base-size);      /* → --text-label-base-size      */
+  --label-medium-bold-font-weight:      var(--font-weight-semibold);      /* → --font-weight-semibold      */
+  --label-medium-bold-line-height:      var(--text-label-base-height);    /* → --text-label-base-height    */
+  --label-medium-bold-letter-spacing:   0px;
+
+  /* Figma: label/medium-bold-underline  →  --text-label-base (semibold + underline, medium renamed to base) */
+  --label-medium-bold-underline-font-family:      var(--font-family);              /* → --font-family             */
+  --label-medium-bold-underline-font-size:        var(--text-label-base-size);     /* → --text-label-base-size    */
+  --label-medium-bold-underline-font-weight:      var(--font-weight-semibold);     /* → --font-weight-semibold    */
+  --label-medium-bold-underline-line-height:      var(--text-label-base-height);   /* → --text-label-base-height  */
+  --label-medium-bold-underline-letter-spacing:   0px;
+  --label-medium-bold-underline-text-decoration:  underline;
+
+  /* Figma: label/small  →  --text-label-small */
+  --label-small-font-family:      var(--font-family);                /* → --font-family                  */
+  --label-small-font-size:        var(--text-label-small-size);      /* → --text-label-small-size         */
+  --label-small-font-weight:      var(--font-weight-normal);         /* → --font-weight-normal            */
+  --label-small-line-height:      var(--text-label-small-height);    /* → --text-label-small-height       */
+  --label-small-letter-spacing:   0px;
+
+  /* Figma: label/small-bold  →  --text-label-small (semibold) */
+  --label-small-bold-font-family:      var(--font-family);                /* → --font-family              */
+  --label-small-bold-font-size:        var(--text-label-small-size);      /* → --text-label-small-size     */
+  --label-small-bold-font-weight:      var(--font-weight-semibold);       /* → --font-weight-semibold      */
+  --label-small-bold-line-height:      var(--text-label-small-height);    /* → --text-label-small-height   */
+  --label-small-bold-letter-spacing:   0px;
+
+  /* Figma: label/small-bold-underline  →  --text-label-small (semibold + underline) */
+  --label-small-bold-underline-font-family:      var(--font-family);               /* → --font-family              */
+  --label-small-bold-underline-font-size:        var(--text-label-small-size);     /* → --text-label-small-size    */
+  --label-small-bold-underline-font-weight:      var(--font-weight-semibold);      /* → --font-weight-semibold     */
+  --label-small-bold-underline-line-height:      var(--text-label-small-height);   /* → --text-label-small-height  */
+  --label-small-bold-underline-letter-spacing:   0px;
+  --label-small-bold-underline-text-decoration:  underline;
+}
+
+
+/* ============================================================
    BASE STYLES
    ============================================================ */
 
