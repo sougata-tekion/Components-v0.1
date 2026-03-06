@@ -25,24 +25,25 @@
     cursor: not-allowed;
 }
 
-/* Sizes — height is padding-driven, not hardcoded
-   Formula: (target height − line-height − 2 × 1px border) ÷ 2 = vertical pad */
+/* Sizes — padding matches Figma exactly.
+   Figma uses "inside" borders; CSS border adds 2px to total height.
+   Rendered heights: btn-md = 34px, btn-sm = 26px, btn-xs = 18px */
 .btn-md {
     min-width: var(--height-48);                     /* 48px */
-    padding: 7px var(--space-md);                    /* 7px 16px — no 7px spacing token; (32px − 16px − 2px) ÷ 2 */
+    padding: var(--space-xs) var(--space-md);        /* 8px 16px */
     font-size: var(--text-label-base-size);          /* 14px */
     line-height: var(--text-label-base-height);      /* 16px */
 }
 
 .btn-sm {
     min-width: var(--height-48);                     /* 48px */
-    padding: 3px var(--space-xs);                    /* 3px 8px — no 3px spacing token; (24px − 16px − 2px) ÷ 2 */
+    padding: var(--space-2xs) var(--space-xs);       /* 4px 8px */
     font-size: var(--text-label-base-size);          /* 14px */
     line-height: var(--text-label-base-height);      /* 16px */
 }
 
 .btn-xs {
-    padding: 1px var(--space-2xs);                   /* 1px 4px — (16px − 12px − 2px) ÷ 2 */
+    padding: 2px var(--space-2xs);                   /* 2px 4px — no 2px spacing token */
     font-size: 10px;                                 /* no label-xs typography token */
     line-height: 12px;                               /* no label-xs typography token */
 }
