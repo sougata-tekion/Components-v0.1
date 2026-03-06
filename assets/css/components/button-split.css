@@ -1,4 +1,7 @@
-/* Split Button Specific Styles */
+/* ============================================================
+   Split Button — structural overlay
+   ============================================================ */
+
 .btn-group {
     display: inline-flex;
     vertical-align: middle;
@@ -6,33 +9,32 @@
 }
 
 .btn-group .btn {
-    border-radius: 0;
+    border-radius: var(--radius-none);
     position: relative;
 }
 
 /* Restore outer corners */
 .btn-group .btn:first-child {
-    border-top-left-radius: 2px;
-    border-bottom-left-radius: 2px;
+    border-top-left-radius: var(--radius-2xs);       /* 2px */
+    border-bottom-left-radius: var(--radius-2xs);    /* 2px */
 }
 
 .btn-group .btn:last-child {
-    border-top-right-radius: 2px;
-    border-bottom-right-radius: 2px;
+    border-top-right-radius: var(--radius-2xs);      /* 2px */
+    border-bottom-right-radius: var(--radius-2xs);   /* 2px */
 }
 
-/* Primary Split (Filled Buttons) */
+/* Primary split — separator line */
 .btn-group .btn-primary:first-child {
-    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    border-right: var(--border-width-2xs) solid rgba(255, 255, 255, 0.2); /* no token for white-at-20%-opacity */
 }
 
-/* Secondary Split (Bordered Buttons) */
-/* Overlap borders so we don't get double thickness */
-.btn-group .btn-secondary+.btn-secondary {
-    margin-left: -1px;
+/* Secondary split — overlap borders to avoid double thickness */
+.btn-group .btn-secondary + .btn-secondary {
+    margin-left: calc(-1 * var(--border-width-2xs)); /* -1px */
 }
 
-/* Ensure hovered/active element sits on top of the sibling to show full border */
+/* Hovered/active element on top to show full border */
 .btn-group .btn-secondary:hover,
 .btn-group .btn-secondary:active,
 .btn-group .btn-secondary.hover,
@@ -41,19 +43,21 @@
     z-index: 2;
 }
 
-/* Trigger Button Sizing */
-/* Adjust padding to be square-ish or compact for the icon */
+/* Trigger button sizing — compact, icon-only */
+.btn-split-trigger {
+    min-width: auto;                                 /* override base 48px for compact trigger */
+}
+
 .btn-md.btn-split-trigger {
-    padding: 0 8px;
+    padding: 0 var(--space-xs);                      /* 0 8px */
 }
 
 .btn-sm.btn-split-trigger {
-    padding: 0 6px;
+    padding: 0 6px;                                  /* no 6px spacing primitive */
 }
 
-/* Disabled State Adjustments */
-/* Ensure separator remains visible but subtle on disabled filled buttons */
+/* Disabled separator */
 .btn-group .btn-primary:disabled:first-child,
 .btn-group .btn-primary.disabled:first-child {
-    border-right-color: var(--border-on-color-disabled);
+    border-right-color: var(--color-border-on-color-disabled);
 }

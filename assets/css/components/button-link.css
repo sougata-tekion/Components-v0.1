@@ -1,70 +1,48 @@
-/* Link Button Styles */
+/* ============================================================
+   Link Button
+   ============================================================ */
+
 .btn-link {
     background-color: transparent;
     border: none;
-    color: var(--accent-text);
-
-    /* Typography: Label Base Bold */
-    font-family: var(--font-family);
+    color: var(--color-accent-text);
+    height: var(--height-24);                        /* 24px — fixed, not size-responsive */
+    padding: 2px var(--space-2xs);                   /* no 2px spacing primitive */
     font-size: var(--text-label-base-size);
-    /* 14px */
     line-height: var(--text-label-base-height);
-    /* 16px */
-    font-weight: var(--font-weight-semibold);
-    /* 600 */
-
-    /* Sizing */
-    height: 24px;
-    border-radius: 2px;
-    /* var(--borderradius/1) */
-
-    /* Default Padding (Text Only) - 4px horizontal, 2px vertical from design */
-    padding: 2px 4px;
-
-    /* Layout inherited from .btn (inline-flex, center, gap 8) */
 }
 
-/* Hover State */
+/* Hover */
 .btn-link:not(:disabled):hover,
 .btn-link.hover {
-    background-color: var(--accent-bg-light);
-    color: var(--accent-text-hover);
+    background-color: var(--color-accent-bg-light);
+    color: var(--color-accent-text-hover);
     text-decoration: none;
 }
 
-/* Active State */
+/* Active */
 .btn-link:not(:disabled):active,
 .btn-link:not(:disabled).active,
 .btn-link.active {
-    background-color: var(--accent-bg-light);
-    color: var(--accent-text-active);
+    background-color: var(--color-accent-bg-light);
+    color: var(--color-accent-text-active);
 }
 
-/* Disabled State */
+/* Disabled */
 .btn-link:disabled,
 .btn-link.disabled {
     background-color: transparent;
-    color: var(--text-on-color-disabled);
-    cursor: not-allowed;
+    color: var(--color-text-on-color-disabled);
 }
 
-/* Icon Variants - Overriding padding */
-
-/* Icon Left: Padding Left 4px, Padding Right 8px */
+/* Icon Left: tighter left, wider right */
 .btn-link.icon-left {
-    padding-left: 4px;
-    padding-right: 8px;
+    padding-left: var(--space-2xs);                  /* 4px */
+    padding-right: var(--space-xs);                  /* 8px */
 }
 
-/* Icon Right: Padding Left 8px, Padding Right 4px */
+/* Icon Right: wider left, tighter right */
 .btn-link.icon-right {
-    padding-left: 8px;
-    padding-right: 4px;
-}
-
-/* SCG Icon Fill - Inherit text color */
-.btn-link svg {
-    fill: currentColor;
-    width: 16px;
-    height: 16px;
+    padding-left: var(--space-xs);                   /* 8px */
+    padding-right: var(--space-2xs);                 /* 4px */
 }

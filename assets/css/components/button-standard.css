@@ -1,87 +1,78 @@
-/* Primary Style */
+/* ============================================================
+   Standard Button — accent color theme (Primary/Secondary/Tertiary)
+   ============================================================ */
+
+/* Primary */
 .btn-primary {
-    background-color: var(--accent-bg);
-    color: var(--text-on-color);
+    background-color: var(--color-accent-bg);
+    color: var(--color-text-on-color);
 }
 
 .btn-primary:hover,
 .btn-primary.hover {
-    background-color: var(--accent-bg-hover);
+    background-color: var(--color-accent-bg-hover);
 }
 
 .btn-primary:active,
 .btn-primary.active {
-    background-color: var(--accent-bg-active);
+    background-color: var(--color-accent-bg-active);
 }
 
 .btn-primary:disabled,
 .btn-primary.disabled {
-    background-color: var(--bg-disabled);
-    color: var(--text-on-color-disabled);
-    cursor: not-allowed;
+    background-color: var(--color-bg-disabled);
+    color: var(--color-text-on-color-disabled);
     border-color: transparent;
 }
 
-/* Secondary Style */
+/* Secondary */
 .btn-secondary {
-    background-color: var(--bg-primary);
-    border-color: var(--border-dark);
-    color: var(--text-primary);
+    background-color: var(--color-bg-primary);
+    border-color: var(--color-border-dark);
+    color: var(--color-text-primary);
 }
 
 .btn-secondary:hover,
 .btn-secondary.hover {
-    background-color: var(--bg-hover);
-    border-color: var(--accent-border-hover);
-    color: var(--accent-text-hover);
+    background-color: var(--color-accent-bg-light);
+    border-color: var(--color-accent-border-hover);
+    color: var(--color-accent-text-hover);
 }
 
 .btn-secondary:active,
 .btn-secondary.active {
-    background-color: var(--bg-active);
-    border-color: var(--accent-border-active);
-    color: var(--accent-text-active);
+    background-color: var(--color-bg-active);
+    border-color: var(--color-accent-border-active);
+    color: var(--color-accent-text-active);
 }
 
 .btn-secondary:disabled,
 .btn-secondary.disabled {
     background-color: transparent;
-    border-color: var(--border-disabled);
-    color: var(--text-on-color-disabled);
-    cursor: not-allowed;
+    border-color: var(--color-border-disabled);
+    color: var(--color-text-on-color-disabled);
 }
 
-/* Tertiary Style */
+/* Tertiary */
 .btn-tertiary {
     background-color: transparent;
-    color: var(--text-secondary);
+    color: var(--color-text-secondary);
 }
 
 .btn-tertiary:hover,
 .btn-tertiary.hover {
-    background-color: var(--bg-hover);
-    color: var(--accent-text-hover);
+    background-color: var(--color-accent-bg-light);
+    color: var(--color-accent-text-hover);
 }
 
 .btn-tertiary:active,
 .btn-tertiary.active {
-    background-color: var(--bg-active);
-    color: var(--accent-text-active);
+    background-color: var(--color-bg-active);
+    color: var(--color-accent-text-active);
 }
 
 .btn-tertiary:disabled,
 .btn-tertiary.disabled {
     background-color: transparent;
-    color: var(--text-on-color-disabled);
-    cursor: not-allowed;
-}
-
-/* Icon Coloring */
-.btn-primary svg {
-    fill: currentColor;
-}
-
-.btn-secondary svg,
-.btn-tertiary svg {
-    fill: currentColor;
+    color: var(--color-text-on-color-disabled);
 }

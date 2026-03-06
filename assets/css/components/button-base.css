@@ -1,47 +1,87 @@
+/* ============================================================
+   Button Base — shared structure for all button types
+   ============================================================ */
+
 .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
-    border-radius: 2px;
+    gap: var(--gap-xs);                              /* 8px */
+    border-radius: var(--radius-2xs);                /* 2px */
     font-family: var(--font-family);
     font-weight: var(--font-weight-semibold);
     cursor: pointer;
-    transition: all 0.2s ease-in-out;
-    border: 1px solid transparent;
+    transition: all var(--transition-base) var(--ease-in-out); /* 200ms */
+    border: var(--border-width-2xs) solid transparent; /* 1px */
     text-decoration: none;
     white-space: nowrap;
     outline: none;
+    box-sizing: border-box;
 }
 
-/* Sizes */
+/* Disabled — shared across all button types */
+.btn:disabled,
+.btn.disabled {
+    cursor: not-allowed;
+}
+
+/* Sizes — height is padding-driven, not hardcoded
+   Formula: (target height − line-height − 2 × 1px border) ÷ 2 = vertical pad */
 .btn-md {
-    height: 32px;
-    padding: 0 16px;
-    font-size: var(--text-label-base-size);
-    line-height: var(--text-label-base-height);
+    min-width: var(--height-48);                     /* 48px */
+    padding: 7px var(--space-md);                    /* 7px 16px — no 7px spacing token; (32px − 16px − 2px) ÷ 2 */
+    font-size: var(--text-label-base-size);          /* 14px */
+    line-height: var(--text-label-base-height);      /* 16px */
 }
-
 
 .btn-sm {
-    height: 24px;
-    padding: 0 8px;
-    font-size: var(--text-label-small-size);
-    line-height: var(--text-label-small-height);
+    min-width: var(--height-48);                     /* 48px */
+    padding: 3px var(--space-xs);                    /* 3px 8px — no 3px spacing token; (24px − 16px − 2px) ÷ 2 */
+    font-size: var(--text-label-base-size);          /* 14px */
+    line-height: var(--text-label-base-height);      /* 16px */
 }
-
-
 
 .btn-xs {
-    height: 16px;
-    padding: 0 4px;
-    font-size: 10px;
-    line-height: 12px;
+    padding: 1px var(--space-2xs);                   /* 1px 4px — (16px − 12px − 2px) ÷ 2 */
+    font-size: 10px;                                 /* no label-xs typography token */
+    line-height: 12px;                               /* no label-xs typography token */
 }
 
-/* Base Icon Styles */
+/* Icon layout — asymmetric padding for optical balance
+   Medium: icon side gets 12px (−4px), non-icon side stays 16px
+   Small:  icon side stays 8px, non-icon side gets 12px (+4px)  */
+.btn-md.icon-left {
+    padding-left: var(--space-sm);                   /* 12px */
+    padding-right: var(--space-md);                  /* 16px */
+}
+
+.btn-md.icon-right {
+    padding-left: var(--space-md);                   /* 16px */
+    padding-right: var(--space-sm);                  /* 12px */
+}
+
+.btn-md.icon-both {
+    padding-left: var(--space-sm);                   /* 12px */
+    padding-right: var(--space-sm);                  /* 12px */
+}
+
+.btn-sm.icon-left {
+    padding-left: var(--space-xs);                   /* 8px */
+    padding-right: var(--space-sm);                  /* 12px */
+}
+
+.btn-sm.icon-right {
+    padding-left: var(--space-sm);                   /* 12px */
+    padding-right: var(--space-xs);                  /* 8px */
+}
+
+/* .btn-sm.icon-both — no override needed, same as base 8px each side */
+
+/* Base Icon Styles — shared fill + sizing for all button SVGs */
 .btn svg {
-    width: 16px;
-    height: 16px;
+    width: var(--size-icon-md);                      /* 16px */
+    height: var(--size-icon-md);                     /* 16px */
     display: block;
+    fill: currentColor;
+    flex-shrink: 0;
 }
