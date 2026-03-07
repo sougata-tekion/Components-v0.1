@@ -35,15 +35,12 @@
 .btn-destructive-secondary:hover,
 .btn-destructive-secondary.hover {
     background-color: var(--color-negative-bg-light);
-    border-color: var(--color-negative-border-hover);
-    color: var(--color-negative-text-hover);
 }
 
 .btn-destructive-secondary:active,
 .btn-destructive-secondary.active {
     background-color: var(--color-negative-bg-light);
     border-color: var(--color-negative-border-active);
-    color: var(--color-negative-text-active);
 }
 
 .btn-destructive-secondary:disabled,
@@ -63,13 +60,11 @@
 .btn-destructive-tertiary:hover,
 .btn-destructive-tertiary.hover {
     background-color: var(--color-negative-bg-light);
-    color: var(--color-negative-text-hover);
 }
 
 .btn-destructive-tertiary:active,
 .btn-destructive-tertiary.active {
     background-color: var(--color-negative-bg-light);
-    color: var(--color-negative-text-active);
 }
 
 .btn-destructive-tertiary:disabled,
