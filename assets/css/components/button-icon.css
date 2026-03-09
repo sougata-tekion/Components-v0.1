@@ -38,7 +38,7 @@
 
 .btn-action-filled:hover,
 .btn-action-filled.hover {
-    background-color: var(--color-bg-hover);
+    background-color: var(--color-accent-bg-light);
     color: var(--color-accent-icon-hover);
 }
 
@@ -56,7 +56,7 @@
 
 .btn-action-ghost:hover,
 .btn-action-ghost.hover {
-    background-color: var(--color-bg-hover);
+    background-color: var(--color-accent-bg-light);
     color: var(--color-accent-icon-hover);
 }
 
@@ -91,19 +91,17 @@
 .btn-destructive-ghost:hover,
 .btn-destructive-ghost.hover {
     background-color: var(--color-negative-bg-light);
-    color: var(--color-negative-icon-hover);
 }
 
 .btn-destructive-ghost:active,
 .btn-destructive-ghost.active {
     background-color: var(--color-negative-bg-light);
-    color: var(--color-negative-icon-active);
 }
 
 /* Disabled — icon color shared */
 .btn-icon:disabled,
 .btn-icon.disabled {
-    color: var(--color-icon-disabled);
+    color: var(--color-icon-on-color-disabled);
 }
 
 /* Filled disabled — keep background */
