@@ -7,7 +7,7 @@
     border: none;
     color: var(--color-accent-text);
     height: var(--height-24);                        /* 24px — fixed, not size-responsive */
-    padding: 2px var(--space-2xs);                   /* no 2px spacing primitive */
+    padding: var(--space-2xs) var(--space-xs);         /* 4px 8px */
     font-size: var(--text-label-base-size);
     line-height: var(--text-label-base-height);
 }
