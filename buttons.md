@@ -175,9 +175,20 @@ Use `<img>` **only** when the icon is always one fixed colour and never changes 
 
 ### Icon sizing in buttons
 
-The base rule `.btn svg` sets all button icons to 16px × 16px (`--size-icon-md`) with `fill: currentColor` and `flex-shrink: 0`. Exception: `.btn-icon.btn-xs` uses 12px × 12px (`--size-icon-xs`).
+**Text buttons** (standard, destructive, dropdown, split): The base rule `.btn svg` sets all icons to 16px × 16px (`--size-icon-md`) with `fill: currentColor` and `flex-shrink: 0`. This applies to both `.btn-md` and `.btn-sm` text buttons — the icon size does not change between text button sizes.
 
-The SVG `viewBox` should match the source icon (typically `0 0 24 24` for the icon library), and the CSS scales it down to 16px. Don't change the `viewBox` to match the display size — the CSS `width`/`height` on `.btn svg` handles the scaling.
+**Icon-only buttons** (`.btn-icon`): The icon display size varies by button size. The button is a square container and the icon is larger relative to the container than in text buttons:
+
+| Button size class | Button dimensions | Icon SVG display size | CSS rule |
+|-------------------|------------------|-----------------------|----------|
+| `.btn-icon.btn-md` | 32 × 32px | **24 × 24px** (`--size-icon-xl`) | Overrides base 16px |
+| `.btn-icon.btn-sm` | 24 × 24px | **16 × 16px** (`--size-icon-md`) | Inherits from `.btn svg` |
+| `.btn-icon.btn-xs` | 16 × 16px | **16 × 16px** (`--size-icon-md`) | Inherits from `.btn svg` |
+
+Key points:
+- Small and XSmall icon buttons share the same 16px icon — only the container shrinks.
+- Medium icon buttons need an explicit CSS override because the base `.btn svg` rule only provides 16px.
+- The SVG `viewBox` is independent of the display size — it defines the coordinate space of the path data (typically `0 0 24 24` for icons from the library, or `0 0 16 16` for small custom icons). CSS `width`/`height` controls the rendered size. Don't change the `viewBox` to match the display size.
 
 ### Using icons from the library
 

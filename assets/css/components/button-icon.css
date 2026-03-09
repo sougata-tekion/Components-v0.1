@@ -24,11 +24,13 @@
     height: var(--height-16);                        /* 16px */
 }
 
-/* XS uses smaller icon than the 16px default */
-.btn-icon.btn-xs svg {
-    width: var(--size-icon-xs);                      /* 12px */
-    height: var(--size-icon-xs);                     /* 12px */
+/* Medium uses larger icon than the 16px base default */
+.btn-icon.btn-md svg {
+    width: var(--size-icon-xl);                      /* 24px */
+    height: var(--size-icon-xl);                     /* 24px */
 }
+
+/* Small + XSmall inherit 16px from .btn svg — no override needed */
 
 /* Action — Filled */
 .btn-action-filled {

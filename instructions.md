@@ -135,6 +135,15 @@ Do not rely on a cursory glance. You must drill down into specific Figma nodes f
 **Learnings:**
 1.  **Check for "Hidden" Sizes:** Always verify if a component has unique size variants (like XS) not present in the main design system.
 2.  **State-Specific Transparency:** Explicitly check if "Disabled" means "Gray Background" or "Transparent Background" for each variant type.
+3.  **Icon display size ≠ button size ≠ viewBox:** For icon-only buttons, the icon SVG display size is determined by the Figma "Icon Size" wrapper inside the button, not by the button's outer dimensions. Always check the Figma node for the actual icon display size within the component. The sizing rule for icon buttons is:
+
+    | Button size | Button dimensions | Icon display size |
+    |---|---|---|
+    | Medium | 32 × 32px | **24 × 24px** |
+    | Small | 24 × 24px | **16 × 16px** |
+    | XSmall | 16 × 16px | **16 × 16px** |
+
+    Small and XSmall share the same icon size — only the container shrinks. The CSS `viewBox` attribute is unrelated to display size; it defines the SVG path's coordinate space and should match the source icon (e.g., `0 0 24 24` for library icons). CSS `width`/`height` on the SVG element controls the rendered size.
 
 ## Use Case: File Structure Refactor (The "Single Source of Truth" Principle)
 

@@ -119,6 +119,20 @@ Every value in component CSS must come from a token. The file to use depends on 
 
 > **Rule:** If you find a bare `<svg>` or `<img>` icon inside a component that is not wrapped in `.icon-placeholder`, refactor it.
 
+### Icon display size in icon-only buttons
+
+Icon-only buttons (`.btn-icon`) have a specific icon display size per button size. The icon does **not** fill the button container — check the Figma "Icon Size" wrapper for the actual value.
+
+| Button size | Button dimensions | Icon display size | Token |
+|-------------|------------------|-------------------|-------|
+| Medium (`.btn-icon.btn-md`) | 32 × 32px | **24 × 24px** | `--size-icon-xl` |
+| Small (`.btn-icon.btn-sm`) | 24 × 24px | **16 × 16px** | `--size-icon-md` (base default) |
+| XSmall (`.btn-icon.btn-xs`) | 16 × 16px | **16 × 16px** | `--size-icon-md` (base default) |
+
+> **Key rule:** Small and XSmall share the same 16px icon display size. Only the container changes. Medium needs an explicit CSS override (in `button-icon.css`) because the base `.btn svg` rule only provides 16px.
+
+> **viewBox vs display size:** The SVG `viewBox` attribute defines the coordinate space of the path data (e.g., `0 0 24 24`). The CSS `width`/`height` on the SVG element controls the rendered display size. These are independent — never change `viewBox` to match the display size.
+
 ---
 
 ## ⚠️ Figma-to-CSS Token Naming (Read This First)
